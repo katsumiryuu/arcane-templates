@@ -1,0 +1,16 @@
+{
+  "id": "rustfs",
+  "name": "RustFS",
+  "description": "S3-compatible object storage written in Rust, an open-source alternative to MinIO, with a web console for browsing buckets and managing users, policies and access keys. Source: https://github.com/rustfs/rustfs",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/rustfs/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/rustfs/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "781bb2b179e16717fb7dd5015193665670f0a5092a9af4608625d2ca542d32e7",
+  "tags": [
+    "Storage",
+    "Cloud"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/rustfs/console/main/app/icon.svg"
+}

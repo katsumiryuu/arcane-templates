@@ -1,0 +1,15 @@
+{
+  "id": "mariadb-replication",
+  "name": "MariaDB Replication",
+  "description": "Asynchronous MariaDB replication: one primary accepts writes and streams its binary log to a read-only replica. This is the classic read-scaling / hot-standby topology.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/mariadb-replication/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mariadb-replication/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "a55ebed4d487aad7fb12c46c384cf24f0517e08f07f777ae79611161b0465299",
+  "tags": [
+    "Database"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/mariadb.png"
+}

@@ -1,0 +1,14 @@
+services:
+  contrack:
+    image: ghcr.io/arvarik/contrack:2
+    container_name: contrack
+    restart: unless-stopped
+    ports:
+    - 3210:3210/tcp
+    volumes:
+    - /app/data
+    environment:
+      AUTH_REQUIRED: ${AUTH_REQUIRED}
+      PUBLIC_URL: ${PUBLIC_URL}
+      TRUST_PROXY_HOPS: ${TRUST_PROXY_HOPS}
+      ALLOWED_HOSTS: ${ALLOWED_HOSTS}

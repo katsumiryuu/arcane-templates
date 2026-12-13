@@ -1,0 +1,15 @@
+{
+  "id": "influxdb-for-edge",
+  "name": "InfluxDB for Edge",
+  "description": "InfluxDB Time Series Data Platformm - Single Server deployment",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/edge/influxdb/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/influxdb-for-edge/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "af81d2cf7361260ad7a6c69c88904cface6d9d709d65874c26d361e30d5dcdc2",
+  "tags": [
+    "edge"
+  ],
+  "icon_url": "https://store-images.s-microsoft.com/image/apps.61965.8c5e9f22-6a18-49a8-b8b9-6632de74e76c.3c45348f-0adf-4238-b024-bb993be0b664.ccdeeb79-9767-4e92-af5a-1b56f274aa99"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "snapotter",
+  "name": "SnapOtter",
+  "description": "File toolkit with over 200 tools for images, PDFs, video, audio and data files, like compressing, converting, OCR, background removal and transcription, with saved pipelines and a REST API. Source: https://github.com/snapotter-hq/SnapOtter",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/snapotter/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/snapotter/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "dac3c1d10c803bc4e2af6d33133f4711fa4059f1d0369949b931970f208f371a",
+  "tags": [
+    "Tools",
+    "Documents",
+    "Media"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/snapotter-hq/SnapOtter/main/apps/web/public/logo.png"
+}

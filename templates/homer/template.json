@@ -1,0 +1,16 @@
+{
+  "id": "homer",
+  "name": "Homer",
+  "description": "A dead simple static Homepage for your server to keep your services on hand, from a simple yaml configuration file.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/homer/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/homer/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "d5a7382e3b2cb4a8b5e1075df7984ab67ebb49f5b255665d75c593d84bdbaa2c",
+  "tags": [
+    "Tools",
+    "Dashboard"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/homer-dashboard.png"
+}

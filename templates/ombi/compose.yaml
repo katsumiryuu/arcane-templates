@@ -1,0 +1,14 @@
+services:
+  ombi:
+    image: linuxserver/ombi:latest
+    container_name: ombi
+    restart: unless-stopped
+    ports:
+    - 3579:3579/tcp
+    volumes:
+    - /srv/lsio/ombi/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      BASE_URL: ${BASE_URL}

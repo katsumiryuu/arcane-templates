@@ -1,0 +1,16 @@
+{
+  "id": "opengist",
+  "name": "Opengist",
+  "description": "Pastebin built on Git, like GitHub Gist: every snippet is a repo you can clone, push to and fork, with syntax highlighting, Markdown, embeds, search, and public, unlisted or private gists. Source: https://github.com/thomiceli/opengist",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/opengist/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/opengist/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "113af82dee48f1a03244186f46025b9a69468a7a52d5c0373040b77ac94c915c",
+  "tags": [
+    "Development",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/thomiceli/opengist/master/public/img/opengist.svg"
+}

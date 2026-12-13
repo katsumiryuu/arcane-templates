@@ -1,0 +1,15 @@
+{
+  "id": "grocy-2",
+  "name": "Grocy (stack)",
+  "description": "Grocy is an ERP system for your kitchen! Cut down on food waste, and manage your chores with this brilliant utility.\n\nSource: https://github.com/grocy/grocy",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/grocy.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/grocy-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "af00ef6ad0313bd2880f88dc79ae4023fc431f87bab2b9a74dd38a6e35e843bf",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://grocy.info/img/grocy_logo.svg"
+}

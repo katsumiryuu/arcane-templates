@@ -1,0 +1,15 @@
+{
+  "id": "openobserve",
+  "name": "OpenObserve",
+  "description": "OpenObserve - logs, metrics, and traces in a single Rust binary: the open-source Datadog/Splunk/Elasticsearch alternative.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/openobserve/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/openobserve/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "56b0d8dce40fb060468d11a3cac8cf56a3cc9fec28d00d5ccde25cd858c7694e",
+  "tags": [
+    "Monitoring-Analytics"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/openobserve.png"
+}

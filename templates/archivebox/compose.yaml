@@ -1,0 +1,15 @@
+services:
+  archivebox:
+    image: archivebox/archivebox:latest
+    container_name: archivebox
+    restart: unless-stopped
+    ports:
+    - 8002:8000/tcp
+    volumes:
+    - /portainer/Files/AppData/Config/archivebox:/data
+    environment:
+      ALLOWED_HOSTS: ${ALLOWED_HOSTS}
+      MEDIA_MAX_SIZE: ${MEDIA_MAX_SIZE}
+      PUBLIC_INDEX: ${PUBLIC_INDEX}
+      PUBLIC_SNAPSHOTS: ${PUBLIC_SNAPSHOTS}
+      PUBLIC_ADD_VIEW: ${PUBLIC_ADD_VIEW}

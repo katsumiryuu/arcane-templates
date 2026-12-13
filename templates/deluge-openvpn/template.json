@@ -1,0 +1,16 @@
+{
+  "id": "deluge-openvpn",
+  "name": "Deluge openvpn",
+  "description": "This container contains OpenVPN and Deluge with a configuration where Deluge is running only when OpenVPN has an active tunnel. It bundles configuration files for many popular VPN providers to make the setup easier.",
+  "version": "1.0.0",
+  "author": "https://github.com/SelfhostedPro/selfhosted_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/deluge-openvpn/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/deluge-openvpn/.env.example",
+  "documentation_url": "https://github.com/SelfhostedPro/selfhosted_templates/",
+  "content_hash": "08bcb9e613cb3e5bbf12fc7cffdf757c133899953b004f4df8c771fb4cd8dffa",
+  "tags": [
+    "Other",
+    "VPN",
+    "Tools"
+  ]
+}

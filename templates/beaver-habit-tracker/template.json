@@ -1,0 +1,15 @@
+{
+  "id": "beaver-habit-tracker",
+  "name": "Beaver Habit Tracker",
+  "description": "Habit tracker without goals or targets, where you just tick off each day and see the streaks, a heatmap per habit, notes on any day, and an API for ticking things off from elsewhere. Source: https://github.com/daya0576/beaverhabits",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/beaver-habit-tracker/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/beaver-habit-tracker/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "ea67902edd7507a43e35a652faf021abd03a42862c4cd4e781efb40fbbded067",
+  "tags": [
+    "Productivity"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/daya0576/beaverhabits/main/statics/images/apple-touch-icon-v4.png"
+}

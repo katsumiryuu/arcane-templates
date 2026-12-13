@@ -1,0 +1,15 @@
+{
+  "id": "hedgedoc",
+  "name": "Hedgedoc",
+  "description": "[HedgeDoc](https://hedgedoc.org/) gives you access to all your files wherever you are. HedgeDoc is a real-time, multi-platform collaborative markdown note editor. This means that you can write notes with other people on your desktop, tablet or even on the phone. You can sign-in via multiple auth providers like Facebook, Twitter, GitHub and many more on the homepage.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/hedgedoc/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/hedgedoc/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "cad763af586162ff1c1028471f479d4841c12ff2c34d1001f9c3fb9c62c5dd93",
+  "tags": [
+    "Content-Management"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/hedgedoc-banner.png"
+}

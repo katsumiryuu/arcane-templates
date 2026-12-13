@@ -1,0 +1,16 @@
+{
+  "id": "forgejo",
+  "name": "Forgejo (container)",
+  "description": "A self-hosted lightweight software forge, providing Git hosting, code review, issue tracking, and CI/CD. Source: https://codeberg.org/forgejo/forgejo",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/forgejo/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/forgejo/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "a4b1b76a215d4a4d16cf0702f4883c96fd9a817f5d1945897bcf65b4faf80d12",
+  "tags": [
+    "Development",
+    "Version-Control"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/118922216"
+}

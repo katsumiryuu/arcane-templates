@@ -1,0 +1,16 @@
+{
+  "id": "cloudbeaver",
+  "name": "CloudBeaver",
+  "description": "Cloud database manager providing a web interface for working with various databases. Source: https://github.com/dbeaver/cloudbeaver",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cloudbeaver/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cloudbeaver/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "2e53ce3d6e1eeb3eb56dad9db07b92ff381fca7c15170f3918fdd81fd151919d",
+  "tags": [
+    "Database",
+    "Tools"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/34743864"
+}

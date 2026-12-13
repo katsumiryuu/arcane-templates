@@ -1,0 +1,15 @@
+services:
+  chromium:
+    image: linuxserver/chromium:latest
+    container_name: chromium
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/chromium/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      CHROME_CLI: ${CHROME_CLI}

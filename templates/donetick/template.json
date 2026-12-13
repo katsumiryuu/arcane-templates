@@ -1,0 +1,16 @@
+{
+  "id": "donetick",
+  "name": "Donetick",
+  "description": "Chore and task tracker for households, with natural-language scheduling, assignee rotation, subtasks, points and rewards, labels, NFC tags and a calendar feed. Source: https://github.com/donetick/donetick",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/donetick/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/donetick/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "4533a4c853ce893b5871ecc8a0ae1ae4100e2c91cd6e4b04dbb367c7277faa0c",
+  "tags": [
+    "Productivity",
+    "Home-Automation"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/donetick/donetick/develop/assets/icon.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "lidify",
+  "name": "Lidify",
+  "description": "Self-hosted, on-demand audio streaming platform that brings the Spotify experience to your personal music library. Features music streaming, podcast subscriptions, audiobook integration, playlist generation, and Lidarr integration for music discovery.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/lidify.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/lidify/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "b2758ef5561b0b0943e294657bcc903be7bb696d2e9d13aa6e88a4ffd70cddfd",
+  "tags": [
+    "Media"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Chevron7Locked/lidify/main/assets/logo.png"
+}

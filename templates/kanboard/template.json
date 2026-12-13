@@ -1,0 +1,16 @@
+{
+  "id": "kanboard",
+  "name": "Kanboard",
+  "description": "Kanban project management that stays out of the way, with boards, swimlanes, subtasks, time tracking, automatic actions and a plugin system. Source: https://github.com/kanboard/kanboard",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/kanboard/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/kanboard/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "e6ea432977b7658c755fe09822022b02755c7a1e5a6474f590b985bdace4da31",
+  "tags": [
+    "Project-Management",
+    "Productivity"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/kanboard/kanboard/main/assets/img/adaptive-favicon.svg"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "eden",
+  "name": "Eden",
+  "description": "[Eden](https://eden-emu.dev/) is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/eden/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/eden/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "73f71d91965280140f4b9d5197e3ccda93499a696a8cfbf58c8bf481e3fab79d",
+  "tags": [
+    "Games"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/eden-logo.png"
+}

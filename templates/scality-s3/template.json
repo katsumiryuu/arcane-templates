@@ -1,0 +1,15 @@
+{
+  "id": "scality-s3",
+  "name": "Scality S3",
+  "description": "Standalone AWS S3 protocol server",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/scality-s3/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/scality-s3/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "cda99c19f97dc20df46f2bae5ccad17a2984c4afc46a196697588a04f6c35f1b",
+  "tags": [
+    "Storage"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/scality-s3.png"
+}

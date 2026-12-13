@@ -1,0 +1,15 @@
+{
+  "id": "wps-office",
+  "name": "Wps-office",
+  "description": "[WPS Office](https://www.wps.com/) is a lightweight, feature-rich comprehensive office suite with high compatibility. As a handy and professional office software, WPS Office allows you to edit files in Writer, Presentation, Spreadsheet, and PDF to improve your work efficiency.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/wps-office/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/wps-office/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "551988246054ba1c3e6c685fd293e85e9b41a893d1cf11ac8a8eb0cd341ff9c6",
+  "tags": [
+    "Documents"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/wps-office-icon.png"
+}

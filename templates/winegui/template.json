@@ -1,0 +1,16 @@
+{
+  "id": "winegui",
+  "name": "Winegui",
+  "description": "[WineGUI](https://gitlab.melroy.org/melroy/winegui) is a user-interface friendly Wine manager that provides a graphical frontend for creating and managing Wine bottles.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/winegui/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/winegui/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "2f74cd13c80679c75aae710b7587ad6d60aa6bf51360ac01a80d3d2f45b935a8",
+  "tags": [
+    "Games",
+    "Business"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/winegui-logo.png"
+}

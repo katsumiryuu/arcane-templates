@@ -1,0 +1,15 @@
+{
+  "id": "litmus-edge",
+  "name": "Litmus Edge",
+  "description": "Litmus Edge is an edge data platform that enables industrial AI at scale. It connects, processes, and analyzes real-time OT data at the edge to power smart manufacturing.",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/edge/litmus_edge/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/litmus-edge/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "7d21d7b2d7478f1c3452928efbd8e0ee8dfef403a7f5bc7fbbdf7c9167dfb5e7",
+  "tags": [
+    "edge"
+  ],
+  "icon_url": "https://www.gravatar.com/avatar/3c545a4e847eb960bfc9bf5bf877c979?s=120&r=g&d=404"
+}

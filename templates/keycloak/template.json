@@ -1,0 +1,15 @@
+{
+  "id": "keycloak",
+  "name": "Keycloak",
+  "description": "Keycloak, identity & access management (OIDC, SAML, social login, user federation) backed by a managed Postgres.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/keycloak/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/keycloak/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "3118172063f798825b6dd4e5b8e9536ab78ff3fdcb496e3e64f395b6c7891e10",
+  "tags": [
+    "Auth-API-Gateway"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/keycloak.png"
+}

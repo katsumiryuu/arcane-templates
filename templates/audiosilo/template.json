@@ -1,0 +1,16 @@
+{
+  "id": "audiosilo",
+  "name": "Audiosilo",
+  "description": "[AudioSilo](https://audiosilo.app) is a self-hosted audiobook server. Point it at your audiobook folders and listen from the built-in web player or the AudioSilo apps for iOS and Android, with listening progress synced across devices.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/audiosilo/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/audiosilo/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "67e84064bec2dec0c76945a683f5333dde2a6be7f6642262deeadff41d135065",
+  "tags": [
+    "Audiobooks",
+    "Media-Servers"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/audiosilo-logo.png"
+}

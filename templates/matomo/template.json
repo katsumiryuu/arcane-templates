@@ -1,0 +1,15 @@
+{
+  "id": "matomo",
+  "name": "Matomo",
+  "description": "Google Analytics alternative that protects your data and your customers' privacy",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/matomo.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/matomo/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "05111332cb38d6a919c601fd3797c4d92ec844a9636ddab7e4f08c84766e81c5",
+  "tags": [
+    "Analytics"
+  ],
+  "icon_url": "https://gallery.ncnet.nl/upload/2020/05/22/20200522171613-9205fa32.png"
+}

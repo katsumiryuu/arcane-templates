@@ -1,0 +1,12 @@
+services:
+  solidping:
+    image: ghcr.io/fclairamb/solidping:latest
+    container_name: solidping
+    restart: unless-stopped
+    ports:
+    - 4000:4000/tcp
+    volumes:
+    - /data
+    environment:
+      SP_NODE_NAME: ${SP_NODE_NAME}
+      SP_BASE_URL: ${SP_BASE_URL}

@@ -1,0 +1,16 @@
+{
+  "id": "jupyterlab",
+  "name": "JupyterLab",
+  "description": "Python notebooks in the browser for poking at data and plotting it, with a terminal alongside. It's Jupyter's scipy-notebook image, so pandas, NumPy, matplotlib and scikit-learn come installed. Source: https://github.com/jupyter/docker-stacks",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/jupyterlab/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/jupyterlab/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "3fcef7e033e612f6d6e77ac0dd549029b94afd8217677603c033fd6df5e26d8f",
+  "tags": [
+    "Development",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab/main/packages/ui-components/style/icons/jupyter/jupyter.svg"
+}

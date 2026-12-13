@@ -1,0 +1,16 @@
+{
+  "id": "influxdb1810",
+  "name": "Influxdb 1.8.10",
+  "description": "InfluxDB is an open source time series database for recording metrics, events, and analytics.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/influxdb1810/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/influxdb1810/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "f294f7aa9ac956dcae4609fb93b8a46f5dbeae7403b9b5e04313436c3f61ab63",
+  "tags": [
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/docker-library/docs/43d87118415bb75d7bb107683e79cd6d69186f67/influxdb/logo.png"
+}

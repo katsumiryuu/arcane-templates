@@ -1,0 +1,14 @@
+services:
+  contentbox:
+    image: ortussolutions/contentbox:latest
+    container_name: contentbox
+    ports:
+    - 8080/tcp
+    - 8443/tcp
+    volumes:
+    - /data/contentbox/db
+    - /app/includes/shared/media
+    environment:
+      express: ${express}
+      install: ${install}
+      CFENGINE: ${CFENGINE}

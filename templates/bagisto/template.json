@@ -1,0 +1,15 @@
+{
+  "id": "bagisto",
+  "name": "Bagisto",
+  "description": "Bagisto - the open-source Laravel ecommerce platform: catalog, cart, checkout, multi-channel and multi-currency storefronts, and a full admin. MIT-licensed.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/bagisto/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/bagisto/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "b5bebb3f47268c3ce4ed245fbe55647bc112be83051da72d3075b59f9ad79f8e",
+  "tags": [
+    "CMS-Publishing"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/bagisto.png"
+}

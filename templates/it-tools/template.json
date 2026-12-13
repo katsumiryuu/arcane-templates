@@ -1,0 +1,16 @@
+{
+  "id": "it-tools",
+  "name": "IT-Tools",
+  "description": "Collection of handy online tools for developers, with great UX. Source: https://github.com/CorentinTh/it-tools",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/it-tools/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/it-tools/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "11797ee23428e3e0c929950e5215e343351d924d6ff0614e242881afa819fd36",
+  "tags": [
+    "Tools",
+    "Productivity"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/25065347"
+}

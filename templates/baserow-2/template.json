@@ -1,0 +1,16 @@
+{
+  "id": "baserow-2",
+  "name": "Baserow (stack)",
+  "description": "Open source no-code database and Airtable alternative.Create your own online database without technical experience. Our user friendly no-code tool gives you the powers of a developer without leaving your browser.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/baserow.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/baserow-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "33c79f263b2cc10547a1120867af65c390a9c6b2954d7f850bae0a5dec8e42b3",
+  "tags": [
+    "Productivity",
+    "Development",
+    "No-Code"
+  ]
+}

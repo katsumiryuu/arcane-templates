@@ -1,0 +1,12 @@
+services:
+  searxng:
+    image: searxng/searxng:latest
+    container_name: searxng
+    restart: unless-stopped
+    ports:
+    - 9017:8080/tcp
+    volumes:
+    - /portainer/Files/AppData/Config/searxng:/etc/searxng
+    environment:
+      BASE_URL: ${BASE_URL}
+      INSTANCE_NAME: ${INSTANCE_NAME}

@@ -1,0 +1,15 @@
+{
+  "id": "crowdsec-web-ui",
+  "name": "Crowdsec WEB UI",
+  "description": "A modern, responsive web interface for managing CrowdSec alerts and decisions. Built with React, Vite, Bun, and Tailwind CSS.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/crowdsec-web-ui.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/crowdsec-web-ui/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "2eed4f222b5d6a6465e870f31f26a73ed5c6d9147b4c3539b39699efd65be19b",
+  "tags": [
+    "Cyber-Security"
+  ],
+  "icon_url": "https://github.com/TheDuffman85/crowdsec-web-ui/raw/main/frontend/public/logo.svg"
+}

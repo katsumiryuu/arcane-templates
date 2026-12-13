@@ -1,0 +1,16 @@
+{
+  "id": "pihole-doh-dot",
+  "name": "Pi-Hole DoH/DoT",
+  "description": "A Linux network-level advertisement and Internet tracker blocking application which acts as a DNS sinkhole with both DoH (DNS over HTTPS) and DoT (DNS over TLS) clients.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pihole-doh-dot/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pihole-doh-dot/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "fe63ab8412d82bbd5adcb73252631781a3601e96933db56bc3298fa481e8fda3",
+  "tags": [
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/pihole_doh-dot.png"
+}

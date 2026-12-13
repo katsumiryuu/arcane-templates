@@ -1,0 +1,15 @@
+{
+  "id": "shadowbroker",
+  "name": "Shadowbroker",
+  "description": "Global Threat Intercept — Real-Time Geospatial Intelligence Platform",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/shadowbroker.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/shadowbroker/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "e9fd6f9ccfbcffa497268091c9038a4d1c426fa4a37521764478e939b4341796",
+  "tags": [
+    "OSINT"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/43977454?s=48&v=4"
+}

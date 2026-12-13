@@ -1,0 +1,15 @@
+{
+  "id": "deemix",
+  "name": "DeeMix",
+  "description": "Deemix is a deezer downloader built from the ashes of Deezloader Remix.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/deemix/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/deemix/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "e8f3450b3fe824705d486343b009d1a09a1d43b67d9e2c5426ab6755a46ea1a6",
+  "tags": [
+    "Music"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/deemix.png"
+}

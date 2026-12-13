@@ -1,0 +1,15 @@
+{
+  "id": "medusa-2",
+  "name": "Medusa (stack)",
+  "description": "Medusa is an open-source headless commerce engine that enables developers to create amazing digital commerce experiences.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/medusa.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/medusa-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "fbb29d1790005713b4932347dca541d6f0359e3c3a1fc49d7ab9bf93154a79a8",
+  "tags": [
+    "CMS"
+  ],
+  "icon_url": "https://user-images.githubusercontent.com/7554214/153162406-bf8fd16f-aa98-4604-b87b-e13ab4baf604.png"
+}

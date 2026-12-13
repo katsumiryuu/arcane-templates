@@ -1,0 +1,15 @@
+{
+  "id": "duplicacy",
+  "name": "Duplicacy",
+  "description": "Duplicacy backs up your files to many cloud storages with client-side encryption and the highest level of deduplication",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/duplicacy/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/duplicacy/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "601e10bd6170543738f11cb0c08d13a63e9f9ce34b7031ae5aec469a02c5a921",
+  "tags": [
+    "Backup"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/duplicacy-icon.png"
+}

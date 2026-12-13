@@ -1,0 +1,14 @@
+services:
+  pelorus:
+    image: linuxserver/pelorus:latest
+    container_name: pelorus
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/pelorus/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

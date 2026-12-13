@@ -1,0 +1,15 @@
+{
+  "id": "penpot-http",
+  "name": "Penpot (http) {shmolf}",
+  "description": "Penpot is the first Open Source design and prototyping platform meant for cross-domain teams.",
+  "version": "1.0.0",
+  "author": "https://github.com/shmolf/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/shmolf/portainer-templates/main/stacks/penpot/docker-compose-http.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/penpot-http/.env.example",
+  "documentation_url": "https://github.com/shmolf/portainer-templates",
+  "content_hash": "2b45d9ebe6b366831be3db44d3d3efe7bdbccd6c04753f329977663af4a6d369",
+  "tags": [
+    "Graphic-Design"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/shmolf/portainer-templates/main/assets/logos/penpot-logo.svg"
+}

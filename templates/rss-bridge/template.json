@@ -1,0 +1,16 @@
+{
+  "id": "rss-bridge",
+  "name": "RSS-Bridge",
+  "description": "Feed generator that makes RSS and Atom feeds for hundreds of sites that don't have one, like YouTube channels, GitHub issues and news sites, so you can follow them in any feed reader. Source: https://github.com/RSS-Bridge/rss-bridge",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/rss-bridge/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/rss-bridge/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "a064c758a6e792b308f5bb68badd95b0771cfef25fac43b9b41d9e0166fb7a9f",
+  "tags": [
+    "Web",
+    "Tools"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/20958263?s=256"
+}

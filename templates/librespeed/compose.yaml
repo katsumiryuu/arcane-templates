@@ -1,0 +1,22 @@
+services:
+  librespeed:
+    image: linuxserver/librespeed:latest
+    container_name: librespeed
+    restart: unless-stopped
+    ports:
+    - 80:80/tcp
+    volumes:
+    - /srv/lsio/librespeed/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      PASSWORD: ${PASSWORD}
+      CUSTOM_RESULTS: ${CUSTOM_RESULTS}
+      DB_TYPE: ${DB_TYPE}
+      DB_NAME: ${DB_NAME}
+      DB_HOSTNAME: ${DB_HOSTNAME}
+      DB_USERNAME: ${DB_USERNAME}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_PORT: ${DB_PORT}
+      IPINFO_APIKEY: ${IPINFO_APIKEY}

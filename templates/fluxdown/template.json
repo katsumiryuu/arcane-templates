@@ -1,0 +1,16 @@
+{
+  "id": "fluxdown",
+  "name": "FluxDown",
+  "description": "Multi-protocol download manager with a web UI. Handles HTTP/HTTPS, FTP, BitTorrent (DHT/magnet), eD2K/Kad, HLS and DASH, with dynamic file segmentation, token-bucket rate limiting and SQLite-backed resume. Exposes an aria2-compatible JSON-RPC API. GitHub: [zerx-lab/FluxDown](https://github.com/zerx-lab/FluxDown)",
+  "version": "1.0.0",
+  "author": "zerx-lab",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/fluxdown/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/fluxdown/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "9e160eaff5bf659cb38efbfbe8900262a28e5b650db79534599bb14136e05bd1",
+  "tags": [
+    "Downloaders",
+    "Tools"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/zerx-lab/FluxDown@main/assets/logo/fluxdown_logo.svg"
+}

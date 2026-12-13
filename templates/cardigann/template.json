@@ -1,0 +1,15 @@
+{
+  "id": "cardigann",
+  "name": "Cardigann",
+  "description": "Cardigann, a server for adding extra indexers to Sonarr, SickRage and CouchPotato via Torznab and TorrentPotato proxies. Behind the scenes Cardigann logs in and runs searches and then transforms the results into a compatible format.",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cardigann/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cardigann/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "a08bca8d28dd03ac2d433220eba742f3065c7ff1be8c64a5a55919de0f13dcc2",
+  "tags": [
+    "Downloaders"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/cardigann.png"
+}

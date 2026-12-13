@@ -1,0 +1,30 @@
+services:
+  unifi-network-application:
+    image: linuxserver/unifi-network-application:latest
+    container_name: unifi-network-application
+    restart: unless-stopped
+    ports:
+    - 8443:8443/tcp
+    - 3478:3478/udp
+    - 10001:10001/udp
+    - 8080:8080/tcp
+    - 1900:1900/udp
+    - 8843:8843/tcp
+    - 8880:8880/tcp
+    - 6789:6789/tcp
+    - 5514:5514/udp
+    volumes:
+    - /srv/lsio/unifi-network-application/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      MONGO_USER: ${MONGO_USER}
+      MONGO_PASS: ${MONGO_PASS}
+      MONGO_HOST: ${MONGO_HOST}
+      MONGO_PORT: ${MONGO_PORT}
+      MONGO_DBNAME: ${MONGO_DBNAME}
+      MONGO_AUTHSOURCE: ${MONGO_AUTHSOURCE}
+      MEM_LIMIT: ${MEM_LIMIT}
+      MEM_STARTUP: ${MEM_STARTUP}
+      MONGO_TLS: ${MONGO_TLS}

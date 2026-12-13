@@ -1,0 +1,7 @@
+services:
+  changedetection:
+    image: dgtlmoon/changedetection.io:latest
+    container_name: changedetection
+    restart: always
+    volumes:
+    - /portainer/Files/AppData/Config/changedetection:/datastore

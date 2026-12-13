@@ -1,0 +1,15 @@
+{
+  "id": "cockroachdb-container",
+  "name": "CockroachDB (container)",
+  "description": "An open-source, survivable, strongly consistent, scale-out SQL database",
+  "version": "1.0.0",
+  "author": "https://github.com/mikestraney/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cockroachdb-container/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cockroachdb-container/.env.example",
+  "documentation_url": "https://github.com/mikestraney/portainer-templates/",
+  "content_hash": "6fc49419858e73e8e1d01ad9f941c7fafaa4968fe269cda3e5669caeb4e6b8c5",
+  "tags": [
+    "Database"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/cockroachdb.png"
+}

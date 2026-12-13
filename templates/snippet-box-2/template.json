@@ -1,0 +1,16 @@
+{
+  "id": "snippet-box-2",
+  "name": "Snippet-box (container)",
+  "description": "Snippet Box is a simple self-hosted app for organizing your code snippets.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/snippet-box-2/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/snippet-box-2/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "9a7a3e3dc6a8f78b30a9e7aad2f3887c3a70df5f60816bef065470aaedf7ac52",
+  "tags": [
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/snibox.png"
+}

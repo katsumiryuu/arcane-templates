@@ -1,0 +1,15 @@
+{
+  "id": "minecraft-2",
+  "name": "Minecraft Server (stack)",
+  "description": "Minecraft Java Edition via itzg/minecraft-server - the standard image: env-driven, supports Paper/Fabric/Forge/Vanilla, and downloads the server jar at runtime (nothing redistributed).",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/minecraft/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/minecraft-2/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "e6e4554587f4d650923d7ed902d3537cfdae1567fe8d10df14a99b3a5b9dee40",
+  "tags": [
+    "Game-Servers"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/minecraft.png"
+}

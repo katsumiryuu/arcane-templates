@@ -1,0 +1,15 @@
+{
+  "id": "sillytavern",
+  "name": "SillyTavern",
+  "description": "Chat frontend for LLMs, built for character roleplay and long-running stories: character cards, group chats, lorebooks, prompt presets and extensions, with OpenAI, Claude, Gemini, OpenRouter, Ollama, KoboldCpp and plenty more as the backend. Source: https://github.com/SillyTavern/SillyTavern",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/sillytavern/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/sillytavern/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "7490d020621c48c45738c803e541b581a77e5fd050cfdd90d76f504a0257b15e",
+  "tags": [
+    "AI"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/SillyTavern/SillyTavern/release/public/img/apple-icon-512x512.png"
+}

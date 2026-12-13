@@ -1,0 +1,15 @@
+{
+  "id": "homebridge-debian",
+  "name": "Homebridge - Debian",
+  "description": "Debian Homebridge allows you to integrate with smart home devices that do not natively support HomeKit. There are over 2,000 Homebridge plugins supporting thousands of different smart accessories.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/homebridge-debian/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/homebridge-debian/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "91c88bfb29826ff37398dd0cebbaec1bdf10e58ce7b570754ac612381d8ead08",
+  "tags": [
+    "Home-Automation"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/homebridge.png"
+}

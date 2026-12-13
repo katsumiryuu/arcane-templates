@@ -1,0 +1,15 @@
+{
+  "id": "elasticsearch",
+  "name": "Elasticsearch",
+  "description": "Open-source search and analytics engine",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/elasticsearch/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/elasticsearch/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "1820861471918d3426177c4e174b2115d33879233fac27fe37ab4b290539e9b5",
+  "tags": [
+    "Database"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/elasticsearch.png"
+}

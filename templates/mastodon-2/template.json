@@ -1,0 +1,15 @@
+{
+  "id": "mastodon-2",
+  "name": "Mastodon (stack)",
+  "description": "Mastodon is a free, open-source social network server based on ActivityPub where users can follow friends and discover new ones..\n\nSource: https://github.com/mastodon/mastodon",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/mastodon.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mastodon-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "ace434ff219465a10bcd1cb864acc8ef3a3961e6741f7bd8ead8de8c1a0ac8a2",
+  "tags": [
+    "Social"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/mastodon-banner.png"
+}

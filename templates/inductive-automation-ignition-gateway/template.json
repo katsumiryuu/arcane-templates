@@ -1,0 +1,15 @@
+{
+  "id": "inductive-automation-ignition-gateway",
+  "name": "Inductive Automation - Ignition Gateway",
+  "description": "Ignition Gateway is the primary software service that drives everything in Ignition - Single Server Deployment",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/edge/ignition_gw/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/inductive-automation-ignition-gateway/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "1e57dbf8cc589194b8d2ce6997a0971f0ec441cb0c7f923356998a4c5d61cbcd",
+  "tags": [
+    "edge"
+  ],
+  "icon_url": "https://pbs.twimg.com/profile_images/859108636504805376/QHpq7wuh_400x400.jpg"
+}

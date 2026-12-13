@@ -1,0 +1,14 @@
+services:
+  photoshow:
+    image: linuxserver/photoshow:latest
+    container_name: photoshow
+    restart: unless-stopped
+    ports:
+    - 80/tcp
+    volumes:
+    - /portainer/Pictures:/Pictures
+    - /portainer/Files/AppData/Photoshow/Thumbs:/Thumbs
+    - /portainer/Files/AppData/Config/PhotoShow:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}

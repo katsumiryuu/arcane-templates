@@ -1,0 +1,15 @@
+{
+  "id": "qdrant",
+  "name": "Qdrant",
+  "description": "Qdrant vector database, single container + volume, internal-only by default (no API key is configured; the project network is the boundary).",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/qdrant/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/qdrant/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "7eca17fde4688a7077d412098b8574a01f8f92a3e031164bc1d6cccb173434b0",
+  "tags": [
+    "Search-Vectors"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/qdrant.png"
+}

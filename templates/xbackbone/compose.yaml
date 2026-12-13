@@ -1,0 +1,14 @@
+services:
+  xbackbone:
+    image: linuxserver/xbackbone:latest
+    container_name: xbackbone
+    restart: unless-stopped
+    ports:
+    - 80:80/tcp
+    - 443:443/tcp
+    volumes:
+    - /srv/lsio/xbackbone/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

@@ -1,0 +1,15 @@
+{
+  "id": "linkstack",
+  "name": "Linkstack",
+  "description": "Self-hosted open-source Linktree alternative. LinkStack is a highly customizable link sharing platform with an intuitive, easy to use user interface.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/linkstack.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/linkstack/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "3d76d83b3ffa725c975e880afefdd4734197f50fe7a947081d9f0a0265ee3aaf",
+  "tags": [
+    "Social"
+  ],
+  "icon_url": "https://linkstack.org/wp-content/uploads/2023/04/logo-animated.svg"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "yuvomi",
+  "name": "Yuvomi",
+  "description": "Self-hosted family planner: tasks, shared calendar with CalDAV/CardDAV, shopping, meals, budget, notes, contacts and health in one installable PWA on a single SQLite database. Source: https://github.com/ulsklyc/yuvomi",
+  "version": "1.0.0",
+  "author": "https://github.com/ulsklyc/yuvomi/",
+  "compose_url": "https://raw.githubusercontent.com/ulsklyc/yuvomi/main/docs/docker-compose.portainer.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/yuvomi/.env.example",
+  "documentation_url": "https://github.com/ulsklyc/yuvomi",
+  "content_hash": "385e65ea08a33711d1fd74e044eda288241ad83fc02df2cbfd729285dd91165c",
+  "tags": [
+    "Productivity"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/ulsklyc/yuvomi/main/public/icons/icon-512.png"
+}

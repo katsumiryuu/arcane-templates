@@ -1,0 +1,14 @@
+services:
+  signal:
+    image: linuxserver/signal:latest
+    container_name: signal
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/signal/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

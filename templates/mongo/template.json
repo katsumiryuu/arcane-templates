@@ -1,0 +1,15 @@
+{
+  "id": "mongo",
+  "name": "Mongo",
+  "description": "Open-source document-oriented database",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mongo/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mongo/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "35ea3f5e3a958d0f1081fcea60a44c2129dbf980a618f9ecadfe034012f25750",
+  "tags": [
+    "Database"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/mongo.png"
+}

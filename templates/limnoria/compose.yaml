@@ -1,0 +1,13 @@
+services:
+  limnoria:
+    image: linuxserver/limnoria:latest
+    container_name: limnoria
+    restart: unless-stopped
+    ports:
+    - 8080:8080/tcp
+    volumes:
+    - /srv/lsio/limnoria/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

@@ -1,0 +1,16 @@
+{
+  "id": "woodpecker-ci",
+  "name": "Woodpecker CI",
+  "description": "A simple yet powerful CI/CD engine with great extensibility, built for containers. Source: https://github.com/woodpecker-ci/woodpecker",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/lissy93/portainer-templates/main/sources/stacks/woodpecker-ci.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/woodpecker-ci/.env.example",
+  "documentation_url": "https://github.com/lissy93/portainer-templates",
+  "content_hash": "3973e8b4585603ac8279b5c4335d2e266cff6dd4bf36be44fd03df8519c059b2",
+  "tags": [
+    "CI-CD",
+    "Development"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/84780935"
+}

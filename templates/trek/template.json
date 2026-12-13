@@ -1,0 +1,16 @@
+{
+  "id": "trek",
+  "name": "TREK",
+  "description": "Trip planner for working out each day of a holiday on a map, with bookings, budgets, packing lists and live editing with whoever's coming along. Source: https://github.com/liketrek/TREK",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/trek/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/trek/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "9614d628c82e2a9c1ae1d43ad79adaee5a70a009a48ea1595e618fca15d61bf5",
+  "tags": [
+    "Productivity",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/liketrek/TREK/main/client/public/icons/icon.svg"
+}

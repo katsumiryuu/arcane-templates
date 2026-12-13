@@ -1,0 +1,16 @@
+{
+  "id": "domoticz",
+  "name": "Domoticz",
+  "description": "Domoticz is a Home Automation System that lets you monitor and configure various devices like: Lights, Switches, various sensors/meters like Temperature, Rain, Wind, UV, Electra, Gas, Water and much more. Notifications/Alerts can be sent to any mobile device.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/domoticz/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/domoticz/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "f30fb656c7020524db7c1a09400ff336e53d5c4f7f649a30d676bcdb1850db0b",
+  "tags": [
+    "Home-Automation",
+    "Management"
+  ],
+  "icon_url": "https://github.com/domoticz/domoticz/raw/master/www/images/logo.png"
+}

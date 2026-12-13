@@ -1,0 +1,16 @@
+{
+  "id": "contrack",
+  "name": "Contrack",
+  "description": "Self-hosted personal CRM with contacts, notes, reminders, interaction history, and local semantic search in one SQLite file. Optional AI providers and calendar, IMAP, and CardDAV connectors. Source: https://github.com/arvarik/contrack",
+  "version": "1.0.0",
+  "author": "https://github.com/arvarik/contrack/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/contrack/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/contrack/.env.example",
+  "documentation_url": "https://github.com/arvarik/contrack/",
+  "content_hash": "473ade34733ce3aa25f1191a2e6518b865ef6c9b9e146a083c4feaed8db3da74",
+  "tags": [
+    "Productivity",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/arvarik/contrack/main/public/icon-512.png"
+}

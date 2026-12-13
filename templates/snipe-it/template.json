@@ -1,0 +1,16 @@
+{
+  "id": "snipe-it",
+  "name": "Snipe-IT",
+  "description": "IT asset manager for keeping track of laptops, licences, accessories and consumables: who has what, check-outs and check-ins, audits, maintenance, depreciation and asset tag labels. Source: https://github.com/grokability/snipe-it",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/snipe-it/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/snipe-it/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "4744f458c54505c1ea29b5d81a922b30faa3445ade8e39a8baa780e804911af8",
+  "tags": [
+    "Productivity",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/grokability/snipe-it/master/public/img/snipe-logo-bug.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "modmanager",
+  "name": "Modmanager",
+  "description": "# This container needs special attention. Please check https://hub.docker.com/r/linuxserver/modmanager for details.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/modmanager/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/modmanager/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "c7a8dbc3c9b4e7fa83f0612efb1a7526561e0819666f039e4d108e501c06ace7",
+  "tags": [
+    "Docker"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/linuxserver-ls-logo.png"
+}

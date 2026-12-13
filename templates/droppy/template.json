@@ -1,0 +1,17 @@
+{
+  "id": "droppy",
+  "name": "Droppy",
+  "description": "Droppy is a self-hosted file storage server",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/droppy/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/droppy/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "f5f5c0f65761cf8daf18119d9d0da6b55343d17c6180f53bf2381ccb1f244f13",
+  "tags": [
+    "Tools",
+    "Web",
+    "Other"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/filebrowser-icon.png"
+}

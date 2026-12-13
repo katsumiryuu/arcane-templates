@@ -1,0 +1,16 @@
+{
+  "id": "infisical-2",
+  "name": "Infisical {shmolf}",
+  "description": "The open-source secret management platform: Sync secrets/configs across your team/infrastructure and prevent secret leaks.",
+  "version": "1.0.0",
+  "author": "https://github.com/shmolf/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/shmolf/portainer-templates/main/stacks/infisical/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/infisical-2/.env.example",
+  "documentation_url": "https://github.com/shmolf/portainer-templates",
+  "content_hash": "a94af8fbde2ff40b08ded22ab5b7e604d53047d6c93029aacd7ce3070e153bb1",
+  "tags": [
+    "Secrets",
+    "Management"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/shmolf/portainer-templates/main/assets/logos/infisical-black.webp"
+}

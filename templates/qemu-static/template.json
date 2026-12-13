@@ -1,0 +1,15 @@
+{
+  "id": "qemu-static",
+  "name": "Qemu-static",
+  "description": "# This container needs special attention. Please check https://hub.docker.com/r/linuxserver/qemu-static for details.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/qemu-static/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/qemu-static/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "c4c046f7697fcc08216ef3e8f8ef46438af153172895f9434b22cfe592d2715e",
+  "tags": [
+    "Docker"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/qemu-logo.png"
+}

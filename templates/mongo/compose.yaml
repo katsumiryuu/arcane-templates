@@ -1,0 +1,8 @@
+services:
+  mongo:
+    image: mongo:latest
+    container_name: mongo
+    ports:
+    - 27017/tcp
+    volumes:
+    - /data/db

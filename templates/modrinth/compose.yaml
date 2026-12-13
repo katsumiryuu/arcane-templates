@@ -1,0 +1,14 @@
+services:
+  modrinth:
+    image: linuxserver/modrinth:latest
+    container_name: modrinth
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/modrinth/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

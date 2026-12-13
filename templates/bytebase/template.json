@@ -1,0 +1,16 @@
+{
+  "id": "bytebase",
+  "name": "Bytebase",
+  "description": "Database change management for teams. Plan, review and roll out schema changes to Postgres, MySQL and 20-odd other databases with a full history, or query them from a web SQL editor. Source: https://github.com/bytebase/bytebase",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/bytebase/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/bytebase/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "1968c9e8f8837c6852b7f915b5262ad8c7478d8a7434976fc457c3ce63cc16f2",
+  "tags": [
+    "Database",
+    "Development"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/bytebase/bytebase/main/frontend/src/assets/logo-icon.svg"
+}

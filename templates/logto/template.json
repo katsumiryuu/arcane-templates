@@ -1,0 +1,15 @@
+{
+  "id": "logto",
+  "name": "Logto",
+  "description": "Logto - the open-source Auth0 experience: pre-built hosted sign-in pages, OIDC/OAuth, social logins, organizations, MFA, and clean SDKs for every framework. MPL-2.0, one container + a managed Postgres.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/logto/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/logto/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "7bc7a2c03648c5e131c3c604343d4d9203676f21ccb5ee7af57b4401fef23377",
+  "tags": [
+    "Auth-API-Gateway"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/logto.png"
+}

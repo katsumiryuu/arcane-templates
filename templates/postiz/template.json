@@ -1,0 +1,15 @@
+{
+  "id": "postiz",
+  "name": "Postiz",
+  "description": "An alternative to: Buffer.com, Hypefury, Twitter Hunter, etc...Postiz offers everything you need to manage your social media posts,build an audience, capture leads, and grow your business.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/postiz.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/postiz/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "21af75ae2b36e7e4cd2947c171bcb9ac8524bb3635fe1b189864ec2a8083940b",
+  "tags": [
+    "Social"
+  ],
+  "icon_url": "https://docs.postiz.com/_next/image?url=%2Flogo%2Fdark.png&w=256&q=75"
+}

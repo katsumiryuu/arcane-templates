@@ -1,0 +1,14 @@
+services:
+  thunderbird:
+    image: linuxserver/thunderbird:latest
+    container_name: thunderbird
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/thunderbird/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

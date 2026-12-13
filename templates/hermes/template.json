@@ -1,0 +1,14 @@
+{
+  "id": "hermes",
+  "name": "Hermes Agent",
+  "description": "Hermes Agent (Nous Research), a self-improving AI agent with a learning loop (skills from experience), cron, hooks, and a web dashboard. Official image, single container + `/opt/data` volume (sessions, memories, skills, config all persist).",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/hermes/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/hermes/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "030fcb4c1f05c09d9a0da762b9e5c5edb48aa138190d86900133b216f1caf6cb",
+  "tags": [
+    "AI-Agents"
+  ]
+}

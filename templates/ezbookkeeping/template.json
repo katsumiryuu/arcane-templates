@@ -1,0 +1,15 @@
+{
+  "id": "ezbookkeeping",
+  "name": "ezBookkeeping",
+  "description": "Personal finance app for logging what you spend and earn across accounts and currencies, with receipt photos, scheduled transactions and charts. Imports bank statement files, GnuCash and Firefly III, and installs on a phone like an app. Source: https://github.com/mayswind/ezbookkeeping",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/ezbookkeeping/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ezbookkeeping/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "d2e2dad9a964ea9ec4600ffb9adb764fa1a8c77f57d1073e4e8ef347bbcbf66a",
+  "tags": [
+    "Finance"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/mayswind/ezbookkeeping/main/public/touchicon.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "dashdot",
+  "name": "Dashdot",
+  "description": "Dashdot is a modern server dashboard, running on the latest tech, designed with glassmorphism in mind. It is intended to be used for smaller VPS and private servers.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/dashdot.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/dashdot/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "0f09ab2c1be4c1e2c542bf4a3bfd08105e14b5c46806ea89d66a48d713502ee6",
+  "tags": [
+    "System"
+  ],
+  "icon_url": "https://getdashdot.com/img/logo512.png"
+}

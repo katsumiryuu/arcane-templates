@@ -1,0 +1,15 @@
+{
+  "id": "dradis",
+  "name": "Dradis",
+  "description": "Dradis Framework: Collaboration and reporting for IT Security teams http://dradisframework.org",
+  "version": "1.0.0",
+  "author": "https://github.com/SelfhostedPro/selfhosted_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/dradis/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/dradis/.env.example",
+  "documentation_url": "https://github.com/SelfhostedPro/selfhosted_templates/",
+  "content_hash": "c1b4aacaac7c349253ce3b3e7677a410d186c3a3a08d6530954b023ba5f989e6",
+  "tags": [
+    "Security"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/SelfhostedPro/selfhosted_templates/master/Images/dradis-logo.png"
+}

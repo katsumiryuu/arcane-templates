@@ -1,0 +1,16 @@
+{
+  "id": "tailscale-2",
+  "name": "Tailscale (stack)",
+  "description": "Tailscale lets you easily manage access to private resources, quickly SSH into devices on your network, and work securely from anywhere in the world.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/tailscale.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/tailscale-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "fc7445baf097a7399de66ef1b63e41dc35b0f2612c89b1050e59d2d27f42aba5",
+  "tags": [
+    "Network",
+    "VPN"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/tailscale.jpg"
+}

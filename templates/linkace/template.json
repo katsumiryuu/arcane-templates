@@ -1,0 +1,16 @@
+{
+  "id": "linkace",
+  "name": "LinkAce",
+  "description": "Bookmark archive for keeping links you want to come back to, with tags, lists, notes, private or shared links, a browser bookmarklet, imports from any browser, and regular checks for links that have died. Source: https://github.com/Kovah/LinkAce",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/linkace/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/linkace/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "1abe5b14a2f337b8f335b9c5432e450df03394705a6ba023c920bfdf61dde943",
+  "tags": [
+    "Productivity",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Kovah/LinkAce/2.x/public/apple-touch-icon.png"
+}

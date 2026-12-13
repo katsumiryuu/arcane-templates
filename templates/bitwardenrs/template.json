@@ -1,0 +1,16 @@
+{
+  "id": "bitwardenrs",
+  "name": "Bitwarden RS",
+  "description": "This is a Bitwarden server API implementation written in Rust compatible with upstream Bitwarden clients*, perfect for self-hosted deployment where running the official resource-heavy service might not be ideal..",
+  "version": "1.0.0",
+  "author": "https://github.com/mikestraney/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/bitwardenrs/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/bitwardenrs/.env.example",
+  "documentation_url": "https://github.com/mikestraney/portainer-templates/",
+  "content_hash": "d358d6ba52a55e3bf4f341e829d4aa4e3258b7e07a31d7284ad36f1772d2b956",
+  "tags": [
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/mikestraney/portainer-templates/master/Images/bitwarden.png"
+}

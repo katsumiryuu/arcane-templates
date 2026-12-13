@@ -1,0 +1,15 @@
+{
+  "id": "flowise",
+  "name": "Flowise",
+  "description": "Flowise - the visual builder for LLM apps: drag-and-drop chatflows and agentflows over 100+ integrations (models, vector stores, tools), with APIs and embeddable chat widgets. One app container + a managed Postgres.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/flowise/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/flowise/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "62c88ed9f3a436686121920c4c849262185821d0be3a1d59cde8e3d8aa4ecdeb",
+  "tags": [
+    "LLM-Infrastructure"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/flowise.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "castopod",
+  "name": "Castopod",
+  "description": "Castopod is a free and open-source hosting platform made for podcasters.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/castopod.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/castopod/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "4f88e2d97a93f8563a3aa50f5974046324cc5c4821563f39ae8e184f7966e273",
+  "tags": [
+    "Podcast"
+  ],
+  "icon_url": "https://pbs.twimg.com/profile_images/1313854745161932800/w_qe6Qq6_400x400.png"
+}

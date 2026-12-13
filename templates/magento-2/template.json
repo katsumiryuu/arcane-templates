@@ -1,0 +1,15 @@
+{
+  "id": "magento-2",
+  "name": "Magento 2",
+  "description": "Open-source e-commerce platform",
+  "version": "1.0.0",
+  "author": "https://github.com/mikestraney/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/magento-2/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/magento-2/.env.example",
+  "documentation_url": "https://github.com/mikestraney/portainer-templates/",
+  "content_hash": "3e60404d147dff72bc358546575ac8bab5c8d08a658fe1827444d3c0e4704461",
+  "tags": [
+    "CMS"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/magento.png"
+}

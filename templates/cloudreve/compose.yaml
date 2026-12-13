@@ -1,0 +1,9 @@
+services:
+  cloudreve:
+    image: cloudreve/cloudreve:v4
+    container_name: cloudreve
+    restart: unless-stopped
+    ports:
+    - 5212:5212/tcp
+    volumes:
+    - /cloudreve/data

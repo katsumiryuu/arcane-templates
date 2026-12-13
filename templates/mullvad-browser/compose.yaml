@@ -1,0 +1,15 @@
+services:
+  mullvad-browser:
+    image: linuxserver/mullvad-browser:latest
+    container_name: mullvad-browser
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/mullvad-browser/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      LOCAL_NET: ${LOCAL_NET}

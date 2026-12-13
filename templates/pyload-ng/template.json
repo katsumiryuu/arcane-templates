@@ -1,0 +1,15 @@
+{
+  "id": "pyload-ng",
+  "name": "Pyload-ng",
+  "description": "[pyLoad](https://pyload.net/) is a Free and Open Source download manager written in Python and designed to be extremely lightweight, easily extensible and fully manageable via web.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pyload-ng/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pyload-ng/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "c46e85dfd46fa93e6a7fa3f3970c2855297d6d366a44f383f2637c556cc95c56",
+  "tags": [
+    "Downloaders"
+  ],
+  "icon_url": "https://github.com/linuxserver/docker-templates/raw/master/linuxserver.io/img/pyload-logo.png"
+}

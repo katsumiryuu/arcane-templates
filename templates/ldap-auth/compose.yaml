@@ -1,0 +1,17 @@
+services:
+  ldap-auth:
+    image: linuxserver/ldap-auth:latest
+    container_name: ldap-auth
+    restart: unless-stopped
+    ports:
+    - 8888:8888/tcp
+    - 9000:9000/tcp
+    volumes:
+    - /srv/lsio/ldap-auth/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      FERNETKEY: ${FERNETKEY}
+      CERTFILE: ${CERTFILE}
+      KEYFILE: ${KEYFILE}

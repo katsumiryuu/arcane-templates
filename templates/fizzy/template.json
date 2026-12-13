@@ -1,0 +1,15 @@
+{
+  "id": "fizzy",
+  "name": "Fizzy",
+  "description": "Fizzy - 37signals' free, open-source kanban: fast, focused boards for bugs, issues, ideas, and small projects.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/fizzy/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/fizzy/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "8c54428189f278308b6984f5fcdb3e47e962eed55c4acd4ae52d45f2a4511f17",
+  "tags": [
+    "Productivity-Pm"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/fizzy.png"
+}

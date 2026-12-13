@@ -1,0 +1,16 @@
+{
+  "id": "kitchenowl",
+  "name": "KitchenOwl",
+  "description": "Grocery list and recipe manager for households, with shopping lists that sync live between everyone, recipes you can add to the list in one go, a meal planner and shared expenses. Source: https://github.com/TomBursch/kitchenowl",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/kitchenowl/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/kitchenowl/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "992a6d32c74e83eb0381b9450cb1009272430e573fd39958dd26201430c8f5de",
+  "tags": [
+    "Productivity",
+    "Finance"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/TomBursch/kitchenowl/main/kitchenowl/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png"
+}

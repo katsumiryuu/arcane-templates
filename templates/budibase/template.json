@@ -1,0 +1,18 @@
+{
+  "id": "budibase",
+  "name": "Budibase",
+  "description": "Budibase allows no-code users to build apps quickly, with more functionality available with a little bit of inline code.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/budibase.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/budibase/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "0a1e34e37675be15ff9ef3b09d23ca391cc9478974db04c54f19c7eb95f785c1",
+  "tags": [
+    "Productivity",
+    "Development",
+    "Low-Code",
+    "No-Code"
+  ],
+  "icon_url": "https://files.readme.io/593b386-budibase-logo-website.svg"
+}

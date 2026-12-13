@@ -1,0 +1,15 @@
+{
+  "id": "codiad",
+  "name": "Codiad",
+  "description": "Codiad is a web-based IDE framework with a small footprint and minimal requirements.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/codiad/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/codiad/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "c0c755ce8431eb7b7bf81c93b1d18e2d3d702dbb0bda2b9d4105dcc3912e5295",
+  "tags": [
+    "Productivity"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/codiad-icon.png"
+}

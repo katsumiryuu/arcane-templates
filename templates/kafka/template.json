@@ -1,0 +1,15 @@
+{
+  "id": "kafka",
+  "name": "Apache Kafka",
+  "description": "3-node Apache Kafka cluster in KRaft mode (no ZooKeeper) with Kafbat UI, deployable locally with plain Docker Compose or to Miget as a compose stack.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/kafka/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/kafka/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "b0b0642bd77b32e53bec084c0f67af8a58b21cac4cf9cc2b1d6efdd979e7c3e6",
+  "tags": [
+    "Streaming-Messaging"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/apache-kafka.png"
+}

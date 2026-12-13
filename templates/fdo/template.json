@@ -1,0 +1,15 @@
+{
+  "id": "fdo",
+  "name": "FDO",
+  "description": "FDO",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/stacks/fdo/docker-stack.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/fdo/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "ae2e3f147124111354e513ef59644c4cac4c3d30d2954534dec31fae4a5cf8f1",
+  "tags": [
+    "other"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/intel.png"
+}

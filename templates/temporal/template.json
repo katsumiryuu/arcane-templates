@@ -1,0 +1,14 @@
+{
+  "id": "temporal",
+  "name": "Temporal",
+  "description": "Temporal - durable execution: write workflows as ordinary code and Temporal makes them crash-proof, with automatic retries, timers that survive restarts, and a complete event history.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/temporal/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/temporal/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "6ae3e4af1f26d0c17afa91560c03fe05ecc4d745940000e45879ae265a1202d9",
+  "tags": [
+    "Automation-Jobs"
+  ]
+}

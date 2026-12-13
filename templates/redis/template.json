@@ -1,0 +1,15 @@
+{
+  "id": "redis",
+  "name": "Redis (stack)",
+  "description": "Redis - the in-memory data store used for caching, queues, pub/sub, streams, rate-limiting, and rich data structures. This is a single node, password-protected, with append-only persistence on a volume.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/redis/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/redis/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "145b8efafb2639a6d9b76ee537fdc45d903f6e91f9521fa7cb8df28c05587ab0",
+  "tags": [
+    "Caches-Key-Value"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/redis.png"
+}

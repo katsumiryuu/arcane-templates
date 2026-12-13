@@ -1,0 +1,15 @@
+{
+  "id": "neko",
+  "name": "Neko",
+  "description": "Simple room management system for n.eko. Self hosted rabb.it alternative. --Please add .env file as stated in neko.yml",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/neko.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/neko/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "0462cf6498aa13c5302fdd560ed1a8bf0938fed510a6fce9e8afe3fdbb37b320",
+  "tags": [
+    "Other"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/m1k1o/neko/master/docs/_media/logo.png"
+}

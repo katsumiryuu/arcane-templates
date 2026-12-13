@@ -1,0 +1,16 @@
+{
+  "id": "baserow",
+  "name": "Baserow (container)",
+  "description": "Open source no-code database and Airtable alternative",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/baserow/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/baserow/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "404588420f04708773c8711c49c29080203123798da86d5f232f0c8369cff8b3",
+  "tags": [
+    "Downloaders",
+    "Tools"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/baserow.png"
+}

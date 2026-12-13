@@ -1,0 +1,14 @@
+services:
+  stump:
+    image: aaronleopold/stump:latest
+    container_name: stump
+    restart: unless-stopped
+    ports:
+    - 10801:10801/tcp
+    volumes:
+    - /config
+    - /data
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      STUMP_CONFIG_DIR: ${STUMP_CONFIG_DIR}

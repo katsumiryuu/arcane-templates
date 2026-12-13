@@ -1,0 +1,29 @@
+services:
+  swag:
+    image: linuxserver/swag:latest
+    container_name: swag
+    restart: unless-stopped
+    ports:
+    - 443:443/tcp
+    - 80:80/tcp
+    - 443:443/udp
+    volumes:
+    - /srv/lsio/swag/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      URL: ${URL}
+      VALIDATION: ${VALIDATION}
+      SUBDOMAINS: ${SUBDOMAINS}
+      CERTPROVIDER: ${CERTPROVIDER}
+      CERT_PROFILE: ${CERT_PROFILE}
+      DNSPLUGIN: ${DNSPLUGIN}
+      PROPAGATION: ${PROPAGATION}
+      EMAIL: ${EMAIL}
+      ONLY_SUBDOMAINS: ${ONLY_SUBDOMAINS}
+      EXTRA_DOMAINS: ${EXTRA_DOMAINS}
+      STAGING: ${STAGING}
+      DISABLE_F2B: ${DISABLE_F2B}
+      SWAG_AUTORELOAD: ${SWAG_AUTORELOAD}
+      SWAG_AUTORELOAD_WATCHLIST: ${SWAG_AUTORELOAD_WATCHLIST}

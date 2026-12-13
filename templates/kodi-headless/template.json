@@ -1,0 +1,15 @@
+{
+  "id": "kodi-headless",
+  "name": "Kodi Headless",
+  "description": "Headless installation of Kodi™ (formerly known as XBMC™), to enable library updates.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/kodi-headless/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/kodi-headless/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "37e64e387eaf44c9a045e74bd5c07466ad5034d72580c54e8cd22d2bb30313f9",
+  "tags": [
+    "Video"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/kodi-icon.png"
+}

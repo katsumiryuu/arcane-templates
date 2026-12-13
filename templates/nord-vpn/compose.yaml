@@ -1,0 +1,18 @@
+services:
+  nord-vpn:
+    image: azinchen/nordvpn:latest
+    container_name: nord-vpn
+    restart: unless-stopped
+    privileged: true
+    ports:
+    - 8080:80/tcp
+    environment:
+      USER: ${USER}
+      PASS: ${PASS}
+      COUNTRY: ${COUNTRY}
+      GROUP: ${GROUP}
+      RANDOM_TOP: ${RANDOM_TOP}
+      RECREATE_VPN_CRON: ${RECREATE_VPN_CRON}
+      CHECK_CONNECTION_URL: ${CHECK_CONNECTION_URL}
+      NETWORK: ${NETWORK}
+      OPENVPN_OPTS: ${OPENVPN_OPTS}

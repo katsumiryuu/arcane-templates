@@ -1,0 +1,15 @@
+{
+  "id": "homarr-2",
+  "name": "Homarr (stack)",
+  "description": "Simplify the management of your server with Homarr - a sleek, modern dashboard that puts all of your apps and services at your fingertips.\n\nSource: https://github.com/ajnart/homarr",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/homarr.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/homarr-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "aece7099eebdea0ecbd8655abd95fb197d1915e033d717e96c1a610ac087fdb2",
+  "tags": [
+    "Dashboard"
+  ],
+  "icon_url": "https://homarr.dev/img/logo.svg"
+}

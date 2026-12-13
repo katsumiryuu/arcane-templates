@@ -1,0 +1,16 @@
+{
+  "id": "gotosocial",
+  "name": "GoToSocial",
+  "description": "An ActivityPub social network server written in Go, providing a lightweight alternative to Mastodon. Source: https://codeberg.org/superseriousbusiness/gotosocial",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/gotosocial/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/gotosocial/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "06e0eeaaeda93adbbef58b55a85fd7e24228fd775a0f93edbfdf966ab2a50170",
+  "tags": [
+    "Social",
+    "Fediverse"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/79751420"
+}

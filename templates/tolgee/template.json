@@ -1,0 +1,16 @@
+{
+  "id": "tolgee",
+  "name": "Tolgee",
+  "description": "Localisation platform for translating your app's strings, with in-context editing, machine translation, screenshots, comments, import and export in most formats, and a CLI and SDKs to sync with your code. Source: https://github.com/tolgee/tolgee-platform",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/tolgee/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/tolgee/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "8446cdcbc6217ea5016d57002a13371eeb0124e031950c4dbc4a19c53827204d",
+  "tags": [
+    "Development",
+    "Productivity"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/tolgee/tolgee-platform/main/webapp/public/favicon.svg"
+}

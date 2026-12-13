@@ -1,0 +1,16 @@
+{
+  "id": "adguardhome-2",
+  "name": "Adguardhome (container)",
+  "description": "AdGuard Home is a network-wide software for blocking ads & tracking.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/adguardhome-2/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/adguardhome-2/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "7c878472113d6dbbffefeff510c2d7ca38be97b9281de866e2145473d2e1a46d",
+  "tags": [
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://developer.asustor.com/uploadIcons/0020_999_1595573028_AdGuardhome_256.png"
+}

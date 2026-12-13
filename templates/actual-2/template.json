@@ -1,0 +1,15 @@
+{
+  "id": "actual-2",
+  "name": "Actual Budget",
+  "description": "Actual - local-first envelope budgeting (the YNAB methodology, open source): budgets live on your devices, end-to-end encrypted, and this server syncs them. MIT, tiny, beloved - PikaPods features it on their homepage.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/actual/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/actual-2/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "72a6ead2bf56261eab00e70bb4ba685482b2310105384726a7a5f682cebd9a6b",
+  "tags": [
+    "Productivity-Pm"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/actual-budget.png"
+}

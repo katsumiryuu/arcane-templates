@@ -1,0 +1,12 @@
+services:
+  gitlab-ce:
+    image: gitlab/gitlab-ce:latest
+    container_name: gitlab-ce
+    ports:
+    - 80/tcp
+    - 443/tcp
+    - 22/tcp
+    volumes:
+    - /etc/gitlab
+    - /var/log/gitlab
+    - /var/opt/gitlab

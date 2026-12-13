@@ -1,0 +1,19 @@
+{
+  "id": "nextcloud-3",
+  "name": "Nextcloud (swarm)",
+  "description": "Where are your photos and documents? With Nextcloud you pick a server of your choice, at home, in a data center or at a provider. And that is where your files will be. Nextcloud runs on that server, protecting your data and giving you access from your desktop or mobile devices.",
+  "version": "1.0.0",
+  "author": "https://github.com/mikestraney/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/mikestraney/portainer-templates/main/stacks/nextcloud/docker-stack.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nextcloud-3/.env.example",
+  "documentation_url": "https://github.com/mikestraney/portainer-templates",
+  "content_hash": "fb55d8e3a6764d4cafb3243ebba79fdb9bffaa9f5426e73fe0ba1bd1a3e2110e",
+  "tags": [
+    "Cloud",
+    "Productivity",
+    "Tools",
+    "Other",
+    "Web"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/mikestraney/portainer-templates/master/Images/nextcloud-icon.png"
+}

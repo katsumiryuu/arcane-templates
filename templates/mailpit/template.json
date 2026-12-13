@@ -1,0 +1,15 @@
+{
+  "id": "mailpit",
+  "name": "Mailpit",
+  "description": "Mailpit - the modern dev mail catcher (MailHog's actively-maintained successor, MIT): an SMTP sink plus a fast web UI with search, HTML preview, link checking, and an API. Stop sending test emails to real inboxes.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/mailpit/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mailpit/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "60c79dfe8e4ab5f5fa3e3306dc977df94c1da0de4d36bf083a782005c085c969",
+  "tags": [
+    "Email-Newsletters"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/mailpit.png"
+}

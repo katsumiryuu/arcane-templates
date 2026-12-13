@@ -1,0 +1,15 @@
+{
+  "id": "ironfunctions-ui",
+  "name": "IronFunctions UI",
+  "description": "Open-source user interface for IronFunctions",
+  "version": "1.0.0",
+  "author": "https://github.com/mikestraney/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ironfunctions-ui/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ironfunctions-ui/.env.example",
+  "documentation_url": "https://github.com/mikestraney/portainer-templates/",
+  "content_hash": "b4ca3e097514e4f717129f2e4e35cb06def9542c4b38b04185c2ee049e77ebeb",
+  "tags": [
+    "Serverless"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/ironfunctions.png"
+}

@@ -1,0 +1,23 @@
+services:
+  transmission:
+    image: linuxserver/transmission:latest
+    container_name: transmission
+    restart: unless-stopped
+    ports:
+    - 9091:9091/tcp
+    - 51413:51413/tcp
+    - 51413:51413/udp
+    volumes:
+    - /srv/lsio/transmission/config:/config
+    - /srv/lsio/transmission/downloads:/downloads
+    - /srv/lsio/transmission/watch:/watch
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      TRANSMISSION_WEB_HOME: ${TRANSMISSION_WEB_HOME}
+      USER: ${USER}
+      PASS: ${PASS}
+      WHITELIST: ${WHITELIST}
+      PEERPORT: ${PEERPORT}
+      HOST_WHITELIST: ${HOST_WHITELIST}

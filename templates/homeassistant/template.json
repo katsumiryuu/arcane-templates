@@ -1,0 +1,15 @@
+{
+  "id": "homeassistant",
+  "name": "Homeassistant",
+  "description": "[Home Assistant Core](https://www.home-assistant.io/) - Open source home automation that puts local control and privacy first. Powered by a worldwide community of tinkerers and DIY enthusiasts. Perfect to run on a Raspberry Pi or a local server",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/homeassistant/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/homeassistant/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "af93a7490cbd93bd7e5b0210cc876bc9cbfa1d754a29b793ad9a2a19125cdc86",
+  "tags": [
+    "Home-Automation"
+  ],
+  "icon_url": "https://github.com/home-assistant/home-assistant.io/raw/next/source/images/favicon-192x192-full.png"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "pritunl",
+  "name": "Pritunl",
+  "description": "Pritunl container built on Alpine Linux. Supports IPv6 and running behind a reverse proxy. This container requires an external Mongo DB and should be run via Docker Compose or other orchestration.",
+  "version": "1.0.0",
+  "author": "https://github.com/SelfhostedPro/selfhosted_templates/",
+  "compose_url": "https://raw.githubusercontent.com/SelfhostedPro/selfhosted_templates/main/Template/Stack/pritunl.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pritunl/.env.example",
+  "documentation_url": "https://github.com/SelfhostedPro/selfhosted_templates",
+  "content_hash": "262d187c0b05814f63ef94b0ee88969828d3163dbd085479f3a6e8656f91933e",
+  "tags": [
+    "VPN",
+    "Tools",
+    "Other",
+    "Web"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/SelfhostedPro/selfhosted_templates/pritunl/Images/pritunl.png"
+}

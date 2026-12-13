@@ -1,0 +1,17 @@
+{
+  "id": "ai-marketplace-monitor",
+  "name": "AI Marketplace Monitor",
+  "description": "Watch Facebook Marketplace for the items you want, rate each new listing with AI, and get notified of good deals. Source: https://github.com/BoPeng/ai-marketplace-monitor",
+  "version": "1.0.0",
+  "author": "https://github.com/BoPeng/ai-marketplace-monitor/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ai-marketplace-monitor/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ai-marketplace-monitor/.env.example",
+  "documentation_url": "https://github.com/BoPeng/ai-marketplace-monitor/",
+  "content_hash": "7325b8613ad428f01b341b22a6eedbe4dddc74ce6e22fafd0d484ec2fe74aa75",
+  "tags": [
+    "Productivity",
+    "Tools",
+    "AI"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/BoPeng/ai-marketplace-monitor/main/docs/icon.png"
+}

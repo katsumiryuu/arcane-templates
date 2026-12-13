@@ -1,0 +1,15 @@
+{
+  "id": "your-spotify-2",
+  "name": "Your_spotify (stack)",
+  "description": "YourSpotify is a self-hosted application that tracks what you listen and offers you a dashboard to explore statistics about it!\n\nSource: https://github.com/Yooooomi/your_spotify",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/your_spotify.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/your-spotify-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "476b3c4167d612febb9c52c053e800135b1d1dcfb3cb2630359382906b4f9b8f",
+  "tags": [
+    "Music",
+    "Monitoring"
+  ]
+}

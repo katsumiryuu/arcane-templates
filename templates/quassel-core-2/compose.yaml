@@ -1,0 +1,12 @@
+services:
+  quassel-core-2:
+    image: linuxserver/quassel-core:latest
+    container_name: quassel-core-2
+    ports:
+    - 4242/tcp
+    volumes:
+    - /config
+    environment:
+      PGID: ${PGID}
+      PUID: ${PUID}
+      TZ: ${TZ}

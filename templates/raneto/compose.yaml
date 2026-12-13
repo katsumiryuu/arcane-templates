@@ -1,0 +1,13 @@
+services:
+  raneto:
+    image: linuxserver/raneto:latest
+    container_name: raneto
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    volumes:
+    - /srv/lsio/raneto/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

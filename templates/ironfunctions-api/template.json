@@ -1,0 +1,15 @@
+{
+  "id": "ironfunctions-api",
+  "name": "IronFunctions API",
+  "description": "Open-source serverless computing platform",
+  "version": "1.0.0",
+  "author": "https://github.com/mikestraney/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ironfunctions-api/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ironfunctions-api/.env.example",
+  "documentation_url": "https://github.com/mikestraney/portainer-templates/",
+  "content_hash": "db6c8d56570c690a5b3ce14651f1fbd6d727489d5bf54d1492d839816ba78ca2",
+  "tags": [
+    "Serverless"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/ironfunctions.png"
+}

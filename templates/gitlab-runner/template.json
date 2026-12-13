@@ -1,0 +1,15 @@
+{
+  "id": "gitlab-runner",
+  "name": "GitLab Runner",
+  "description": "A self-hosted GitLab Runner in shell mode: jobs run inside this container, your own compute, no CI-minute quota. Registers itself on first boot and persists registration on a volume.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/gitlab-runner/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/gitlab-runner/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "cd30d666f0d6eb0249ebca860acded48159d9e38066105b7c0e608ba1e85a463",
+  "tags": [
+    "Dev-Tools"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/gitlab.png"
+}

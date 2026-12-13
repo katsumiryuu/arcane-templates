@@ -1,0 +1,15 @@
+{
+  "id": "litmus-edge-digital-factory-demo",
+  "name": "Litmus Edge Digital Factory Demo",
+  "description": "Demo System for Litmus Edge. Litmus Edge is an edge data platform that enables industrial AI at scale. It connects, processes, and analyzes real-time OT data at the edge to power smart manufacturing. Note: Requires 5GB Disk Space / 3GB RAM available on the Host for deployment to succeed.",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/edge/litmusedge_dfd/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/litmus-edge-digital-factory-demo/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "9801534eaedb114c7a5fda60539ea68c1f17472b3a4f175ccb003726f5aae8d3",
+  "tags": [
+    "edge"
+  ],
+  "icon_url": "https://www.gravatar.com/avatar/3c545a4e847eb960bfc9bf5bf877c979?s=120&r=g&d=404"
+}

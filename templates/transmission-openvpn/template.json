@@ -1,0 +1,17 @@
+{
+  "id": "transmission-openvpn",
+  "name": "Transmission OpenVPN v3",
+  "description": "This container contains OpenVPN and Transmission with a configuration\nwhere Transmission is running only when OpenVPN has an active tunnel.\nIt bundles configuration files for many popular VPN providers to make the setup easier.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/transmission-openvpn/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/transmission-openvpn/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "03a6132d1d1e71f447a9b1ac1bb0fc06a383b48a8bc11951b426dd20bd620312",
+  "tags": [
+    "Other",
+    "VPN",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/transmission-icon.png"
+}

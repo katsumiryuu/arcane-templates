@@ -1,0 +1,17 @@
+services:
+  foldingathome:
+    image: linuxserver/foldingathome:latest
+    container_name: foldingathome
+    restart: unless-stopped
+    ports:
+    - 80:80/tcp
+    - 7396:7396/tcp
+    volumes:
+    - /srv/lsio/foldingathome/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      ACCOUNT_TOKEN: ${ACCOUNT_TOKEN}
+      MACHINE_NAME: ${MACHINE_NAME}
+      CLI_ARGS: ${CLI_ARGS}

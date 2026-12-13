@@ -1,0 +1,15 @@
+{
+  "id": "webtrees",
+  "name": "Webtrees",
+  "description": "Webtrees is the web’s leading online collaborative genealogy application. [GEDCOM files support]",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/webtrees.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/webtrees/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "2d8b8b0258aafc2dabefeabc23c450386a6f243d51835a520e21dcb3e1ecad9e",
+  "tags": [
+    "Social"
+  ],
+  "icon_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Logo_webtrees.svg/400px-Logo_webtrees.svg.png"
+}

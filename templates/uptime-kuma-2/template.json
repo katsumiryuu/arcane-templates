@@ -1,0 +1,16 @@
+{
+  "id": "uptime-kuma-2",
+  "name": "Uptime Kuma (stack)",
+  "description": "It is a self-hosted monitoring tool like Uptime Robot",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/uptimekuma.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/uptime-kuma-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "afac0259522817e38f909317b80e926d70bbbd6d37b450134e6001a15327089c",
+  "tags": [
+    "Tools",
+    "Network"
+  ],
+  "icon_url": "https://images.opencollective.com/uptime-kuma/29c5113/logo/256.png"
+}

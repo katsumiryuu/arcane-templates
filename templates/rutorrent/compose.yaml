@@ -1,0 +1,22 @@
+services:
+  rutorrent:
+    image: crazymax/rtorrent-rutorrent:latest
+    container_name: rutorrent
+    restart: unless-stopped
+    ports:
+    - 6881:6881/udp
+    - 8000:8000/tcp
+    - 8080:8080/tcp
+    - 9001:9000/tcp
+    - 50000:50000/tcp
+    volumes:
+    - /portainer/Files/AppData/Config/ruTorrent/config:/config
+    - /portainer/Downloads:/downloads
+    - /portainer/Files/AppData/Config/ruTorrent/passwd:/passwd
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      MAX_FILE_UPLOADS: ${MAX_FILE_UPLOADS}
+      RT_LOG_LEVEL: ${RT_LOG_LEVEL}
+      RU_REMOVE_CORE_PLUGINS: ${RU_REMOVE_CORE_PLUGINS}

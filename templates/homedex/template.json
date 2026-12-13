@@ -1,0 +1,17 @@
+{
+  "id": "homedex",
+  "name": "Homedex",
+  "description": "Read-only inventory for your homelab: services, hosts, ports, routes, certificates, domains and changes, discovered from Docker, Proxmox VE, Tailscale and your reverse proxy. It never starts, stops or reconfigures anything. Source: https://github.com/HarshShah0203/homedex",
+  "version": "1.0.0",
+  "author": "https://github.com/HarshShah0203/homedex/",
+  "compose_url": "https://raw.githubusercontent.com/HarshShah0203/homedex/main/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/homedex/.env.example",
+  "documentation_url": "https://github.com/HarshShah0203/homedex",
+  "content_hash": "28b97c4ce93a644d1e6c595604f7d431b7134676e617a9585d3c47bcd21d17ed",
+  "tags": [
+    "Docker",
+    "Monitoring",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/HarshShah0203/homedex/main/docs/brand/homedex-icon-256.png"
+}

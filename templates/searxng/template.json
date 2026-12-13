@@ -1,0 +1,16 @@
+{
+  "id": "searxng",
+  "name": "SearXNG (container)",
+  "description": "Open-Source Privacy-respecting metasearch engine",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/searxng/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/searxng/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "ee5ca4074226f4095357b3ab4e8308da5d15900e7b831bc99c39ba80e0bf0d91",
+  "tags": [
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/searx.png"
+}

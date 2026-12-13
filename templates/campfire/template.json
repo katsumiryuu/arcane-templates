@@ -1,0 +1,14 @@
+{
+  "id": "campfire",
+  "name": "Campfire",
+  "description": "Campfire - 37signals' free, open-source group chat: rooms, direct messages, file sharing, full-text search, @mentions, sounds, and Web Push. It was the first ONCE app (a one-time paid product) and is now MIT-licensed and free.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/campfire/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/campfire/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "7c436f9d08a8ae0d135d5cb80be1d9ec1dec9db1b81ba28d9ec97c19b6b5ffbe",
+  "tags": [
+    "Business-Apps"
+  ]
+}

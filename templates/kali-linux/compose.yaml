@@ -1,0 +1,14 @@
+services:
+  kali-linux:
+    image: linuxserver/kali-linux:latest
+    container_name: kali-linux
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/kali-linux/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

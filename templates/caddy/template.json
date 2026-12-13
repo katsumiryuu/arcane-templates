@@ -1,0 +1,15 @@
+{
+  "id": "caddy",
+  "name": "Caddy",
+  "description": "Open-source web server with automatic HTTPS written in Go",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/caddy/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/caddy/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "c3347f389986033320adbf2e8b033bbc0af4d9ef843a23fcecf27bc91cfce207",
+  "tags": [
+    "Webserver"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/caddy.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "drupal",
+  "name": "Drupal",
+  "description": "Open-source content management framework",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/drupal/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/drupal/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "aab02f6bb000a6e3acd4478bd3a44161e2c1320fc5f1dad340104fcb7b47a8c5",
+  "tags": [
+    "CMS"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/drupal.png"
+}

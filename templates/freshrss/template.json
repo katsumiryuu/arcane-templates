@@ -1,0 +1,15 @@
+{
+  "id": "freshrss",
+  "name": "Freshrss",
+  "description": "[Freshrss](https://freshrss.org/) is a free, self-hostable aggregator for rss feeds.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/freshrss/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/freshrss/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "ecef558d294ee847963eae605a4246da9a0229457f6da07168ea2e2fb07d829a",
+  "tags": [
+    "RSS"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/freshrss-banner.png"
+}

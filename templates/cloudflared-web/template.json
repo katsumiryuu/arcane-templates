@@ -1,0 +1,16 @@
+{
+  "id": "cloudflared-web",
+  "name": "Cloudflared-web",
+  "description": "A docker image that packages both cloudflared cli and a simple Web UI to easily start or stop remotely-managed Cloudflare tunnel. Source: https://github.com/WisdomSky/Cloudflared-web",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cloudflared-web/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cloudflared-web/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "855bbcce98332c24db489f0fba0cf2602fbc2a53d3f198d8011748b592274cb6",
+  "tags": [
+    "Networking",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/WisdomSky/Cloudflared-web/refs/heads/main/app/frontend/public/cloudflare.ico"
+}

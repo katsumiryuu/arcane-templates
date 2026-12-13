@@ -1,0 +1,15 @@
+{
+  "id": "minio",
+  "name": "MinIO (stack)",
+  "description": "MinIO, S3-compatible object storage, single node + 20 GB volume, with the web console as the public entrypoint.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/minio/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/minio/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "dd5129b9fa8ba284ce6b937190f223454efa3c6711694da34095e3e6e9cd34e2",
+  "tags": [
+    "Object-Storage"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/minio.png"
+}

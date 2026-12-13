@@ -1,0 +1,15 @@
+{
+  "id": "mailpile",
+  "name": "Mailpile",
+  "description": "Mailpile is an e-mail client!/search engine and a personal webmail server/easy way to encrypt your e-mail/easy way to encrypt your e-mail",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/mailpile.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mailpile/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "db4103758c70620495ad2e20c7bbc2a0133efe1f42c6e433a21cb79e3838e904",
+  "tags": [
+    "Email"
+  ],
+  "icon_url": "https://www.mailpile.is/img/icon-512x512.png"
+}

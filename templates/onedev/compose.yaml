@@ -1,0 +1,10 @@
+services:
+  onedev:
+    image: 1dev/server:17
+    container_name: onedev
+    restart: unless-stopped
+    ports:
+    - 6610:6610/tcp
+    - 6611:6611/tcp
+    volumes:
+    - /opt/onedev

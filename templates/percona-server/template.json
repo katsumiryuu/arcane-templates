@@ -1,0 +1,14 @@
+{
+  "id": "percona-server",
+  "name": "Percona Server",
+  "description": "Percona Server for MySQL - a free, fully MySQL-compatible drop-in with extra instrumentation (detailed `INFORMATION_SCHEMA` and `PERFORMANCE_SCHEMA` tables), improved diagnostics, and performance enhancements.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/percona-server/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/percona-server/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "890712fa7e734a10bba30e7d9e4277790e82fcc57485a17ffeca5c2808b696ad",
+  "tags": [
+    "Database"
+  ]
+}

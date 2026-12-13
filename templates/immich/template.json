@@ -1,0 +1,16 @@
+{
+  "id": "immich",
+  "name": "Immich",
+  "description": "Immich is a high performance self-hosted photo and video backup solution.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/immich.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/immich/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "a33609210e3f1dd4541f6f1e46084dd549269bde9b1127074ff6f00b5529f7a2",
+  "tags": [
+    "Photos",
+    "AI"
+  ],
+  "icon_url": "https://github.com/immich-app/immich/raw/main/design/immich-logo.svg"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "redis-cluster",
+  "name": "Redis Cluster (stack)",
+  "description": "Redis Cluster - horizontally-scaled Redis where the keyspace is partitioned across multiple master shards, each with a replica. This template runs 6 nodes (3 masters + 3 replicas) and a one-shot init that forms the cluster.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/redis-cluster/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/redis-cluster/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "86e052889c49ea59e33cbfc363a76292188899825b2bc61b25da030ea4c6f78e",
+  "tags": [
+    "Caches-Key-Value"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/redis.png"
+}

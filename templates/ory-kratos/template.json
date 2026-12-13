@@ -1,0 +1,16 @@
+{
+  "id": "ory-kratos",
+  "name": "Ory Kratos (Standalone)",
+  "description": "Ory Kratos with Oathkeeper is _the_ developer-friendly, security-hardened and battle-test Identity, User Management and Authentication system for the Cloud.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/ory-kratos-standalone.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ory-kratos/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "57d57af5bef2d5c38c5f1255c4da03fbefb79e642407587b7e445c28d52c8d59",
+  "tags": [
+    "Identity-Management",
+    "Access-Proxy"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/ory/meta/master/static/banners/kratos.svg"
+}

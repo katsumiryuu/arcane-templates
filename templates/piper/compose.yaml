@@ -1,0 +1,20 @@
+services:
+  piper:
+    image: linuxserver/piper:latest
+    container_name: piper
+    restart: unless-stopped
+    ports:
+    - 10200:10200/tcp
+    volumes:
+    - /srv/lsio/piper/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      PIPER_VOICE: ${PIPER_VOICE}
+      LOCAL_ONLY: ${LOCAL_ONLY}
+      PIPER_LENGTH: ${PIPER_LENGTH}
+      PIPER_NOISE: ${PIPER_NOISE}
+      PIPER_NOISEW: ${PIPER_NOISEW}
+      PIPER_SPEAKER: ${PIPER_SPEAKER}
+      NO_STREAMING: ${NO_STREAMING}

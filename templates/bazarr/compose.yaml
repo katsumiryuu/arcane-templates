@@ -1,0 +1,15 @@
+services:
+  bazarr:
+    image: linuxserver/bazarr:latest
+    container_name: bazarr
+    restart: unless-stopped
+    ports:
+    - 6767:6767/tcp
+    volumes:
+    - /srv/lsio/bazarr/config:/config
+    - /srv/lsio/bazarr/movies:/movies
+    - /srv/lsio/bazarr/tv:/tv
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

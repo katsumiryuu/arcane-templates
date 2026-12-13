@@ -1,0 +1,15 @@
+{
+  "id": "ubuntu",
+  "name": "Ubuntu",
+  "description": "Debian-based Linux operating system",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ubuntu/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ubuntu/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "979c908a2a162bfb011465946221f935c356c6e771d048acd1782332e74d4767",
+  "tags": [
+    "Operating-System"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/ubuntu.png"
+}

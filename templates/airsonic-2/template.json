@@ -1,0 +1,16 @@
+{
+  "id": "airsonic-2",
+  "name": "Airsonic (stack)",
+  "description": "Airsonic is a free, web-based media streamer, providing ubiquitious access to your music. Use it to share your music with friends, or to listen to your own music while at work.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/airsonic.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/airsonic-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "4d2e70a176df6cf13f041ec347cfec9cd76eb59ece0abc0a9a719880413f05ee",
+  "tags": [
+    "Audio",
+    "Multimedia"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/airsonic-logo.png"
+}

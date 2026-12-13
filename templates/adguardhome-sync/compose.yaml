@@ -1,0 +1,14 @@
+services:
+  adguardhome-sync:
+    image: linuxserver/adguardhome-sync:latest
+    container_name: adguardhome-sync
+    restart: unless-stopped
+    ports:
+    - 8080:8080/tcp
+    volumes:
+    - /srv/lsio/adguardhome-sync/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      CONFIGFILE: ${CONFIGFILE}

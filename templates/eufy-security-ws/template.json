@@ -1,0 +1,15 @@
+{
+  "id": "eufy-security-ws",
+  "name": "Eufy Security WS",
+  "description": "Eufy Security Web Socket. Edit container and add username & password.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/eufy-security-ws/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/eufy-security-ws/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "ba5a4f4d760e223123c32fe4831fff5081a0375fdc66abb22e1c770f5502f910",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://github.com/bropat/eufy-security-ws/raw/master/docs/_media/eufy-security-ws.png"
+}

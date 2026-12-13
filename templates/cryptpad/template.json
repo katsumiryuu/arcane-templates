@@ -1,0 +1,16 @@
+{
+  "id": "cryptpad",
+  "name": "CryptPad",
+  "description": "Collaboration suite, encrypted and open-source. Source: https://github.com/cryptpad/cryptpad",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/lissy93/portainer-templates/main/sources/stacks/cryptpad.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cryptpad/.env.example",
+  "documentation_url": "https://github.com/lissy93/portainer-templates",
+  "content_hash": "f794a9888fa2a22185df4229f3fd907a6af048df620acb194978ecab92c9ed8f",
+  "tags": [
+    "Productivity",
+    "Cloud"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/20967956"
+}

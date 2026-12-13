@@ -1,0 +1,14 @@
+services:
+  handbrake:
+    image: linuxserver/handbrake:latest
+    container_name: handbrake
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/handbrake/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

@@ -1,0 +1,15 @@
+{
+  "id": "kapowarr",
+  "name": "Kapowarr",
+  "description": "Kapowarr is a software to build and manage a comic book library, fitting in the *arr suite of software.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/kapowarr.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/kapowarr/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "39493a4149a53350af0555e0be5ea2e37d348a2992954e63e79053a1fc0c310e",
+  "tags": [
+    "Ebooks",
+    "Comics"
+  ]
+}

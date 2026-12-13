@@ -1,0 +1,15 @@
+{
+  "id": "forgejo-runner",
+  "name": "Forgejo Runner",
+  "description": "A Forgejo Actions runner in `host` mode - CI for your self-hosted Forgejo or for Codeberg, with jobs running as shell steps in this container (no Docker daemon needed). GitHub-Actions-compatible workflow syntax.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/forgejo-runner/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/forgejo-runner/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "690eb16f8d5948cb454ed5daab019cc93ac52ec9927b68d47d537c39946291ef",
+  "tags": [
+    "Dev-Tools"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/forgejo.png"
+}

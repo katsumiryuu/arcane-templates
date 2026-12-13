@@ -1,0 +1,16 @@
+{
+  "id": "jellyseerr",
+  "name": "Jellyseerr",
+  "description": "Jellyseer is a free and open source software application for managing requests for your media library.",
+  "version": "1.0.0",
+  "author": "https://github.com/Qballjos/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/jellyseerr/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/jellyseerr/.env.example",
+  "documentation_url": "https://github.com/Qballjos/portainer_templates/",
+  "content_hash": "cb128cb847317eda428c315c258bd3aa878f664eceb6b6c28a0af7a27c6049e6",
+  "tags": [
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Qballjos/portainer_templates/master/Images/jellyseerr.png"
+}

@@ -1,0 +1,15 @@
+services:
+  mame:
+    image: linuxserver/mame:latest
+    container_name: mame
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/mame/config:/config
+    - /srv/lsio/mame/mame:ro:/mame:ro
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

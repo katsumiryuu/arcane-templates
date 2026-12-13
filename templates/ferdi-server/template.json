@@ -1,0 +1,15 @@
+{
+  "id": "ferdi-server",
+  "name": "Ferdi Server",
+  "description": "Ferdi is a messaging browser that allows you to combine your favourite messaging services into one application",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/ferdiserver.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ferdi-server/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "4c92eb0f7499f8e6e84f1d84230552dfbf7f1c53404c6328c1e83c478d19f341",
+  "tags": [
+    "Messenger"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/getferdi/server/master/logo.png"
+}

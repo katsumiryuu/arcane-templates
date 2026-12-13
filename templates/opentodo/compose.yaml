@@ -1,0 +1,14 @@
+services:
+  opentodo:
+    image: ghcr.io/opentodoapp/opentodo:stable
+    container_name: opentodo
+    restart: unless-stopped
+    ports:
+    - 8080:8080/tcp
+    volumes:
+    - /data
+    environment:
+      OPENTODO_SETUP_TOKEN: ${OPENTODO_SETUP_TOKEN}
+      OPENTODO_BASE_URL: ${OPENTODO_BASE_URL}
+      OPENTODO_ALLOW_SIGNUP: ${OPENTODO_ALLOW_SIGNUP}
+      OPENTODO_TRUSTED_PROXIES: ${OPENTODO_TRUSTED_PROXIES}

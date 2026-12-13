@@ -1,0 +1,18 @@
+{
+  "id": "jfa-go",
+  "name": "Jellyfin-Accounts",
+  "description": "jfa-go is a user management app for Jellyfin (and now Emby) that provides invite-based account creation as well as other features that make one's instance much easier to manage.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/jfa-go/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/jfa-go/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "e2dec2d271ab4e01aed3fc0fd515335f44c2b5f709e4d7a3f8ae874c7dcf3cdd",
+  "tags": [
+    "Video",
+    "Music",
+    "Photos",
+    "Management"
+  ],
+  "icon_url": "https://github.com/hrfee/jfa-go/raw/main/images/jfa-go-icon.png"
+}

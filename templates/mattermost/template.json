@@ -1,0 +1,15 @@
+{
+  "id": "mattermost",
+  "name": "Mattermost",
+  "description": "Mattermost - open-source team chat: channels, threads, DMs, voice calls, slash commands, integrations, and plugins. Team Edition image on a managed Postgres - it listens on :5000 directly, so no proxy.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/mattermost/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mattermost/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "0da6815811707148ed085caa3c3ab289ba80ba35ddb8efcf804bc099cbe59365",
+  "tags": [
+    "Business-Apps"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/mattermost.png"
+}

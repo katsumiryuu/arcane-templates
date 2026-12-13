@@ -1,0 +1,15 @@
+{
+  "id": "minio-container",
+  "name": "Minio (container)",
+  "description": "A distributed object storage server built for cloud applications and devops",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/minio-container/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/minio-container/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "138ec47b2548c067c206806e14b3d39f632ba5894f68922287be1d0d9093346f",
+  "tags": [
+    "Storage"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/minio.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "huginn",
+  "name": "Huginn",
+  "description": "Create agents that monitor and act on your behalf.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/huginn/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/huginn/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "d34139c2a96b6abc3bf03b42ed7f38dea0e267f4a56bbc35d856431f836cab2c",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/huginn.png"
+}

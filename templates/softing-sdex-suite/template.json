@@ -1,0 +1,15 @@
+{
+  "id": "softing-sdex-suite",
+  "name": "Softing SDEX Suite",
+  "description": "Connect PLCs and CNCs from multiple manufacturers and provide their industrial data to IT applications via OPC UA and MQTT.",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/edge/sdex-suite/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/softing-sdex-suite/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "f0f15a74f5539701c30fab16d2e3507efa593da95944a7afba0a0662a36579e1",
+  "tags": [
+    "edge"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/softing.png"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "easy-appointments",
+  "name": "Easy!Appointments",
+  "description": "Online booking site for appointments: customers pick a service, a provider and a free slot, and you manage it all from a calendar with working hours, breaks and holidays per provider. Syncs with Google or CalDAV calendars. Source: https://github.com/alextselegidis/easyappointments",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/easy-appointments/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/easy-appointments/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "e7dff267b63c1e3eb8539831cc85cb8decd10eea44d7c5c3aed6b5d1d8cb4f62",
+  "tags": [
+    "Productivity",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/alextselegidis/easyappointments/main/logo.png"
+}

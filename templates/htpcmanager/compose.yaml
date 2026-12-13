@@ -1,0 +1,13 @@
+services:
+  htpcmanager:
+    image: linuxserver/htpcmanager:latest
+    container_name: htpcmanager
+    restart: unless-stopped
+    ports:
+    - 8085:8085/tcp
+    volumes:
+    - /srv/lsio/htpcmanager/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

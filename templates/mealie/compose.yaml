@@ -1,0 +1,21 @@
+services:
+  mealie:
+    image: hkotel/mealie:v0.4.3
+    container_name: mealie
+    restart: unless-stopped
+    ports:
+    - 9925:9000/tcp
+    volumes:
+    - /portainer/Files/AppData/Config/mealie:/app/data
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      WEB_CONCURRENCY: ${WEB_CONCURRENCY}
+      MAX_WORKERS: ${MAX_WORKERS}
+      RECIPE_PUBLIC: ${RECIPE_PUBLIC}
+      RECIPE_SHOW_NUTRITION: ${RECIPE_SHOW_NUTRITION}
+      RECIPE_SHOW_ASSETS: ${RECIPE_SHOW_ASSETS}
+      RECIPE_LANDSCAPE_VIEW: ${RECIPE_LANDSCAPE_VIEW}
+      RECIPE_DISABLE_COMMENTS: ${RECIPE_DISABLE_COMMENTS}
+      RECIPE_DISABLE_AMOUNT: ${RECIPE_DISABLE_AMOUNT}

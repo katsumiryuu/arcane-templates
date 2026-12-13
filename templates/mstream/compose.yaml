@@ -1,0 +1,14 @@
+services:
+  mstream:
+    image: linuxserver/mstream:latest
+    container_name: mstream
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    volumes:
+    - /srv/lsio/mstream/config:/config
+    - /srv/lsio/mstream/music:/music
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

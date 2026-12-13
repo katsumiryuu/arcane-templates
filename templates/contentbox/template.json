@@ -1,0 +1,15 @@
+{
+  "id": "contentbox",
+  "name": "ContentBox",
+  "description": "Open-source modular CMS",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/contentbox/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/contentbox/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "5d22a98135f6e7485c1f5f89da846bd100bdc9c86c25acb84b4bcb67b2769c09",
+  "tags": [
+    "CMS"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/ortussolutions-contentbox.png"
+}

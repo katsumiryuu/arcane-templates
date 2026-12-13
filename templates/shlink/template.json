@@ -1,0 +1,15 @@
+{
+  "id": "shlink",
+  "name": "Shlink",
+  "description": "Shlink - a self-hosted URL shortener: short links on your own domain with a full REST API, QR codes, rich visit analytics (with optional GeoIP), tags, device-based redirect rules, and link expiration.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/shlink/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/shlink/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "62145adc68f15c6950cc32bc3620400248b7171901e87d2e9153e7c49768e02b",
+  "tags": [
+    "Business-Apps"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/shlink.png"
+}

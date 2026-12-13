@@ -1,0 +1,16 @@
+{
+  "id": "murmur",
+  "name": "Murmur",
+  "description": "Mumble is a voicechat program for gamers written on top of Qt and Opus. Murmur is the server backend for Mumble.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/murmur/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/murmur/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "0ce5711cacf0dbdb5e6033f7d3754d6b8cde86d7a6d736e0c3c481523bf9368f",
+  "tags": [
+    "Voice",
+    "Chat"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/Mumble-logo.png"
+}

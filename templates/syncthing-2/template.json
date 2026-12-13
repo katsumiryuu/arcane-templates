@@ -1,0 +1,18 @@
+{
+  "id": "syncthing-2",
+  "name": "Syncthing (stack)",
+  "description": "Syncthing replaces proprietary sync and cloud services with something open, trustworthy and decentralized.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/syncthing.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/syncthing-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "482aa3b3ebb0825842357f10bc99ad10264585b119e01b9d473e1d4a082f808b",
+  "tags": [
+    "Sync",
+    "Backup",
+    "Cloud",
+    "Tools"
+  ],
+  "icon_url": "https://github.com/syncthing/syncthing/raw/main/assets/logo-text-128.png"
+}

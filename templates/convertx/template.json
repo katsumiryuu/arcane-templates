@@ -1,0 +1,16 @@
+{
+  "id": "convertx",
+  "name": "ConvertX",
+  "description": "File converter for over a thousand formats, covering images, documents, audio, video and ebooks. Source: https://github.com/C4illin/ConvertX",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/convertx/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/convertx/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "6ebec0f375ab17945be4580579db340283b8029bb6aa7f66cb85a29b8b202b03",
+  "tags": [
+    "Tools",
+    "Documents"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/C4illin/ConvertX/main/public/apple-touch-icon.png"
+}

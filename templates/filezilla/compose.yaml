@@ -1,0 +1,14 @@
+services:
+  filezilla:
+    image: linuxserver/filezilla:latest
+    container_name: filezilla
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/filezilla/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

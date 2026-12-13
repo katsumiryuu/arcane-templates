@@ -1,0 +1,11 @@
+services:
+  apache-answer:
+    image: apache/answer:latest
+    container_name: apache-answer
+    restart: unless-stopped
+    ports:
+    - 9080:80/tcp
+    volumes:
+    - /data
+    environment:
+      TZ: ${TZ}

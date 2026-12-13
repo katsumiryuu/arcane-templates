@@ -1,0 +1,15 @@
+{
+  "id": "shiori-2",
+  "name": "Shiori (stack)",
+  "description": "Shiori is a simple bookmarks manager written in the Go language. Intended as a simple clone of Pocket.You can use it as command line application or as web application.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/shiori.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/shiori-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "36033a4189d92018a9ff03c9351940c78c408b6a6dbf7a7e8f4a5b06ef3f6412",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/go-shiori/shiori/master/docs/readme/cover.png"
+}

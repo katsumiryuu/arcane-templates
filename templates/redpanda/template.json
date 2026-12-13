@@ -1,0 +1,14 @@
+{
+  "id": "redpanda",
+  "name": "Redpanda",
+  "description": "3-broker Redpanda cluster (Kafka-compatible, no ZooKeeper/JVM) with Redpanda Console, deployable locally with plain Docker Compose or to Miget as a compose stack.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/redpanda/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/redpanda/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "2de99a7da11c1e5cf8ff61cbc915aef010dba7132a0cb99fc8a94040d2cc9e1f",
+  "tags": [
+    "Streaming-Messaging"
+  ]
+}

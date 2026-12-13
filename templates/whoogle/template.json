@@ -1,0 +1,15 @@
+{
+  "id": "whoogle",
+  "name": "Whoogle",
+  "description": "Self-hosted, ad-free, privacy-respecting Google metasearch engine.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/whoogle/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/whoogle/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "fd6cb17ceec396e3c2070cab6699410e170a7a98bcfb379b9b15f40945cf1a76",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/whoogle.png"
+}

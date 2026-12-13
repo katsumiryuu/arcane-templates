@@ -1,0 +1,14 @@
+{
+  "id": "pve-exporter",
+  "name": "pve-exporter",
+  "description": "This is an exporter that exposes information gathered from Proxmox VE node for use by the Prometheus monitoring system.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/pve-exporter.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pve-exporter/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "7655788ed8dd1613f21e081baa5fdba941f1de45054fbe6b20560cb920155171",
+  "tags": [
+    "Metrics"
+  ]
+}

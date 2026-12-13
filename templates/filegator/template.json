@@ -1,0 +1,15 @@
+{
+  "id": "filegator",
+  "name": "Filegator",
+  "description": "FileGator is a free, open-source, self-hosted web application for managing files and folders.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/filegator.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/filegator/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "8ff2b10bd3646a6512a48dc3989777092e1360725ab0f7bd8dfa1e7edb8f49ba",
+  "tags": [
+    "Files"
+  ],
+  "icon_url": "https://filegator.io/filegator_logo.svg"
+}

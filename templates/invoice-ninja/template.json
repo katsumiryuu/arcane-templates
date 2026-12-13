@@ -1,0 +1,18 @@
+{
+  "id": "invoice-ninja",
+  "name": "Invoice Ninja (stack)",
+  "description": "Invoices, Expenses and Tasks built with Laravel and Flutter.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/invoice-ninja.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/invoice-ninja/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "a25a6b6efd2aa6bf9373876baf3c19afa188309731c63e8ad8e3ef8ef431966e",
+  "tags": [
+    "Cloud",
+    "Productivity",
+    "Tools",
+    "Web"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/invoice_ninja.png"
+}

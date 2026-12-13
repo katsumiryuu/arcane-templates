@@ -1,0 +1,15 @@
+{
+  "id": "openvpn-as-2",
+  "name": "openvpn-as",
+  "description": "OpenVPN Access Server is a full featured secure network tunneling VPN software solution that integrates OpenVPN server capabilities, enterprise management capabilities, simplified OpenVPN Connect UI, and OpenVPN Client software packages that accommodate Windows, MAC, Linux, Android, and iOS environments.",
+  "version": "1.0.0",
+  "author": "https://github.com/dnburgess/self-hosted-template/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/openvpn-as-2/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/openvpn-as-2/.env.example",
+  "documentation_url": "https://github.com/dnburgess/self-hosted-template/",
+  "content_hash": "8912d0e91856c34496a3a98481a803d7aba5ac127edf8c358947f55b172ed2ce",
+  "tags": [
+    "Other"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/thesugarat/portainer_templates-1/master/Images/openvpn-as-icon.png"
+}

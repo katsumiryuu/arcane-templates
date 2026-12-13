@@ -1,0 +1,15 @@
+{
+  "id": "jenkins",
+  "name": "Jenkins (stack)",
+  "description": "Jenkins LTS - the automation server: pipelines as code, 1,800+ plugins, and webhooks from every forge. Controller with the built-in node, which runs jobs in-controller - the honest shape for small teams on a PaaS.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/jenkins/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/jenkins/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "0207a3099675567a43349f4b38c569226ad52cd3ae5413512cc6cdd8a98519cd",
+  "tags": [
+    "Dev-Tools"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/jenkins.png"
+}

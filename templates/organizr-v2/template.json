@@ -1,0 +1,16 @@
+{
+  "id": "organizr-v2",
+  "name": "Organizr (container)",
+  "description": "Organizr allows you to setup Tabs that will be loaded all in one webpage. You can then work on your server with ease.",
+  "version": "1.0.0",
+  "author": "https://github.com/Qballjos/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/organizr-v2/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/organizr-v2/.env.example",
+  "documentation_url": "https://github.com/Qballjos/portainer_templates/",
+  "content_hash": "0eec41f41402bfd9b5e71e7b2b98c13ed9e2030daea14cf52a20b88c35b4ac39",
+  "tags": [
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Qballjos/portainer_templates/master/Images/organizr-icon.png"
+}

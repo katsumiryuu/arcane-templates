@@ -1,0 +1,15 @@
+{
+  "id": "rawtherapee",
+  "name": "Rawtherapee",
+  "description": "[RawTherapee](https://rawtherapee.com/) is a free, cross-platform raw image processing program!",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/rawtherapee/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/rawtherapee/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "02150969769cc1133d7cfd5c2c67d3fac32f107819594bc19b5d869d3b158956",
+  "tags": [
+    "Image-Editor"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/rawtherapee-logo.png"
+}

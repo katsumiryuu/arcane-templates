@@ -1,0 +1,15 @@
+{
+  "id": "ironfunctions",
+  "name": "IronFunctions",
+  "description": "Open-source serverless computing platform",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/stacks/ironfunctions/docker-stack.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ironfunctions/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "94e9019f4dc8de17fc9329332a7c24f8245ece3302b3ac93f5d69361ab70b53a",
+  "tags": [
+    "Serverless"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/ironfunctions.png"
+}

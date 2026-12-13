@@ -1,0 +1,20 @@
+services:
+  plex-2:
+    image: linuxserver/plex:latest
+    container_name: plex-2
+    privileged: true
+    volumes:
+    - /opt/mediadepot/apps/plex:/config
+    - /media/storage/tvshows:/data/tvshows
+    - /media/storage/movies:/data/movies
+    - /media/storage/music:/data/music
+    - /transcode
+    environment:
+      PGID: ${PGID}
+      PUID: ${PUID}
+      TZ: ${TZ}
+      VERSION: ${VERSION}
+    labels:
+      traefik.enable: 'true'
+      traefik.http.services.plex.loadbalancer.server.port: '32400'
+    network_mode: host

@@ -1,0 +1,16 @@
+{
+  "id": "lidarr",
+  "name": "Lidarr",
+  "description": "[Lidarr](https://github.com/lidarr/Lidarr) is a music collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new tracks from your favorite artists and will grab, sort and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/lidarr/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/lidarr/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "a57c5d30a78db61486726250a2e193db40b204e136ad3a77247b6b9d934afcf6",
+  "tags": [
+    "Media-Management",
+    "Music"
+  ],
+  "icon_url": "https://github.com/lidarr/Lidarr/raw/develop/Logo/400.png"
+}

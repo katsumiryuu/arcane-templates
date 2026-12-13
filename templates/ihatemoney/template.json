@@ -1,0 +1,14 @@
+{
+  "id": "ihatemoney",
+  "name": "I hate money",
+  "description": "I hate money is a web application made to ease shared budget management. It keeps track of who bought what, when, and for whom; and helps to settle the bills.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/ihatemoney.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ihatemoney/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "f7bcaf01b0bcdab5eb8096593c66b4de350433d6a4aa46043fab7b6f9996027a",
+  "tags": [
+    "Finance"
+  ]
+}

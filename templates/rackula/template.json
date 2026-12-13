@@ -1,0 +1,15 @@
+{
+  "id": "rackula",
+  "name": "Rackula",
+  "description": "Plan your rack layout. Drag your devices in, move them around, export it. It runs in your browser. You can close the tab whenever you want",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/rackula.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/rackula/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "e5f397cb0c1753881705ceff7bf3e21260fbdf535e26afa7a12b579be5f700f3",
+  "tags": [
+    "Network"
+  ],
+  "icon_url": "https://github.com/RackulaLives/Rackula/raw/main/assets/Rackula-lockup-dark.svg"
+}

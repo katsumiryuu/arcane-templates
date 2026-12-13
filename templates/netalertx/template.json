@@ -1,0 +1,15 @@
+{
+  "id": "netalertx",
+  "name": "NetAlertX",
+  "description": "WIFI / LAN intruder detector. Scans for devices connected to your network and alerts you if new and unknown devices are found.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/netalertx.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/netalertx/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "52138fb3730067a0b38b1d556317d37211eba58dcdd33e46ada9a5a3488be0c1",
+  "tags": [
+    "Network"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/96159884?s=48&v=4"
+}

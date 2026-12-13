@@ -1,0 +1,16 @@
+{
+  "id": "gathio",
+  "name": "Gathio",
+  "description": "Gathio is a simple, federated, privacy-first event hosting platform.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/gathio.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/gathio/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "b67097d7a9c5d6e337eabd50c9e17b34569b30f08e1c469dbb66a56f4f09666d",
+  "tags": [
+    "Social",
+    "Events"
+  ],
+  "icon_url": "https://gath.io/og-image.jpg"
+}

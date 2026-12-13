@@ -1,0 +1,15 @@
+{
+  "id": "shotcut",
+  "name": "Shotcut",
+  "description": "[Shotcut](https://www.shotcut.org/) is a free, open source, cross-platform video editor.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/shotcut/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/shotcut/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "dce7857a2017cef3331f1e6b0f57ab5cae0c80a6a782bd5ca8df541cd1b56119",
+  "tags": [
+    "Video-Editor"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/shotcut-logo.png"
+}

@@ -1,0 +1,15 @@
+services:
+  firefox:
+    image: linuxserver/firefox:latest
+    container_name: firefox
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/firefox/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      FIREFOX_CLI: ${FIREFOX_CLI}

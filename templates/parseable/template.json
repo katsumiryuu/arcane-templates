@@ -1,0 +1,15 @@
+{
+  "id": "parseable",
+  "name": "Parseable",
+  "description": "Parseable - a single-binary log lake built for object storage: ingest logs over HTTP, store them as compressed Parquet on S3, query with SQL. Rust, lean (runs in 512 MB), and S3-native by design - a natural fit for Miget Buckets.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/parseable/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/parseable/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "24739d1e9ef84c4ba3f46ab04072957f1de6e19a0324e7b28f5360bc49c69278",
+  "tags": [
+    "Monitoring-Analytics"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/parseable.png"
+}

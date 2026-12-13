@@ -1,0 +1,17 @@
+{
+  "id": "hydra2",
+  "name": "hydra2",
+  "description": "NZBHydra is a meta search for NZB indexers and the \"spiritual successor\" to NZBmegasearcH. It provides easy access to a number of raw and newznab based indexers.",
+  "version": "1.0.0",
+  "author": "https://github.com/dnburgess/self-hosted-template/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/hydra2/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/hydra2/.env.example",
+  "documentation_url": "https://github.com/dnburgess/self-hosted-template/",
+  "content_hash": "a807900fb69dfa1e6cbb15001aefdb3bca5330c72c9de781af7ddf3de39b0a41",
+  "tags": [
+    "Downloaders",
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/thesugarat/portainer_templates-1/master/Images/hydra-icon.png"
+}

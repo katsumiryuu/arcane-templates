@@ -1,0 +1,15 @@
+{
+  "id": "webgrabplus",
+  "name": "Webgrabplus",
+  "description": "[Webgrabplus](https://www.webgrabplus.com) is a multi-site incremental xmltv epg grabber. It collects tv-program guide data from selected tvguide sites for your favourite channels.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/webgrabplus/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/webgrabplus/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "d1a2b44836fb3aeb426a0e8fe433fee320321547fac7824bd006a536bc3377b5",
+  "tags": [
+    "Media-Tools"
+  ],
+  "icon_url": "https://www.webgrabplus.com/sites/default/themes/WgTheme/images/slideshows/EPG_fading.jpg"
+}

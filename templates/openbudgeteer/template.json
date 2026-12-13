@@ -1,0 +1,15 @@
+{
+  "id": "openbudgeteer",
+  "name": "OpenBudgeteer",
+  "description": "OpenBudgeteer is a budgeting app based on the Bucket Budgeting Principle and inspired by YNAB and Buckets.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/openbudgeteer.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/openbudgeteer/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "a0edc010babbc7460034eba49563f402252e4b6f5b6e68a180bbe605e47c3650",
+  "tags": [
+    "Finance"
+  ],
+  "icon_url": "https://github.com/TheAxelander/OpenBudgeteer/raw/master/assets/banner.png"
+}

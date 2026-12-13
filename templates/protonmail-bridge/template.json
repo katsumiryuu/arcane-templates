@@ -1,0 +1,17 @@
+{
+  "id": "protonmail-bridge",
+  "name": "ProtonMail Bridge",
+  "description": "This is an unofficial Docker container of the ProtonMail Bridge. Some of the scripts are based on Hendrik Meyer's work.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/protonmail-bridge/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/protonmail-bridge/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "0ecdf9aa621dc41abba606b4e0c2ee6d41917e1c6ab46c17f6e3774afb415124",
+  "tags": [
+    "Email",
+    "Productivity",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/protonmail-bridge.png"
+}

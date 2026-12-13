@@ -1,0 +1,16 @@
+{
+  "id": "plantuml-server",
+  "name": "PlantUML Server",
+  "description": "Web editor and rendering server for PlantUML, turning plain-text descriptions into sequence, class, component and other diagrams as PNG, SVG or ASCII, with a link for each one you can embed in docs and wikis. Source: https://github.com/plantuml/plantuml-server",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/plantuml-server/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/plantuml-server/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "75bcb592adc1ad81d670f9fde201ef7f4b3475f9325a9e36ffb91d5f20b727bb",
+  "tags": [
+    "Development",
+    "Tools"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/5711322?s=256"
+}

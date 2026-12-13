@@ -1,0 +1,15 @@
+{
+  "id": "xbackbone",
+  "name": "Xbackbone",
+  "description": "[Xbackbone](https://github.com/SergiX44/XBackBone) is a simple, self-hosted, lightweight PHP file manager that support the instant sharing tool ShareX and *NIX systems. It supports uploading and displaying images, GIF, video, code, formatted text, and file downloading and uploading. Also have a web UI with multi user management, past uploads history and search support.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/xbackbone/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/xbackbone/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "5e5cf9930500ddd75eaca8fd9fa514ef24ccaf52d162f9be2b13f76d0ccf8c4d",
+  "tags": [
+    "File-Sharing"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/SergiX44/XBackBone/master/docs/img/xbackbone.png"
+}

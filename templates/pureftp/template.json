@@ -1,0 +1,16 @@
+{
+  "id": "pureftp",
+  "name": "Pure-FTP Server",
+  "description": "Pure-FTPd is a free (BSD), secure, production-quality and standard-conformant FTP server.",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pureftp/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pureftp/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "ab19e33996bda2809eb05b596e8ac39f4feedae1b8df7036618cac28533408a8",
+  "tags": [
+    "Other",
+    "Utilities"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/pureftpd-icon.jpg"
+}

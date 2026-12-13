@@ -1,0 +1,16 @@
+{
+  "id": "baikal",
+  "name": "Baikal",
+  "description": "Baïkal is a lightweight CalDAV+CardDAV server. It offers an extensive web interface with easy management of users, address books and calendars.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/baikal.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/baikal/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "c8756156046770be7714ea98bdf5a3ba16080f62808f392bef24188eb1b648b7",
+  "tags": [
+    "Calendar",
+    "Productivity"
+  ],
+  "icon_url": "https://sabre.io/img/logo.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "kiwix",
+  "name": "Kiwix",
+  "description": "Internet. Offline.Store any website on your mobile phone or computer, easily.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/kiwix.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/kiwix/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "a0091cae45e5fe74e2ce4dcc612ac930fdb0ce4bd3e09ad9818134d3050e67e3",
+  "tags": [
+    "Offline"
+  ],
+  "icon_url": "https://www.kiwix.org/wp-content/uploads/kiwix-logo-995x200-1.png"
+}

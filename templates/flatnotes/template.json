@@ -1,0 +1,16 @@
+{
+  "id": "flatnotes",
+  "name": "flatnotes",
+  "description": "Distraction-free notes app with no folders or database, just a folder of markdown files behind full-text search, tags, wikilinks and a raw or WYSIWYG editor. Source: https://github.com/dullage/flatnotes",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/flatnotes/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/flatnotes/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "4ca11033d01aea32c423763b28d484eb2dffd8fece98f6c760ee24afa7a8ad28",
+  "tags": [
+    "Productivity",
+    "Documents"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/dullage/flatnotes/develop/client/assets/apple-touch-icon.png"
+}

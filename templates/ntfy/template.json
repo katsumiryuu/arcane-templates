@@ -1,0 +1,16 @@
+{
+  "id": "ntfy",
+  "name": "ntfy (container)",
+  "description": "Simple HTTP-based pub-sub notification service. Send push notifications to your phone or desktop via PUT/POST. Source: https://github.com/binwiederhier/ntfy",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ntfy/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ntfy/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "23f3ba9e9866ab0b247d4eb5e776cfa6000505d6a425462f32b85740c6e750d5",
+  "tags": [
+    "Notifications",
+    "Messaging"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/664597"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "mathesar",
+  "name": "Mathesar",
+  "description": "Spreadsheet-like interface for PostgreSQL, for browsing, editing and linking tables without SQL, building queries by pointing and clicking and importing CSVs. Runs on its own database or connects to Postgres you already have. Source: https://github.com/mathesar-foundation/mathesar",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/mathesar/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mathesar/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "477b9bf0a0789a16321fc45f2748d5641620c876ca6c2566104af19ec34219b4",
+  "tags": [
+    "Database",
+    "Productivity"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/64070190?s=256"
+}

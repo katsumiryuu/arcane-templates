@@ -1,0 +1,14 @@
+services:
+  rpcs3:
+    image: linuxserver/rpcs3:latest
+    container_name: rpcs3
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/rpcs3/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

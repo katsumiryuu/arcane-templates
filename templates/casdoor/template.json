@@ -1,0 +1,15 @@
+{
+  "id": "casdoor",
+  "name": "Casdoor",
+  "description": "Identity and single sign-on server, so your other apps can share one login over OAuth 2, OIDC, SAML or CAS, with a web UI for users, organisations, apps, MFA and social logins. Source: https://github.com/casdoor/casdoor",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/casdoor/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/casdoor/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "2b69fa99865f3baca2586db8b10d1085d18f4021f9b3a5a53f1db2d2d81bfd41",
+  "tags": [
+    "Security"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/72992104?s=256"
+}

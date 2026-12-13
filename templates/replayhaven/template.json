@@ -1,0 +1,17 @@
+{
+  "id": "replayhaven",
+  "name": "ReplayHaven",
+  "description": "Game clip archive: a Windows client names every clip with a local AI, this server keeps the originals and streams them to your devices. Source: https://github.com/SauerExe/ReplayHaven",
+  "version": "1.0.0",
+  "author": "https://github.com/SauerExe/ReplayHaven/",
+  "compose_url": "https://raw.githubusercontent.com/SauerExe/ReplayHaven/main/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/replayhaven/.env.example",
+  "documentation_url": "https://github.com/SauerExe/ReplayHaven",
+  "content_hash": "e193abaf0f57f692fa30dcede3c2f63b7aa77c382f84210b122196f001b4fede",
+  "tags": [
+    "Games",
+    "Video",
+    "Media"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/SauerExe/ReplayHaven/main/desktop/icon-source.png"
+}

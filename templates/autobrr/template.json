@@ -1,0 +1,16 @@
+{
+  "id": "autobrr",
+  "name": "Autobrr",
+  "description": "Autobrr is the modern download automation tool for torrents.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/autobrr.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/autobrr/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "8f8a3deb8eed9e1b6bf05883759326aec147a4a81906c07fc370af889ae6b5b1",
+  "tags": [
+    "Downloaders",
+    "Multimedia"
+  ],
+  "icon_url": "https://autobrr.com/img/logo.png"
+}

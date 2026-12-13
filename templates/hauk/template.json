@@ -1,0 +1,15 @@
+{
+  "id": "hauk",
+  "name": "Hauk",
+  "description": "Hauk is a fully open source, self-hosted location sharing service. Install the backend code on a PHP-compatible web server, install the companion app on your phone, and you're good to go!",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/hauk.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/hauk/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "546e6ca108107f70ae6f815127695c2f91c3e4fe257937b7787e07d5b6178966",
+  "tags": [
+    "Tracking"
+  ],
+  "icon_url": "https://github.com/bilde2910/Hauk/raw/master/frontend/assets/logo.svg"
+}

@@ -1,0 +1,14 @@
+services:
+  shadps4:
+    image: linuxserver/shadps4:latest
+    container_name: shadps4
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/shadps4/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

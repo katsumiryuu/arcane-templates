@@ -1,0 +1,15 @@
+{
+  "id": "shaarli",
+  "name": "Shaarli",
+  "description": "The personal, minimalist, super fast, database-free, bookmarking service.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/shaarli.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/shaarli/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "a90dfe337529dab1dbcdd7c3d5f107851a1fff00e9b1554302bc7f1b47cc02e8",
+  "tags": [
+    "Link-Sharing"
+  ],
+  "icon_url": "https://github.com/shaarli/Shaarli/raw/master/doc/md/images/doc-logo.png"
+}

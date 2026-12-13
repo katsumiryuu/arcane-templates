@@ -1,0 +1,17 @@
+{
+  "id": "ombi-2",
+  "name": "Ombi (stack)",
+  "description": "Ombi allows you to host your own Plex Request and user management system.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/ombi.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ombi-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "233f8d8b7722a87cd95571b86dbf479e658d68f15e6e95fbaf19c656eddd6276",
+  "tags": [
+    "Downloaders",
+    "Video",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/ombi.png"
+}

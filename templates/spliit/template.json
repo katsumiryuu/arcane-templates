@@ -1,0 +1,15 @@
+{
+  "id": "spliit",
+  "name": "Spliit",
+  "description": "Expense splitter for trips, flatmates and nights out, tracking who paid for what in a shared group and working out who owes who, with no accounts needed, just a link to the group. Handles several currencies, categories and uneven splits. Source: https://github.com/spliit-app/spliit",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/spliit/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/spliit/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "4604841a50fd4af14a691a2905f2788d7323d542e3290e7ce1340814db38e13b",
+  "tags": [
+    "Finance"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/spliit-app/spliit/main/public/logo.svg"
+}

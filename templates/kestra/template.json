@@ -1,0 +1,16 @@
+{
+  "id": "kestra",
+  "name": "Kestra",
+  "description": "Powerful orchestration. Simplified workflows.Unify orchestration for all engineers. Build and govern all your workflows — Everything-as-Code, and from the UI.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/kestra.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/kestra/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "a12c62ced7c2a73d9a9a4b428952c61282a75c054870449655f50c6712c9703b",
+  "tags": [
+    "Automation",
+    "Orchestration"
+  ],
+  "icon_url": "https://kestra.io/cdn-cgi/image/f=webp,w=236,h=123,q=80/landing/header-menu/download-logo.svg"
+}

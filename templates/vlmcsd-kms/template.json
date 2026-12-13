@@ -1,0 +1,16 @@
+{
+  "id": "vlmcsd-kms",
+  "name": "Vlmcsd - KMS",
+  "description": "This is a replacement for Microsoft's KMS server.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/vlmcsd-kms/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/vlmcsd-kms/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "195dbcdcacb42495b7d1718f3c7f3d7789306ed1765e5ba1fd768de47b7b47da",
+  "tags": [
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/vlmcsd.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "trudesk",
+  "name": "Trudesk",
+  "description": "Trudesk is an Open Source Help Desk Software and Ticketing System",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/trudesk.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/trudesk/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "6a1ded3ea03b38b28f3f10fa859a07ca260901cfabd613572b8fe5cb70d4199c",
+  "tags": [
+    "Productivity"
+  ],
+  "icon_url": "https://trudesk.io/wp-content/uploads/2019/10/logo-med.png"
+}

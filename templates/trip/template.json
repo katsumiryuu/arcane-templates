@@ -1,0 +1,15 @@
+{
+  "id": "trip",
+  "name": "TRIP",
+  "description": "Minimalist Map tracker and Trip planner to visualize your points of interest (POI) and organize your next adventure details. Self-hosted with no telemetry, no tracking, no ads.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/trip.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/trip/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "b95a84149a62b938cefeead9df8cfced857ad7a485eefca3206354414d593948",
+  "tags": [
+    "Productivity"
+  ],
+  "icon_url": "https://github.com/itskovacs/trip/raw/main/src/public/favicon.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "prestashop",
+  "name": "PrestaShop",
+  "description": "PrestaShop 9 - the open-source storefront that runs a huge share of European e-commerce: catalogue, checkout, multi-language/multi-currency, and a vast module marketplace.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/prestashop/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/prestashop/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "2a91944c0d896381246b682fea401be4c84fa5c1ca5c5ec461fa1e6e43bd0640",
+  "tags": [
+    "CMS-Publishing"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/prestashop.png"
+}

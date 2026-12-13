@@ -1,0 +1,16 @@
+{
+  "id": "lubelogger",
+  "name": "LubeLogger",
+  "description": "Vehicle maintenance and fuel tracker: log services, repairs, fuel-ups, taxes and odometer readings for each car, attach receipts, and get reminders when something's due. Source: https://github.com/hargata/lubelog",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/lubelogger/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/lubelogger/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "23529d39396a70d3497503e85dfa6e9c2c93e30223d578819e8dffbca4ed6f88",
+  "tags": [
+    "Productivity",
+    "Finance"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/hargata/lubelog/main/wwwroot/defaults/lubelogger_icon_192.png"
+}

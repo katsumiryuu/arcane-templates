@@ -1,0 +1,15 @@
+{
+  "id": "nodejs",
+  "name": "NodeJS",
+  "description": "JavaScript-based platform for server-side and networking applications",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nodejs/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nodejs/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "88c846960b32300a14bd809729324394c4c83a10fea03e1ba39649dd27682938",
+  "tags": [
+    "Development"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/node.png"
+}

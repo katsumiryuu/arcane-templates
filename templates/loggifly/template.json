@@ -1,0 +1,16 @@
+{
+  "id": "loggifly",
+  "name": "Loggifly",
+  "description": "A Lightweight Tool that monitors Docker Container Logs for predefined keywords or regex patterns and sends Notifications.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/loggifly.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/loggifly/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "9ca32d54cf244e4d89a84a6864ef9d0a2f6e9ba59e440b6ba40a076768cbdb33",
+  "tags": [
+    "Monitoring",
+    "Logs"
+  ],
+  "icon_url": "https://github.com/clemcer/loggifly/raw/main/images/icon.png"
+}

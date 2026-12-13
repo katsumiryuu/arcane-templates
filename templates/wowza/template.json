@@ -1,0 +1,15 @@
+{
+  "id": "wowza",
+  "name": "Wowza",
+  "description": "Streaming media server",
+  "version": "1.0.0",
+  "author": "https://github.com/mikestraney/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/wowza/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/wowza/.env.example",
+  "documentation_url": "https://github.com/mikestraney/portainer-templates/",
+  "content_hash": "f91c4927348592cb38479f7b20872e49c28a6700d9eb1ec2274705f3ba6bc3f9",
+  "tags": [
+    "Streaming"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/wowza.png"
+}

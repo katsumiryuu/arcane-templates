@@ -1,0 +1,15 @@
+{
+  "id": "supabase-lite",
+  "name": "Supabase Lite",
+  "description": "The budget cut of the supabase template: Postgres, Auth (GoTrue) and REST (PostgREST) behind the Kong gateway - the four services most Supabase apps actually use - plus the Studio dashboard. No Realtime, Storage, edge functions or pooler.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/supabase-lite/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/supabase-lite/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "9e0c98c3582a75ce7010f73789d5360290d732e99edeb488c5ab49cca97ecf37",
+  "tags": [
+    "Backend-Platforms"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/supabase.png"
+}

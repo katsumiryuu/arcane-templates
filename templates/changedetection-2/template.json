@@ -1,0 +1,15 @@
+{
+  "id": "changedetection-2",
+  "name": "changedetection.io (stack)",
+  "description": "changedetection.io - watch any web page for changes (prices, stock, content, competitors' pages) with filters, diffs, and notifications to 80+ targets (the in-project `ntfy` template included). Single container, one volume.\n\nSource: https://github.com/dgtlmoon/changedetection.io",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/changedetection/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/changedetection-2/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "d10ed9f93bc9e9eebf63cac986b6e14d7868f24927f4b26e0bc0066de1a98359",
+  "tags": [
+    "Monitoring-Analytics"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/changedetection.png"
+}

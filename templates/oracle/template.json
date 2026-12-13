@@ -1,0 +1,15 @@
+{
+  "id": "oracle",
+  "name": "Oracle Database Free",
+  "description": "Oracle Database Free (the 26ai line) - the actual Oracle Database, free for development AND production under the Oracle Free Use Terms and Conditions, within software-enforced caps: 2 cores, 2 GB RAM, 12 GB user data, one instance per",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/oracle/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/oracle/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "fa8cb941eb99bba8cce82a5f56e35250e86d35d3189fe3da1fe77e53aaf0c509",
+  "tags": [
+    "Database"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/oracle.png"
+}

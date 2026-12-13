@@ -1,0 +1,16 @@
+{
+  "id": "systemprompt",
+  "name": "systemprompt",
+  "description": "Self-owned AI control plane: governance gateway for Claude, OpenAI, and Gemini with policy checks, audit, rate limits, and MCP orchestration. Bundles Postgres. GitHub: [systempromptio/systemprompt-template](https://github.com/systempromptio/systemprompt-template)",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/lissy93/portainer-templates/main/sources/stacks/systemprompt.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/systemprompt/.env.example",
+  "documentation_url": "https://github.com/lissy93/portainer-templates",
+  "content_hash": "8a9942bade56fd646ef5c6ec05ca48220884d9ca4841b288faaeb9acd0f0cf57",
+  "tags": [
+    "AI",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/systempromptio/systemprompt-template/main/storage/files/images/icon-256.png"
+}

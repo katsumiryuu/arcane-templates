@@ -1,0 +1,14 @@
+services:
+  joplin:
+    image: linuxserver/joplin:latest
+    container_name: joplin
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/joplin/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

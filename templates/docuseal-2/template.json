@@ -1,0 +1,15 @@
+{
+  "id": "docuseal-2",
+  "name": "DocuSeal (stack)",
+  "description": "DocuSeal - open-source document signing: a WYSIWYG field builder (12 field types), multiple submitters, automatic PDF eSignatures with verification, API and webhooks. The signing core is fully functional in the free AGPL edition.\n\nSource: https://github.com/docusealco/docuseal",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/docuseal/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/docuseal-2/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "dba269634dacf1a427989c76ddb017275874531728d0dc325eb6b492af5085bd",
+  "tags": [
+    "Business-Apps"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/docuseal.png"
+}

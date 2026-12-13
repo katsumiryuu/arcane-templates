@@ -1,0 +1,16 @@
+{
+  "id": "technitium-dns",
+  "name": "Technitium DNS",
+  "description": "An open source authoritative and recursive DNS server with a web console for management. Source: https://github.com/TechnitiumSoftware/DnsServer",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/technitium-dns/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/technitium-dns/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "e492c872be37ee67367cb599768cd1a484554de881e0e94f6337cdfc8a2d5c64",
+  "tags": [
+    "DNS",
+    "Networking"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/12230362"
+}

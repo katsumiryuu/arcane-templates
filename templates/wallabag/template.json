@@ -1,0 +1,15 @@
+{
+  "id": "wallabag",
+  "name": "Wallabag",
+  "description": "wallabag is a web application allowing you to save web pages for later reading. Click, save and read it when you want.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/wallabag.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/wallabag/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "765eb2327b0291a80f281a9f307d2371a1f02713e7e220ee27a5a8548771f528",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://www.wallabag.org/user/themes/boxify/img/logo-wallabag.svg"
+}

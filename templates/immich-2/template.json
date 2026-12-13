@@ -1,0 +1,16 @@
+{
+  "id": "immich-2",
+  "name": "Immich {shmolf}",
+  "description": "Self-hosted backup solution for photos and videos on mobile device.",
+  "version": "1.0.0",
+  "author": "https://github.com/shmolf/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/shmolf/portainer-templates/main/stacks/immich/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/immich-2/.env.example",
+  "documentation_url": "https://github.com/shmolf/portainer-templates",
+  "content_hash": "5c6a0df7a28c5ca541868a9dd617ea6954dcfb0c8d0f7da096a9a4477d0d286b",
+  "tags": [
+    "Photos",
+    "Backup"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/shmolf/portainer-templates/main/assets/logos/immich-logo.svg"
+}

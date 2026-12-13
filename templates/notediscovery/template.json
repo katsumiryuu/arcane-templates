@@ -1,0 +1,16 @@
+{
+  "id": "notediscovery",
+  "name": "NoteDiscovery",
+  "description": "Markdown notes app that keeps everything as plain files in folders. Full-text search, wiki-style links with backlinks and a graph view, tags, templates, drawings, Mermaid and maths, themes, and read-only share links for single notes. Source: https://github.com/gamosoft/NoteDiscovery",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/notediscovery/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/notediscovery/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "dd14bbf082224d0ffece47cef051c41d6a69b0ea76fa4620324783ab61cd28bb",
+  "tags": [
+    "Productivity",
+    "Documents"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/gamosoft/NoteDiscovery/main/frontend/logo.svg"
+}

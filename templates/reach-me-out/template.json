@@ -1,0 +1,16 @@
+{
+  "id": "reach-me-out",
+  "name": "Reach Me Out",
+  "description": "Static, config-driven link-in-bio page. Profile card, tappable links, vCard download, QR share — all driven from a single YAML file baked at build time. Source: https://github.com/kartikeychoudhary/Reach-me-out",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/reach-me-out/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/reach-me-out/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "ae6482300b3e4fb8543583b50f5c9ec7e255dbdaf6854c8f2f7ee024f9af3e8b",
+  "tags": [
+    "Web",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/kartikeychoudhary/Reach-me-out/main/public/logo.svg"
+}

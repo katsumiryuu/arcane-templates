@@ -1,0 +1,15 @@
+{
+  "id": "filestash",
+  "name": "Filestash",
+  "description": "A Dropbox-like file manager that let you manage your data anywhere it is located.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/filestash.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/filestash/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "134b5018a7d8c6c7dfc05dfaf7bce39ad1d530d80d60669e220352796874f724",
+  "tags": [
+    "Files"
+  ],
+  "icon_url": "https://downloads.filestash.app/brand/logo_white.svg"
+}

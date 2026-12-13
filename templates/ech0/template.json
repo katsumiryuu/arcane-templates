@@ -1,0 +1,16 @@
+{
+  "id": "ech0",
+  "name": "Ech0",
+  "description": "Personal microblog for short posts, photos, music and links on one timeline, with tags, comments you approve, posts kept to signed-in users if you like, and an RSS feed. Source: https://github.com/lin-snow/Ech0",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ech0/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ech0/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "712c4ed2fdf8e3b999bc45cbd4b9734115318efdab4e4453a46702f8b30aebc5",
+  "tags": [
+    "Social",
+    "Productivity"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/lin-snow/Ech0/main/web/public/android-chrome-512x512.png"
+}

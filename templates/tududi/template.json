@@ -1,0 +1,16 @@
+{
+  "id": "tududi",
+  "name": "tududi",
+  "description": "Task manager for organising your life into areas, projects and tasks, with notes, tags, recurring tasks, Today and Upcoming views, and CalDAV sync with your other apps. Source: https://github.com/chrisvel/tududi",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/tududi/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/tududi/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "466752caa2d0fba94996f6d66ca2ff18430a88a6d266db206d3f8f52d755c5a5",
+  "tags": [
+    "Productivity",
+    "Project-Management"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/chrisvel/tududi/main/public/apple-touch-icon.png"
+}

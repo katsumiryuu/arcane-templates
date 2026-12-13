@@ -1,0 +1,16 @@
+{
+  "id": "pumperly",
+  "name": "Pumperly",
+  "description": "Open-source fuel and EV route planner with live prices from 22 countries. Source: https://github.com/GeiserX/Pumperly",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/lissy93/portainer-templates/main/sources/stacks/pumperly.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pumperly/.env.example",
+  "documentation_url": "https://github.com/lissy93/portainer-templates",
+  "content_hash": "4aa8f22ae92acf8e8f83c5ce7944ef632ad4d173676a7a16a5e93b87e750257c",
+  "tags": [
+    "Tools",
+    "Networking"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/9169332"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "docuseal",
+  "name": "DocuSeal (container)",
+  "description": "Open source DocuSign alternative for document filling and signing. Source: https://github.com/docusealco/docuseal",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/docuseal/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/docuseal/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "30c0f8fbd61ee0ec053e419a6d3f4b8fa905a5e0177eae61f46a7795586e2fbd",
+  "tags": [
+    "Documents",
+    "Productivity"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/138379721"
+}

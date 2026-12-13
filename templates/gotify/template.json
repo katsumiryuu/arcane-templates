@@ -1,0 +1,16 @@
+{
+  "id": "gotify",
+  "name": "Gotify",
+  "description": "A simple server for sending and receiving messages",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/gotify/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/gotify/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "0f33828b991a5a4aa8db7f0e639203c5e5d08f00d19971f443a5aabbaf714ba2",
+  "tags": [
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/gotify.png"
+}

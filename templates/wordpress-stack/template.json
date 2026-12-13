@@ -1,0 +1,15 @@
+{
+  "id": "wordpress-stack",
+  "name": "WordPress (stack)",
+  "description": "WordPress setup with a MySQL database",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/stacks/wordpress/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/wordpress-stack/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "9fff95db3fdc14c1bb5a180d1cb9477c69bed3f8b73773a7026272b5e2cf0c8f",
+  "tags": [
+    "CMS"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/wordpress.png"
+}

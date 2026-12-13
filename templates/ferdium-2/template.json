@@ -1,0 +1,15 @@
+{
+  "id": "ferdium-2",
+  "name": "Ferdium (stack)",
+  "description": "Ferdium is a messaging browser that allows you to combine your favourite messaging services into one application",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/ferdium.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ferdium-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "790758942c2ba0cb6c68b7b7a208e9a8f0472201c590dbe4390341ee938beb89",
+  "tags": [
+    "Messenger"
+  ],
+  "icon_url": "https://github.com/ferdium/ferdium-server/raw/main/logo.png"
+}

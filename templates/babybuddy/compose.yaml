@@ -1,0 +1,14 @@
+services:
+  babybuddy:
+    image: linuxserver/babybuddy:latest
+    container_name: babybuddy
+    restart: unless-stopped
+    ports:
+    - 8000:8000/tcp
+    volumes:
+    - /srv/lsio/babybuddy/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      CSRF_TRUSTED_ORIGINS: ${CSRF_TRUSTED_ORIGINS}

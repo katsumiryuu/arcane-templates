@@ -1,0 +1,15 @@
+{
+  "id": "swag",
+  "name": "Swag",
+  "description": "SWAG - Secure Web Application Gateway (formerly known as letsencrypt, no relation to Let's Encrypt™) sets up an Nginx webserver and reverse proxy with php support and a built-in certbot client that automates free SSL server certificate generation and renewal processes (Let's Encrypt and ZeroSSL). It also contains fail2ban for intrusion prevention.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/swag/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/swag/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "d1244a5aea95fda360dffdcecaf7aeaad1d01ee88575a159ec0ab818b07f0f5d",
+  "tags": [
+    "Reverse-Proxy"
+  ],
+  "icon_url": "https://github.com/linuxserver/docker-templates/raw/master/linuxserver.io/img/swag.gif"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "sickrage",
+  "name": "SickRage",
+  "description": "Automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic.",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/sickrage/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/sickrage/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "2f7615f5c375005c225e2eff8658061408c0f00bfc06af0b385932964a7af381",
+  "tags": [
+    "Downloaders",
+    "Video"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/sickrage-icon.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "tandoor",
+  "name": "Tandoor",
+  "description": "The recipe manager that allows you to manage your ever growing collection of digital recipes.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/tandoor.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/tandoor/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "5436c36c9cf925e89bca2eec2478c84091324f6d88cad38811a2fa44d0438705",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://docs.tandoor.dev/logo_color.svg"
+}

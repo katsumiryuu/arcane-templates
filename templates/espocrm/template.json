@@ -1,0 +1,16 @@
+{
+  "id": "espocrm",
+  "name": "EspoCRM",
+  "description": "CRM for keeping track of customers and sales: accounts, contacts, leads, opportunities, cases, meetings and calls, with a shared calendar, email inbox, reports and a no-code entity builder. Source: https://github.com/espocrm/espocrm",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/espocrm/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/espocrm/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "9ae40604d7541352eb983e63595b32f43076b3c678ca9e72beed7abe41843b5a",
+  "tags": [
+    "Productivity",
+    "Email"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/espocrm/espocrm/master/client/img/favicon-196.png"
+}

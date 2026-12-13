@@ -1,0 +1,15 @@
+{
+  "id": "garage",
+  "name": "Garage",
+  "description": "Garage - the S3-compatible object store the self-hosting community moved to after MinIO archived its open source in 2026: a single static Rust binary, AGPL, actively released, designed for exactly this job.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/garage/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/garage/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "6b782579a85793ba0d6de2da64612bdd702e784dad829feb40a869f11bffa852",
+  "tags": [
+    "Object-Storage"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/garage.png"
+}

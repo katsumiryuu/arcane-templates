@@ -1,0 +1,15 @@
+{
+  "id": "apprise-api",
+  "name": "Apprise-api (container)",
+  "description": "[Apprise-api](https://github.com/caronc/apprise-api) Takes advantage of [Apprise](https://github.com/caronc/apprise) through your network with a user-friendly API. * Send notifications to more than 100 services. * An incredibly lightweight gateway to Apprise. * A production ready micro-service at your disposal. * A Simple Website to verify and test your configuration with. Apprise API was designed to easily fit into existing (and new) eco-systems that are looking for a simple notification solution.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/apprise-api/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/apprise-api/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "280d6ee9a900fe9c193d07209f6f8bae1996ec859376e807259c2b0a94bffdfd",
+  "tags": [
+    "Monitoring"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/caronc/apprise-api/master/apprise_api/static/logo.png"
+}

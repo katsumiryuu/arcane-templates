@@ -1,0 +1,15 @@
+{
+  "id": "open-webui",
+  "name": "Open WebUI",
+  "description": "Open WebUI - the self-hosted AI chat workspace: ChatGPT-style UI over any OpenAI-compatible API, with RAG over uploaded documents, multi-user accounts, RBAC, and prompt/model presets. Single container + volume.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/open-webui/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/open-webui/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "d3dca5dee0dfa76d8f3d8537507ff77a31e01fb8f512bf689a7ff9d96d888bbb",
+  "tags": [
+    "LLM-Infrastructure"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/open-webui.png"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "filebrowser-2",
+  "name": "FileBrowser S6",
+  "description": "[arm][s6-version] Web File Browser which can be used as a middleware or standalone app.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/filebrowser-2/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/filebrowser-2/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "b69a3c2b6f4207502396ac5e147b428b5b779ba05c871db53a2e6f7a0b074956",
+  "tags": [
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/filebrowser.png"
+}

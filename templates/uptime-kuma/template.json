@@ -1,0 +1,16 @@
+{
+  "id": "uptime-kuma",
+  "name": "Uptime Kuma (container)",
+  "description": "It is a self-hosted monitoring tool like 'Uptime Robot'.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/uptime-kuma/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/uptime-kuma/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "83eecf509feb3eaae9f9bbe2642d00717fe7137f63a5791d578a59c90625c9e3",
+  "tags": [
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/uptime-kuma.png"
+}

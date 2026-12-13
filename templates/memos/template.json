@@ -1,0 +1,15 @@
+{
+  "id": "memos",
+  "name": "Memos",
+  "description": "Memos - the lightweight note hub: quick markdown notes with tags, search, and selective sharing. A single Go binary on SQLite, MIT-licensed - the \"capture a thought in two seconds\" tool, on your infrastructure.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/memos/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/memos/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "4980e82f828f040f68fcaa01004884dc86a10143f4c19229a196b21c3f29763b",
+  "tags": [
+    "Productivity-Pm"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/memos.png"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "opnform",
+  "name": "OpnForm",
+  "description": "OpnForm is an open-source form builder. It's an alternative to products like Typeform, JotForm, Tally etc.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/opnform.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/opnform/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "9abe35f9a62c74c3cac59543d4dbd11822ede63ccd0348010abc78341b2c8760",
+  "tags": [
+    "Productivity",
+    "Low-Code"
+  ],
+  "icon_url": "https://opnform.com/img/logo.svg"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "homarr",
+  "name": "Homarr (container)",
+  "description": "Homarr is a simple and lightweight homepage for your server, that helps you easily access all of your services in one place.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/homarr/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/homarr/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "5a1ddb5ff0c989f8dc710ff721be830ad82b53217bd803c1c963240adffdb57e",
+  "tags": [
+    "Tools",
+    "Web",
+    "Other"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/homarr.png"
+}

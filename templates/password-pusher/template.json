@@ -1,0 +1,16 @@
+{
+  "id": "password-pusher",
+  "name": "Password Pusher",
+  "description": "Share passwords, text, files and links as a link that expires after a set number of views or days, so they don't sit in someone's chat history or inbox forever. Source: https://github.com/pglombardo/PasswordPusher",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/password-pusher/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/password-pusher/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "53788a04e9f2b0fb8060beb53b4b0447741667368612e58c85915e022ff8d796",
+  "tags": [
+    "Security",
+    "File-Sharing"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pglombardo/PasswordPusher/master/app/assets/images/android-icon-192x192.png"
+}

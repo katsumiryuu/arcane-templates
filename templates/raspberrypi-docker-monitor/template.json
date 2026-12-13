@@ -1,0 +1,16 @@
+{
+  "id": "raspberrypi-docker-monitor",
+  "name": "Raspberry Pi Docker Monitor",
+  "description": "Monitor your Raspberry Pi and Dockers using Grafana developed by oijkn. Please download grafana configs from his git https://github.com/oijkn/Docker-Raspberry-PI-Monitoring",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/main/stack/raspberrypi-monitoring.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/raspberrypi-docker-monitor/.env.example",
+  "documentation_url": "https://github.com/pi-hosted/pi-hosted",
+  "content_hash": "8112a143f922a516ab811d12671ff6b59fa34c2f77ea3b3c4445ff05c8a6fbcd",
+  "tags": [
+    "Monitor",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/rpi_monitor.png"
+}

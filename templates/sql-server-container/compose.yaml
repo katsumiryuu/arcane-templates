@@ -1,0 +1,11 @@
+services:
+  sql-server-container:
+    image: microsoft/mssql-server-windows-developer:latest
+    container_name: sql-server-container
+    ports:
+    - 1433/tcp
+    volumes:
+    - C:/temp/
+    environment:
+      ACCEPT_EULA: ${ACCEPT_EULA}
+      sa_password: ${sa_password}

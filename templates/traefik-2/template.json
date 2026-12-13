@@ -1,0 +1,16 @@
+{
+  "id": "traefik-2",
+  "name": "Traefik (stack)",
+  "description": "The Cloud Native Application Proxy. Source: https://github.com/traefik/traefik",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/lissy93/portainer-templates/main/sources/stacks/traefik.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/traefik-2/.env.example",
+  "documentation_url": "https://github.com/lissy93/portainer-templates",
+  "content_hash": "067b5ca506230ded715ed9abae80e24b3c365504f1b6040955c2c0cf7620dff6",
+  "tags": [
+    "Web",
+    "Network"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/traefik/traefik/master/docs/content/assets/img/traefik.logo.png"
+}

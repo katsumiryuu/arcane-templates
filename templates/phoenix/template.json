@@ -1,0 +1,14 @@
+{
+  "id": "phoenix",
+  "name": "Phoenix",
+  "description": "Phoenix - LLM tracing, evaluations, datasets, and a prompt playground in ONE container, OpenTelemetry-native.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/phoenix/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/phoenix/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "a7c23f4d3126cef4e56647891463194e8e8682d2eafd42d1a9595fb9c2c8be55",
+  "tags": [
+    "LLM-Infrastructure"
+  ]
+}

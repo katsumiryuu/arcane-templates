@@ -1,0 +1,16 @@
+{
+  "id": "terraria-server",
+  "name": "Terraria Server",
+  "description": "Dedicated Terraria server in a Docker container. Source: https://github.com/hexlo/terraria-server-docker",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/lissy93/portainer-templates/main/sources/stacks/terraria-server.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/terraria-server/.env.example",
+  "documentation_url": "https://github.com/lissy93/portainer-templates",
+  "content_hash": "b433e9f26d35d005f74c54677d42c956fd20073d97f71b0a5c688f3a9509ee06",
+  "tags": [
+    "Games",
+    "Other"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/584474"
+}

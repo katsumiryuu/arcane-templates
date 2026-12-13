@@ -1,0 +1,17 @@
+{
+  "id": "drawdb",
+  "name": "drawDB",
+  "description": "Database diagram editor for drawing entity relationships in the browser, then exporting them as SQL for MySQL, PostgreSQL, SQLite, MariaDB or SQL Server, or importing an existing schema to see it. Source: https://github.com/drawdb-io/drawdb",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/drawdb/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/drawdb/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "0aa6f773d5872c490d6fb7714679f29fea2b7d434fc07b03e0758f54a1b7d5e3",
+  "tags": [
+    "Database",
+    "Development",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/drawdb-io/drawdb/main/src/assets/icon-dark.png"
+}

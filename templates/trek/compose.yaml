@@ -1,0 +1,13 @@
+services:
+  trek:
+    image: mauriceboe/trek:5
+    container_name: trek
+    restart: unless-stopped
+    ports:
+    - 8099:3000/tcp
+    volumes:
+    - /app/data
+    - /app/uploads
+    environment:
+      COOKIE_SECURE: ${COOKIE_SECURE}
+      TZ: ${TZ}

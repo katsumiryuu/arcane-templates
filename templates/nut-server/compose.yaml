@@ -1,0 +1,15 @@
+services:
+  nut-server:
+    image: instantlinux/nut-upsd:latest
+    container_name: nut-server
+    restart: unless-stopped
+    ports:
+    - 3493:3493/tcp
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      SERIAL: ${SERIAL}
+      NAME: ${NAME}
+      VENDOR ID: ${VENDOR ID}
+      API_PASSWORD: ${API_PASSWORD}
+      DESCRIPTION: ${DESCRIPTION}

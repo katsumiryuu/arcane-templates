@@ -1,0 +1,15 @@
+services:
+  bambustudio:
+    image: linuxserver/bambustudio:latest
+    container_name: bambustudio
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/bambustudio/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      DARK_MODE: ${DARK_MODE}

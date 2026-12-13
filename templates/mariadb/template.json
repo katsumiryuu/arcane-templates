@@ -1,0 +1,15 @@
+{
+  "id": "mariadb",
+  "name": "MariaDB (stack)",
+  "description": "MariaDB 11.8 - the community-developed MySQL fork, as a single self-hosted node. Drop-in compatible with MySQL for most applications, configured through the official image's environment variables, with data on a volume.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/mariadb/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mariadb/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "99300470748caa74efea0d52b11435c338c6cd5900631c382a148bc72edde097",
+  "tags": [
+    "Database"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/mariadb.png"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "mail-archiver",
+  "name": "Mail Archiver",
+  "description": "Email archiver that keeps copying mail from your IMAP or Microsoft 365 accounts into one searchable archive, with attachments, folder sync, mbox and EML imports and exports, retention rules and several users. Source: https://github.com/s1t5/mail-archiver",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/mail-archiver/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mail-archiver/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "1da12645c2f40e3cdece9e45134221bfe6ce58340e5e4071f46cc4a7f3ea9bb2",
+  "tags": [
+    "Email",
+    "Productivity"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/s1t5/mail-archiver/main/wwwroot/icons/icon-512x512.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ghost",
+  "name": "Ghost (stack)",
+  "description": "Create your own platform on the web. Ghost is a powerful app for new-media creators to publish, share, and grow a business around their content. It comes with modern tools to build a website, publish content, send newsletters & offer paid subscriptions to members.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/ghost.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ghost/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "a7b070ac34df24f1710010a971b2b9f90d1142ae6b412e6f9fe7d09f1e0a93a9",
+  "tags": [
+    "Blog"
+  ],
+  "icon_url": "https://ghost.org/images/logos/logo-black-1.webp"
+}

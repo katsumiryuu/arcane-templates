@@ -1,0 +1,15 @@
+{
+  "id": "speedtest-tracker",
+  "name": "Speedtest Tracker (stack)",
+  "description": "Speedtest Tracker is a self-hosted internet performance tracking application that runs speedtest checks against Ookla's Speedtest service.\n\nSource: https://github.com/alexjustesen/speedtest-tracker",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/speedtest-tracker.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/speedtest-tracker/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "c207765d144fc61b11fa98716d33394714281e904c08547113726749c4a39852",
+  "tags": [
+    "Network"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/speedtest-tracker-logo.png"
+}

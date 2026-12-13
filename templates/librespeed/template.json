@@ -1,0 +1,15 @@
+{
+  "id": "librespeed",
+  "name": "Librespeed",
+  "description": "[Librespeed](https://github.com/librespeed/speedtest) is a very lightweight Speedtest implemented in Javascript, using XMLHttpRequest and Web Workers. No Flash, No Java, No Websocket, No Bullshit.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/librespeed/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/librespeed/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "abf740570dc858efd1881a833d27373def90850dbac6147152bbd6c4a62b0e54",
+  "tags": [
+    "Monitoring"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/librespeed/speedtest/master/.logo/logo3.png"
+}

@@ -1,0 +1,11 @@
+services:
+  sql-server-express:
+    image: microsoft/mssql-server-windows-express:latest
+    container_name: sql-server-express
+    ports:
+    - 1433/tcp
+    volumes:
+    - C:/temp/
+    environment:
+      ACCEPT_EULA: ${ACCEPT_EULA}
+      sa_password: ${sa_password}

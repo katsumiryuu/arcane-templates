@@ -1,0 +1,20 @@
+services:
+  letsencrypt:
+    image: linuxserver/letsencrypt:latest
+    container_name: letsencrypt
+    restart: unless-stopped
+    ports:
+    - 80/tcp
+    - 443/tcp
+    volumes:
+    - /portainer/Files/AppData/Config/LetsEncrypt:/config
+    environment:
+      EMAIL: ${EMAIL}
+      URL: ${URL}
+      SUBDOMAINS: ${SUBDOMAINS}
+      ONLY_SUBDOMAINS: ${ONLY_SUBDOMAINS}
+      DHLEVEL: ${DHLEVEL}
+      PUID: ${PUID}
+      PGID: ${PGID}
+      VALIDATION: ${VALIDATION}
+      DNSPLUGIN: ${DNSPLUGIN}

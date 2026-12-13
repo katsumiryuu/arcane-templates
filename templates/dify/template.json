@@ -1,0 +1,15 @@
+{
+  "id": "dify",
+  "name": "Dify",
+  "description": "Dify - the LLM application platform: a visual builder for chatbots, agents, and workflows, with built-in RAG, model management, and observability.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/dify/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/dify/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "0f7c4627bb4b5506df97eb0852c4487ab21e1222d394f74855a04090c248bd4e",
+  "tags": [
+    "LLM-Infrastructure"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/dify.png"
+}

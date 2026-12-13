@@ -1,0 +1,17 @@
+{
+  "id": "libredb-studio",
+  "name": "LibreDB Studio",
+  "description": "Self-hosted database IDE you use from a browser, covering PostgreSQL, MySQL, Oracle, SQL Server, MongoDB, Redis, ClickHouse, Cassandra, Elasticsearch and many more engines, with a schema browser and query history on all of them, and ER diagrams and EXPLAIN plans wherever the engine declares keys or returns a plan. Source: https://github.com/libredb/libredb-studio",
+  "version": "1.0.0",
+  "author": "https://github.com/libredb/libredb-studio/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/libredb-studio/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/libredb-studio/.env.example",
+  "documentation_url": "https://github.com/libredb/libredb-studio/",
+  "content_hash": "6b5c7066cd191c5693046248c2f4a2441bb7c5573651d007ae7338093c706f2f",
+  "tags": [
+    "Database",
+    "Tools",
+    "Development"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/libredb/libredb-studio/main/public/logo.svg"
+}

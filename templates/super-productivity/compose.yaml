@@ -1,0 +1,7 @@
+services:
+  super-productivity:
+    image: johannesjo/super-productivity:latest
+    container_name: super-productivity
+    restart: unless-stopped
+    ports:
+    - 8095:80/tcp

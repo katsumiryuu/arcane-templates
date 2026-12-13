@@ -1,0 +1,15 @@
+{
+  "id": "mysql-container",
+  "name": "MySQL (container)",
+  "description": "The most popular open-source database",
+  "version": "1.0.0",
+  "author": "https://github.com/mikestraney/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mysql-container/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mysql-container/.env.example",
+  "documentation_url": "https://github.com/mikestraney/portainer-templates/",
+  "content_hash": "62c3a0c4757a24aefad04a3a9eca8a51e09c2bea2559e5cbf5dbfa974a129396",
+  "tags": [
+    "Database"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/mysql.png"
+}

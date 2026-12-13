@@ -1,0 +1,14 @@
+services:
+  nzbhydra2:
+    image: linuxserver/nzbhydra2:latest
+    container_name: nzbhydra2
+    restart: unless-stopped
+    ports:
+    - 5076:5076/tcp
+    volumes:
+    - /srv/lsio/nzbhydra2/config:/config
+    - /srv/lsio/nzbhydra2/downloads:/downloads
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

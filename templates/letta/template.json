@@ -1,0 +1,14 @@
+{
+  "id": "letta",
+  "name": "Letta",
+  "description": "Letta (the MemGPT lineage) - an agent server with memory as the core primitive: agents live server-side with self-editing persistent memory, and clients (SDKs, the hosted ADE at app.letta.com) connect to them over the REST API.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/letta/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/letta/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "1bf7a9d5afa7ccdd926adc502db0dfd038f11ff385fa14c470c2cd512ce77c84",
+  "tags": [
+    "LLM-Infrastructure"
+  ]
+}

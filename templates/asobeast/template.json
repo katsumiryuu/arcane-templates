@@ -1,0 +1,16 @@
+{
+  "id": "asobeast",
+  "name": "AsoBeast",
+  "description": "App Store Optimization for iOS and Android apps: tracks your App Store and Google Play keyword rankings every day, along with competitors, reviews and a list of fixes ranked by impact. Source: https://github.com/AsoBeast/asobeast",
+  "version": "1.0.0",
+  "author": "https://github.com/AsoBeast/asobeast/",
+  "compose_url": "https://raw.githubusercontent.com/AsoBeast/asobeast/main/docker-compose.portainer.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/asobeast/.env.example",
+  "documentation_url": "https://github.com/AsoBeast/asobeast",
+  "content_hash": "63cd405755a59c1447e4a2d0819b3057d1e3c6577141e4acb0c375db5db68054",
+  "tags": [
+    "Analytics",
+    "Monitoring"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/AsoBeast/asobeast/main/assets/android-chrome-512x512.png"
+}

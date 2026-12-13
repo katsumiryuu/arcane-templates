@@ -1,0 +1,17 @@
+{
+  "id": "appsmith",
+  "name": "Appsmith",
+  "description": "Appsmith (www.appsmith.com) is the first open-source low-code tool that helps developers build dashboards and admin panels very quickly.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/appsmith.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/appsmith/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "304507dac5eda201c368391e3ac06355cde8a618398ca2779d533b6d20938ba4",
+  "tags": [
+    "Productivity",
+    "Development",
+    "Low-Code"
+  ],
+  "icon_url": "https://cdn-images.himalayas.app/vr60veq4neiptamhqm6qxwi3toi3"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "pocketbase",
+  "name": "PocketBase",
+  "description": "Pocketbase, an entire backend (SQLite, auth, realtime subscriptions, file storage, admin UI) in one container. The simplest template in the catalogue: one service, one 2 GB volume.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/pocketbase/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pocketbase/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "49c3a91984c5996578518070f228b79169d07f6e8b24f6d0c299d45c1b0496b5",
+  "tags": [
+    "Backend-Platforms"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/pocketbase.png"
+}

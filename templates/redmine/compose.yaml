@@ -1,0 +1,8 @@
+services:
+  redmine:
+    image: redmine:latest
+    container_name: redmine
+    ports:
+    - 3000/tcp
+    volumes:
+    - /usr/src/redmine/files

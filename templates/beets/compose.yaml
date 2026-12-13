@@ -1,0 +1,15 @@
+services:
+  beets:
+    image: linuxserver/beets:latest
+    container_name: beets
+    restart: unless-stopped
+    ports:
+    - 8337:8337/tcp
+    volumes:
+    - /srv/lsio/beets/config:/config
+    - /srv/lsio/beets/music:/music
+    - /srv/lsio/beets/downloads:/downloads
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

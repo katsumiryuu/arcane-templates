@@ -1,0 +1,16 @@
+{
+  "id": "mealie",
+  "name": "Mealie",
+  "description": "A self-hosted recipe manager and meal planner",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mealie/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mealie/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "4cdb35705026954f5fb74fdb31ad46aa2826aab24c5ffcb848b037cbabbabad9",
+  "tags": [
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/mealie.png"
+}

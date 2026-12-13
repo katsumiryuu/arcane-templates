@@ -1,0 +1,16 @@
+{
+  "id": "gotenberg",
+  "name": "Gotenberg",
+  "description": "Docker-powered stateless API for PDF files: conversions, generation, merging, and more. Source: https://github.com/gotenberg/gotenberg",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/gotenberg/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/gotenberg/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "c94276bafda69723095d07fb517a7c371654a8d82124fd65d6544a0f3d81ad53",
+  "tags": [
+    "Tools",
+    "Documents"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/66820499"
+}

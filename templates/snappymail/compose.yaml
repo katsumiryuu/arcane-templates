@@ -1,0 +1,9 @@
+services:
+  snappymail:
+    image: djmaze/snappymail:latest
+    container_name: snappymail
+    restart: unless-stopped
+    ports:
+    - 8889:8888/tcp
+    volumes:
+    - /var/lib/snappymail

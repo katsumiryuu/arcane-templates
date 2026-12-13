@@ -1,0 +1,15 @@
+services:
+  booksonic:
+    image: linuxserver/booksonic:latest
+    container_name: booksonic
+    restart: unless-stopped
+    ports:
+    - 4040:4040/tcp
+    volumes:
+    - /portainer/Books:/books
+    - /portainer/Files/Podcasts:/podcast
+    - /portainer/Files/AppData/Config/Booksonic:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      CONTEXT_PATH: ${CONTEXT_PATH}

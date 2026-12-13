@@ -1,0 +1,7 @@
+services:
+  cyberchef:
+    image: ghcr.io/gchq/cyberchef:11
+    container_name: cyberchef
+    restart: unless-stopped
+    ports:
+    - 8088:8080/tcp

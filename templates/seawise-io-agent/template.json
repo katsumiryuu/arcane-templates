@@ -1,0 +1,15 @@
+{
+  "id": "seawise-io-agent",
+  "name": "Seawise.io Agent",
+  "description": "Share self-hosted apps with family and friends, no port forwarding. The Seawise.io Agent (free account required).",
+  "version": "1.0.0",
+  "author": "https://github.com/seawise-io/seawise-client/",
+  "compose_url": "https://raw.githubusercontent.com/seawise-io/seawise-client/main/deploy/portainer/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/seawise-io-agent/.env.example",
+  "documentation_url": "https://github.com/seawise-io/seawise-client",
+  "content_hash": "ad6331993dc87df1e7595527cfbebe5f82efbe621d5d930b9f130a44461a6854",
+  "tags": [
+    "Networking"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/seawise-io/seawise-client/main/.github/assets/icon.png"
+}

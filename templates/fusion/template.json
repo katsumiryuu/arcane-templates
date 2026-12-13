@@ -1,0 +1,14 @@
+{
+  "id": "fusion",
+  "name": "Fusion",
+  "description": "A lightweight RSS feed aggregator and reader.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/fusion.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/fusion/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "3e023328842c3fd8baf015bbca6e79dd66adf278b2747c9dbc3ab57d5ab569ac",
+  "tags": [
+    "RSS"
+  ]
+}

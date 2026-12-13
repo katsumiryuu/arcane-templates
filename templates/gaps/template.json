@@ -1,0 +1,17 @@
+{
+  "id": "gaps",
+  "name": "Gaps",
+  "description": "Gaps searches through your Plex Server or local folders for all movies, then queries for known movies in the same collection.",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/gaps/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/gaps/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "372da89ccc81bb0240e70ce1be40dfb9ac163a5ed26b13d0bf3dcfb167c35e98",
+  "tags": [
+    "Tools",
+    "Web",
+    "Other"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/plex-icon.png"
+}

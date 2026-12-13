@@ -1,0 +1,15 @@
+{
+  "id": "dockge",
+  "name": "Dockge",
+  "description": "A fancy, easy-to-use and reactive self-hosted docker compose.yaml stack-oriented manager.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/dockge.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/dockge/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "637c0fe7cc51365358b0a138970c4afeac076961e7e471a9fb4f0632f6ed0a25",
+  "tags": [
+    "Management"
+  ],
+  "icon_url": "https://github.com/louislam/dockge/raw/master/frontend/public/icon.svg"
+}

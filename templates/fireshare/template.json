@@ -1,0 +1,15 @@
+{
+  "id": "fireshare",
+  "name": "Fireshare",
+  "description": "Fireshare: Share your game clips, videos, or other media via unique links.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/fireshare.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/fireshare/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "8fa5e1be0a2d5a3bbaa3452fd554cb3714ecc24a811d9008fb18870996743f9e",
+  "tags": [
+    "Multimedia"
+  ],
+  "icon_url": "https://github.com/ShaneIsrael/fireshare/raw/main/app/client/src/assets/logo.png"
+}

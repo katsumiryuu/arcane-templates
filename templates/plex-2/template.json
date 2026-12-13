@@ -1,0 +1,17 @@
+{
+  "id": "plex-2",
+  "name": "Plex Media Server",
+  "description": "Plex organizes your video, music, and photo collections and streams them to all of your screens.",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/plex-2/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/plex-2/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "60fb6e5ce91f5a2fe10bfbdc22c6e7603f8ecdec16ecab499259b5bb3b9acaa1",
+  "tags": [
+    "Video",
+    "Music",
+    "Photos"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/plex-icon.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "bazarr-2",
+  "name": "Bazarr (stack)",
+  "description": "Bazarr is a companion application to Sonarr and Radarr. It can manage and download Subtitles based on your requirements. You define your preferences by TV show or movie and Bazarr takes care of everything for you.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/bazarr.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/bazarr-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "abdfabace3d6ec9b61cd9a56738a803dd7eed3e1ccbef9b9adfb34a82c77c7fd",
+  "tags": [
+    "Multimedia"
+  ],
+  "icon_url": "https://www.bazarr.media/assets/img/logo.png"
+}

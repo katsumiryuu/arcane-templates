@@ -1,0 +1,16 @@
+{
+  "id": "onedev",
+  "name": "OneDev",
+  "description": "Git server with the rest of the workflow built in: issues and kanban boards, pull requests with code review, code search, package registries and CI/CD pipelines, all in one container. Source: https://github.com/theonedev/onedev",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/onedev/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/onedev/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "b917d6a101b616dec1806e827e4541371d5bad380ed5145147f7740245a6493c",
+  "tags": [
+    "Development",
+    "Project-Management"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/theonedev/onedev/main/server-core/src/main/java/io/onedev/server/web/img/logo.png"
+}

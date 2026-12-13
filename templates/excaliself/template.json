@@ -1,0 +1,16 @@
+{
+  "id": "excaliself",
+  "name": "Excaliself",
+  "description": "Self-hosted Excalidraw with live collaboration, accounts, a shared team space, folders and search. Drawings are stored in Postgres. Source: https://github.com/maciekzygmunt/excaliself",
+  "version": "1.0.0",
+  "author": "https://github.com/maciekzygmunt/excaliself/",
+  "compose_url": "https://raw.githubusercontent.com/maciekzygmunt/excaliself/main/docker-compose.portainer.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/excaliself/.env.example",
+  "documentation_url": "https://github.com/maciekzygmunt/excaliself",
+  "content_hash": "50e12fa13cdba9946b62617f7ad34f0e045939e72b1bb888328be552b66e25ba",
+  "tags": [
+    "Productivity",
+    "Drawing"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/maciekzygmunt/excaliself/main/public/logo512.png"
+}

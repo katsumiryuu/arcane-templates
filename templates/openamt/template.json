@@ -1,0 +1,15 @@
+{
+  "id": "openamt",
+  "name": "OpenAMT",
+  "description": "OpenAMT Cloud Toolkit",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/stacks/openamt/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/openamt/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "0c730ce5c8c583f2bf702966f520ac05eb3189bc39e04788420b63d03017e83e",
+  "tags": [
+    "Cloud"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/intel.png"
+}

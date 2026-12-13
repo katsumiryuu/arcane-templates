@@ -1,0 +1,13 @@
+services:
+  znc:
+    image: linuxserver/znc:latest
+    container_name: znc
+    restart: unless-stopped
+    ports:
+    - 6501:6501/tcp
+    volumes:
+    - /srv/lsio/znc/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

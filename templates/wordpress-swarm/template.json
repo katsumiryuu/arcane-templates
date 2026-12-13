@@ -1,0 +1,15 @@
+{
+  "id": "wordpress-swarm",
+  "name": "WordPress (swarm)",
+  "description": "WordPress setup with a MySQL database",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/stacks/wordpress/docker-stack.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/wordpress-swarm/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "188bfc3e72cd6c146efb10656278b7a568eba8c353fbff70c1c73f2070bef893",
+  "tags": [
+    "CMS"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/wordpress.png"
+}

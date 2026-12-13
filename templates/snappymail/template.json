@@ -1,0 +1,15 @@
+{
+  "id": "snappymail",
+  "name": "SnappyMail",
+  "description": "Webmail for reading and sending mail from your own IMAP and SMTP server in the browser, with folders, search, threads, Sieve filters, PGP and more than one account per login. Source: https://github.com/the-djmaze/snappymail",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/snappymail/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/snappymail/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "e35a91091d20f8ccb33874c2dc4425ebab1b00a71f585b3e0372743c4766feac",
+  "tags": [
+    "Email"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/the-djmaze/snappymail/master/snappymail/v/0.0.0/static/apple-touch-icon.png"
+}

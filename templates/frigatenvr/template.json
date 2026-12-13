@@ -1,0 +1,16 @@
+{
+  "id": "frigatenvr",
+  "name": "Frigate NVR",
+  "description": "A complete and local NVR designed for Home Assistant with AI object detection. Uses OpenCV and Tensorflow to perform realtime object detection locally for IP cameras.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/frigatenvr.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/frigatenvr/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "b7a87b0139ff11fe0304fa9163c10f351b2a02ed3e3c39b79689abbf3c1c4053",
+  "tags": [
+    "Video",
+    "AI"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/blakeblackshear/frigate/master/docs/static/img/frigate.png"
+}

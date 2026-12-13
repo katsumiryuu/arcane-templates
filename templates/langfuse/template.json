@@ -1,0 +1,15 @@
+{
+  "id": "langfuse",
+  "name": "Langfuse",
+  "description": "Langfuse v3 - open-source LLM engineering platform: tracing, evaluations, prompt management, and usage dashboards. This template mirrors the official self-host topology.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/langfuse/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/langfuse/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "f4239c51e27a6a29e4396bee98ba2339ee5d7aae27eaa6d16f9a844e3f49c0f7",
+  "tags": [
+    "LLM-Infrastructure"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/langfuse.png"
+}

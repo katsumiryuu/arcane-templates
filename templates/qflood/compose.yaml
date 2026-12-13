@@ -1,0 +1,17 @@
+services:
+  qflood:
+    image: hotio/qflood:latest
+    container_name: qflood
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 8080:8080/tcp
+    volumes:
+    - /portainer/Files/AppData/Config/qFlood:/config
+    - /portainer/Downloads:/app/qBittorrent/downloads
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      UMASK: ${UMASK}
+      TZ: ${TZ}
+      FLOOD_AUTH: ${FLOOD_AUTH}

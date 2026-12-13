@@ -1,0 +1,16 @@
+{
+  "id": "flowiseai",
+  "name": "Flowiseai",
+  "description": "Open source UI visual tool to build your customized LLM flow using LangchainJS, written in Node Typescript/Javascript",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/flowiseai.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/flowiseai/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "0c3c99fd31d257634b7ee8fa2b5c6745b9b0a5915aa8d2079c36d62413c2560d",
+  "tags": [
+    "AI",
+    "LLM"
+  ],
+  "icon_url": "https://flowiseai.com/_next/static/images/flowise_logo_dark-6c1a356f4868d3deb7864323ff93a0fa.png"
+}

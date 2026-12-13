@@ -1,0 +1,14 @@
+{
+  "id": "marreta",
+  "name": "Marreta",
+  "description": "Marreta is a tool that breaks down access barriers and elements that hinder reading!",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/marreta.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/marreta/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "b0ff6425c42251f50fce0faf66fc8cce8c3bae917176f83b1bed303edfd607ed",
+  "tags": [
+    "News"
+  ]
+}

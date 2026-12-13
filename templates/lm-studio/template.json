@@ -1,0 +1,16 @@
+{
+  "id": "lm-studio",
+  "name": "Lm-studio",
+  "description": "[LM Studio](https://lmstudio.ai/) can run local AI models like gpt-oss, Llama, Gemma, Qwen, and DeepSeek privately on your computer.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/lm-studio/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/lm-studio/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "e6060ea7a8ec41fa0e460e8ffc218f1519e8a9bf92f51bc3ea16e8a66de0650d",
+  "tags": [
+    "Remote-Desktop",
+    "AI"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/lmstudio-logo.png"
+}

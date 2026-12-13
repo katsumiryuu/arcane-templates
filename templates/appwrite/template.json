@@ -1,0 +1,15 @@
+{
+  "id": "appwrite",
+  "name": "Appwrite",
+  "description": "Appwrite is a self-hosted backend-as-a-service platform that provides developers with all the core APIs required to build any application.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/appwrite.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/appwrite/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "9d7b83c00dbcc02ad6d3fc5e88e009d679f71c635b09fd9f649cfb7422dd5367",
+  "tags": [
+    "Development"
+  ],
+  "icon_url": "https://appwrite.io/images/appwrite.svg"
+}

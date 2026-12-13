@@ -1,0 +1,16 @@
+services:
+  wireshark:
+    image: linuxserver/wireshark:latest
+    container_name: wireshark
+    restart: unless-stopped
+    ports:
+    - 80:80/tcp
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/wireshark/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+    network_mode: host

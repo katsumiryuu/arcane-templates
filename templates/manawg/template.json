@@ -1,0 +1,17 @@
+{
+  "id": "manawg",
+  "name": "ManaWG",
+  "description": "Free, open-source app for shared flats: expenses, cleaning rota, shopping list, calendar and chat. Runs the app with PostgreSQL, sign-in and image storage. Source: https://github.com/Abuarchiv/manawg",
+  "version": "1.0.0",
+  "author": "https://github.com/Abuarchiv/manawg/",
+  "compose_url": "https://raw.githubusercontent.com/Abuarchiv/manawg/main/docker/portainer/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/manawg/.env.example",
+  "documentation_url": "https://github.com/Abuarchiv/manawg",
+  "content_hash": "db327e5947f423a62812bceba9022fb7d26235b238def92b15c755e627219328",
+  "tags": [
+    "Productivity",
+    "Household",
+    "Self-Hosted"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Abuarchiv/manawg/main/apps/web/public/icon-512.png"
+}

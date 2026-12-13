@@ -1,0 +1,15 @@
+{
+  "id": "rabbitmq-container",
+  "name": "RabbitMQ (container)",
+  "description": "Highly reliable enterprise messaging system",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/rabbitmq-container/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/rabbitmq-container/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "061bdde0fb277dd09e069e54c885f2d7b110ebb6aa1dbf7a836cf89bcae8a66a",
+  "tags": [
+    "Messaging"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/rabbitmq.png"
+}

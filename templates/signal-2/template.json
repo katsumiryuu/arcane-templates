@@ -1,0 +1,15 @@
+{
+  "id": "signal-2",
+  "name": "Signal Proxy",
+  "description": "A TLS proxy relay for the Signal privacy messenger app.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/signal.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/signal-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "1e28998dff4efddcc3cf62ce85107c75b7c8a49b52b91213ecc15a131d5445eb",
+  "tags": [
+    "Messaging"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/702459?s=200&v=4"
+}

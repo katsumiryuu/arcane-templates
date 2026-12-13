@@ -1,0 +1,14 @@
+{
+  "id": "chromadb",
+  "name": "ChromaDB",
+  "description": "Chroma vector database, single container + volume, internal-only (Chroma has no built-in auth; the project network is the boundary, like the MongoDB template).",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/chromadb/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/chromadb/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "3d3b69e96ad5903a7d64fc22fcb08fe1b1acdd8e80a1626703065981074487ee",
+  "tags": [
+    "Search-Vectors"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "nextcloud-2",
+  "name": "Nextcloud (stack)",
+  "description": "Where are your photos and documents? With Nextcloud you pick a server of your choice, at home, in a data center or at a provider. And that is where your files will be. Nextcloud runs on that server, protecting your data and giving you access from your desktop or mobile devices.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/nextcloud.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nextcloud-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "09ba03075625a66cd2c5d34051b3a376eecd4f6e99b624b8836435c402b94a38",
+  "tags": [
+    "Cloud",
+    "Productivity",
+    "Tools",
+    "Web"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/nextcloud-icon.png"
+}

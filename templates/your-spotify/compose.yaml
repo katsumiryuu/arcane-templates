@@ -1,0 +1,20 @@
+services:
+  your-spotify:
+    image: linuxserver/your_spotify:latest
+    container_name: your-spotify
+    restart: unless-stopped
+    ports:
+    - 80:80/tcp
+    - 443:443/tcp
+    volumes:
+    - /srv/lsio/your_spotify/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      APP_URL: ${APP_URL}
+      SPOTIFY_PUBLIC: ${SPOTIFY_PUBLIC}
+      SPOTIFY_SECRET: ${SPOTIFY_SECRET}
+      SPOTIFY_API_DELAY_MS: ${SPOTIFY_API_DELAY_MS}
+      CORS: ${CORS}
+      MONGO_ENDPOINT: ${MONGO_ENDPOINT}

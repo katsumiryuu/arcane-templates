@@ -1,0 +1,15 @@
+{
+  "id": "moodle",
+  "name": "Moodle",
+  "description": "Moodle is a learning platform designed to provide educators, administrators and learners with a single robust, secure and integrated system to create personalised learning environments.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/moodle.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/moodle/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "0b2a295d8046b41fa91d74e6b49a3b91e57ce6ce086b5bafed0956839dc8e59a",
+  "tags": [
+    "Learning"
+  ],
+  "icon_url": "https://download.moodle.org/theme/moodleorgcleaned/pix/moodle_logo_TM.svg"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "prefect",
+  "name": "Prefect",
+  "description": "Prefect 3 - workflow orchestration for Python people: flows are decorated functions, deployments schedule them, and the UI shows every run. The server here holds UI/API/schedules; your flow code runs in WORKERS that connect outbound.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/prefect/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/prefect/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "f29167a85e2deb79d07c89560b78c4c385b86a5aae556024a7e8838ba841d501",
+  "tags": [
+    "Automation-Jobs"
+  ]
+}

@@ -1,0 +1,19 @@
+services:
+  duckdns:
+    image: linuxserver/duckdns:latest
+    container_name: duckdns
+    restart: unless-stopped
+    ports:
+    - 80:80/tcp
+    volumes:
+    - /srv/lsio/duckdns/config:/config
+    - /srv/lsio/duckdns/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      SUBDOMAINS: ${SUBDOMAINS}
+      TOKEN: ${TOKEN}
+      UPDATE_IP: ${UPDATE_IP}
+      LOG_FILE: ${LOG_FILE}
+    network_mode: host

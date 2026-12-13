@@ -1,0 +1,16 @@
+{
+  "id": "yourls",
+  "name": "YOURLS",
+  "description": "URL shortener you run yourself: short links on your own address with custom keywords, click stats with referrers and countries, bookmarklets and an API for making links from scripts. Source: https://github.com/YOURLS/YOURLS",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/yourls/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/yourls/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "a09f0dbc81a79bd247b46cdd7acd5f8eb5967f2ed375b80cacff10a851bf5270",
+  "tags": [
+    "Web",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/YOURLS/YOURLS/master/images/favicon.svg"
+}

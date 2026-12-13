@@ -1,0 +1,15 @@
+{
+  "id": "priceghost",
+  "name": "PriceGhost",
+  "description": "A self-hosted price tracking application that monitors product prices from any website.Get notified when prices drop, hit your target price, or items come back in stock.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/priceghost.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/priceghost/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "8da0bda3518ddfe3f4f911f42b9c63cb52171ef1003fd6498d57e1f63c60c632",
+  "tags": [
+    "Shopping"
+  ],
+  "icon_url": "https://github.com/clucraft/PriceGhost/raw/main/assets/header.svg"
+}

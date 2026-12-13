@@ -1,0 +1,15 @@
+{
+  "id": "readarr-2",
+  "name": "Readarr (stack)",
+  "description": "Readarr is a ebook collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/readarr.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/readarr-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "6c186c387f4dc88383defb1050338ae719be54b881fae557dc3ff4e2302e1f72",
+  "tags": [
+    "Books"
+  ],
+  "icon_url": "https://readarr.com/img/logo.png"
+}

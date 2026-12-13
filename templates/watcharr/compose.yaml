@@ -1,0 +1,9 @@
+services:
+  watcharr:
+    image: ghcr.io/sbondco/watcharr:latest
+    container_name: watcharr
+    restart: unless-stopped
+    ports:
+    - 3080:3080/tcp
+    volumes:
+    - /data

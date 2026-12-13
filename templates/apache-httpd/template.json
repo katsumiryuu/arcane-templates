@@ -1,0 +1,16 @@
+{
+  "id": "apache-httpd",
+  "name": "Apache Httpd",
+  "description": "The Apache HTTP Server is a free and open-source cross-platform web server software, released under the terms of Apache License 2.0. Apache is developed and maintained by an open community of developers under the auspices of the Apache Software Foundation.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/apache-httpd/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/apache-httpd/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "8a9c02b59778250108fddebb7c12208e6780119e744dc631c3bd7eda2230b827",
+  "tags": [
+    "Web",
+    "Proxy"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/apache-httpd.png"
+}

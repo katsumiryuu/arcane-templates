@@ -1,0 +1,25 @@
+services:
+  speedtest-tracker-2:
+    image: linuxserver/speedtest-tracker:latest
+    container_name: speedtest-tracker-2
+    restart: unless-stopped
+    ports:
+    - 80:80/tcp
+    volumes:
+    - /srv/lsio/speedtest-tracker/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      APP_KEY: ${APP_KEY}
+      APP_URL: ${APP_URL}
+      DB_CONNECTION: ${DB_CONNECTION}
+      SPEEDTEST_SCHEDULE: ${SPEEDTEST_SCHEDULE}
+      SPEEDTEST_SERVERS: ${SPEEDTEST_SERVERS}
+      DB_HOST: ${DB_HOST}
+      DB_PORT: ${DB_PORT}
+      DB_DATABASE: ${DB_DATABASE}
+      DB_USERNAME: ${DB_USERNAME}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DISPLAY_TIMEZONE: ${DISPLAY_TIMEZONE}
+      PRUNE_RESULTS_OLDER_THAN: ${PRUNE_RESULTS_OLDER_THAN}

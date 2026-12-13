@@ -1,0 +1,15 @@
+{
+  "id": "penpot",
+  "name": "Penpot",
+  "description": "Penpot - the open-source design and prototyping platform (the Figma alternative): SVG-native, web-based, with real design-to-dev handoff. MPL-2.0. Frontend + backend + exporter on a managed Postgres and a noeviction Valkey.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/penpot/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/penpot/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "255ca35bbd82b8c6838a22986bdc8cc0d1155c6d0a4abb58b809aa8a5824ab44",
+  "tags": [
+    "Business-Apps"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/penpot.png"
+}

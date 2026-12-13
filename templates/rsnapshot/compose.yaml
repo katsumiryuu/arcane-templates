@@ -1,0 +1,15 @@
+services:
+  rsnapshot:
+    image: linuxserver/rsnapshot:latest
+    container_name: rsnapshot
+    restart: unless-stopped
+    ports:
+    - 80:80/tcp
+    volumes:
+    - /srv/lsio/rsnapshot/config:/config
+    - /srv/lsio/rsnapshot/.snapshots:/.snapshots
+    - /srv/lsio/rsnapshot/data:/data
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

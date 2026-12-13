@@ -1,0 +1,15 @@
+{
+  "id": "maestrohub",
+  "name": "MaestroHub",
+  "description": "Industrial data orchestrator with a Unified Namespace, drag-and-drop pipelines, and 40+ protocol connectors. Built-in MCP server brings AI agents into your operational data stack.",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/edge/maestrohub/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/maestrohub/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "c72a2f194fb223800813b6124e08cbd4c4d7139438893fcebe46fadb8ed09f6b",
+  "tags": [
+    "edge"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/219120420?s=400&u=699c593f7490c79736e08eec580fd9af40278576&v=4"
+}

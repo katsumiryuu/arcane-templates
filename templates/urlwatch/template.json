@@ -1,0 +1,15 @@
+{
+  "id": "urlwatch",
+  "name": "UrlWatch",
+  "description": "A tool for monitoring webpages for updates",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/urlwatch/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/urlwatch/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "b80bd99236ba2c67b890c3e8d28c21a8fffab3f1075922407e752997b448e13f",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/urlwatch.png"
+}

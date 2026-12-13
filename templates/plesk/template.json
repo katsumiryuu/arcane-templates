@@ -1,0 +1,15 @@
+{
+  "id": "plesk",
+  "name": "Plesk",
+  "description": "WebOps platform and hosting control panel",
+  "version": "1.0.0",
+  "author": "https://github.com/mikestraney/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/plesk/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/plesk/.env.example",
+  "documentation_url": "https://github.com/mikestraney/portainer-templates/",
+  "content_hash": "2dfa80a04d98cafa9ca1a61b572aea3b660756feb008ff9bc035560df66cdfd4",
+  "tags": [
+    "CMS"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/plesk.png"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "rsshub",
+  "name": "RSSHub",
+  "description": "RSS feed maker for thousands of sites that don't have a feed of their own, like GitHub issues, news sites, forums and shops. Source: https://github.com/DIYgod/RSSHub",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/rsshub/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/rsshub/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "b3f53ee17df1662a9e9458f14a6fbb42aaea2de25c048416c6c06172e65b6316",
+  "tags": [
+    "Web",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/DIYgod/RSSHub/master/public/logo.png"
+}

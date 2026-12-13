@@ -1,0 +1,16 @@
+{
+  "id": "tabby",
+  "name": "Tabby",
+  "description": "Tabby is an infinitely customizable cross-platform terminal app for local shells, serial, SSH and Telnet connections.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/tabby.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/tabby/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "048a5e7c4ce5ca986c2b38dcfa52a2da71ce3edb9344bba51ca5be1cb7c15680",
+  "tags": [
+    "Productivity",
+    "Dev-Tools"
+  ],
+  "icon_url": "https://tabby.sh/32bf32ff6c87e8d18932.svg"
+}

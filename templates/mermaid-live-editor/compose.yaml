@@ -1,0 +1,7 @@
+services:
+  mermaid-live-editor:
+    image: ghcr.io/mermaid-js/mermaid-live-editor:latest
+    container_name: mermaid-live-editor
+    restart: unless-stopped
+    ports:
+    - 8980:8080/tcp

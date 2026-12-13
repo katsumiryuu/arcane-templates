@@ -1,0 +1,10 @@
+services:
+  jotty:
+    image: ghcr.io/fccview/jotty:latest
+    container_name: jotty
+    restart: unless-stopped
+    ports:
+    - 1122:3000/tcp
+    volumes:
+    - /app/data
+    - /app/config

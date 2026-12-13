@@ -1,0 +1,16 @@
+{
+  "id": "vsftpd",
+  "name": "vsftpd FTP Server",
+  "description": "Secure, fast FTP server for UNIX-like systems",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/vsftpd/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/vsftpd/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "ccc7cb40571691128c5b60393b75ad0dc23db0b7d58b82429dbe15bce1ae199b",
+  "tags": [
+    "Other",
+    "Utilities"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/pureftpd-icon.jpg"
+}

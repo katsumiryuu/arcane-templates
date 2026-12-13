@@ -1,0 +1,15 @@
+{
+  "id": "ansible-semaphore",
+  "name": "Ansible-semaphore",
+  "description": "Modern UI for Ansible",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/ansible-semaphore.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ansible-semaphore/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "862545a172f2a8a5328aa6a35267799a8efaa2ddb2199d29f4dd65232791f634",
+  "tags": [
+    "Devops"
+  ],
+  "icon_url": "https://res.cloudinary.com/canonical/image/fetch/f_auto,q_auto,fl_sanitize,w_60,h_60/https://dashboard.snapcraft.io/site_media/appmedia/2020/11/Screenshot_2020-11-21_at_02.05.22.png"
+}

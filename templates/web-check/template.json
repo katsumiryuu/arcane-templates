@@ -1,0 +1,15 @@
+{
+  "id": "web-check",
+  "name": "Web Check",
+  "description": "Web Check give you a comprehensive, on-demand open source intelligence for any website",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/webcheck.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/web-check/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "fa8defc35bb7bbf5e33d850139d45b5f526ea72b8ecf13f4cc056252cd672047",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://camo.githubusercontent.com/e081ebebf2ef1dbe9ecffa081063db7c9f696e5913d75699f7d2968a186d0d72/68747470733a2f2f692e6962622e636f2f7131675a4e32702f7765622d636865636b2d6c6f676f2e706e67"
+}

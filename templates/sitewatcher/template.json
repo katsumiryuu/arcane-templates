@@ -1,0 +1,15 @@
+{
+  "id": "sitewatcher",
+  "name": "SiteWatcher",
+  "description": "Self-hosted website monitoring for uptime, response times, TLS and domain expiry, with shareable status pages. Source: https://github.com/NikKurkov/sitewatcher",
+  "version": "1.0.0",
+  "author": "https://github.com/NikKurkov/sitewatcher/",
+  "compose_url": "https://raw.githubusercontent.com/NikKurkov/sitewatcher/main/deploy/portainer/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/sitewatcher/.env.example",
+  "documentation_url": "https://github.com/NikKurkov/sitewatcher",
+  "content_hash": "1a89f1d6740727450d71c4c4d35270b0b4702fccf9dc55fb0b4371b7e4eef237",
+  "tags": [
+    "Monitoring"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/NikKurkov/sitewatcher/main/assets/brand/apple-touch-icon.png"
+}

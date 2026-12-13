@@ -1,0 +1,15 @@
+{
+  "id": "ghost-container",
+  "name": "Ghost (container)",
+  "description": "Free and open-source blogging platform",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ghost-container/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ghost-container/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "1bb98cad29aa8c30e2a636fc1354b4c64d5b02c1cdf039e4dfb196151ef1cff3",
+  "tags": [
+    "Blog"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/ghost.png"
+}

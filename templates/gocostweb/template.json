@@ -1,0 +1,14 @@
+{
+  "id": "gocostweb",
+  "name": "GoCostWeb",
+  "description": "Golang-based web application for personal expense management, focused on a clean monthly workflow and intuitive tracking of recurring and non-recurring costs.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/gocostweb.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/gocostweb/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "0e4e9c6f96345c3a8826861ab7dd2dbbe9f7a784ff39d9ceb8c9f9c21c94f75e",
+  "tags": [
+    "Personal-Finance"
+  ]
+}

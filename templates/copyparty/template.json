@@ -1,0 +1,16 @@
+{
+  "id": "copyparty",
+  "name": "copyparty",
+  "description": "File server in one Python app, with resumable uploads, thumbnails, search and a music player in the browser, plus WebDAV for mounting it as a drive. Source: https://github.com/9001/copyparty",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/copyparty/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/copyparty/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "0786c053b0edd6ffc04f38180ecd7f387489d1079752f0bd40c1b73e8cb0153c",
+  "tags": [
+    "File-Sharing",
+    "Storage"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/9001/copyparty/hovudstraum/docs/logo-sq.svg"
+}

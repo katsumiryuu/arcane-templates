@@ -1,0 +1,14 @@
+services:
+  projectsend:
+    image: linuxserver/projectsend:latest
+    container_name: projectsend
+    restart: unless-stopped
+    ports:
+    - 80:80/tcp
+    volumes:
+    - /srv/lsio/projectsend/config:/config
+    - /srv/lsio/projectsend/data:/data
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

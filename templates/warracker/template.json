@@ -1,0 +1,15 @@
+{
+  "id": "warracker",
+  "name": "Warracker",
+  "description": "Warranty tracker for keeping receipts, manuals and serial numbers with each thing you've bought, and seeing what's about to run out, with reminders through Apprise or email and sharing between users. Source: https://github.com/sassanix/Warracker",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/warracker/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/warracker/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "c2df0d8cc5c2d7e05c3f1bf08cf17301226bdae4ddb20c247d44139726e4dce6",
+  "tags": [
+    "Productivity"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/sassanix/Warracker/main/frontend/img/favicon-512x512.png"
+}

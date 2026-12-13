@@ -1,0 +1,15 @@
+{
+  "id": "cockroachdb-swarm",
+  "name": "CockroachDB (swarm)",
+  "description": "CockroachDB cluster",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/stacks/cockroachdb/docker-stack.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cockroachdb-swarm/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "20718ef709ddca0acfcf51b8588990a4176fb31cd79ec8bcbaad2363ca0ed976",
+  "tags": [
+    "Database"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/cockroachdb.png"
+}

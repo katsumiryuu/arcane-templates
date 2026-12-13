@@ -1,0 +1,16 @@
+{
+  "id": "nut-server",
+  "name": "NUT Server",
+  "description": "The purpose of NUT Server is to monitor a UPS attached device",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nut-server/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nut-server/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "442fbeddb785e9e2171610412c68946555ea3d6650e6f6af43e63c2fabd74e75",
+  "tags": [
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/nut-server.png"
+}

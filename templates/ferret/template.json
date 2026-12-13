@@ -1,0 +1,16 @@
+{
+  "id": "ferret",
+  "name": "Ferret",
+  "description": "Self-hosted home inventory: find anything you own. Photos, barcodes, QR labels, warranties, maintenance and an insurance report, with a REST API, an MCP server and optional AI on your own models.",
+  "version": "1.0.0",
+  "author": "https://github.com/ferret-project/ferret/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ferret/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ferret/.env.example",
+  "documentation_url": "https://github.com/ferret-project/ferret/",
+  "content_hash": "d3d9ce0a523d3cad026bb1b9acbfa5c8e6302673bb18002a8282d27b0ae937af",
+  "tags": [
+    "Productivity",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/ferret-project/ferret/main/apps/web/public/icon-512.png"
+}

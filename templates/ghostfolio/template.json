@@ -1,0 +1,15 @@
+{
+  "id": "ghostfolio",
+  "name": "Ghostfolio",
+  "description": "Ghostfolio is an open source wealth management software built with web technology.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/ghostfolio.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ghostfolio/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "b5d80d7c5a5cb4ec390ec2352bd38d3a293789ec2be025d59f77e69fb37940c0",
+  "tags": [
+    "Finance"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/82473144?s=200"
+}

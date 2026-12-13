@@ -1,0 +1,15 @@
+{
+  "id": "linkwarden",
+  "name": "Linkwarden",
+  "description": "Linkwarden - a bookmark manager that actually keeps your links: every save is preserved as a screenshot, PDF, readable HTML, and an archive.org snapshot, so a dead page is still readable years later.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/linkwarden/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/linkwarden/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "1266e191ba487992b0cf844f11b0acfbd5458c26d2cf80ccd4e33f7ea3ec63b5",
+  "tags": [
+    "Productivity-Pm"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/linkwarden.png"
+}

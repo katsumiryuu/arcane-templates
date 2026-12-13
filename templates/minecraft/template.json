@@ -1,0 +1,17 @@
+{
+  "id": "minecraft",
+  "name": "Minecraft Server (container)",
+  "description": "This docker image provides a Minecraft Server that will automatically download the latest stable version at startup. You can also run/upgrade to any specific version or the latest snapshot. See the Versions section below for more information.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/minecraft/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/minecraft/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "1a9664d2fca7803e1e15ff5566692eb56b27e50135eb7cbdce94a94f572cc9d8",
+  "tags": [
+    "Other",
+    "Tools",
+    "Games"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/minecraft.png"
+}

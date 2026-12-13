@@ -1,0 +1,15 @@
+{
+  "id": "swarm-monitoring",
+  "name": "Swarm monitoring",
+  "description": "Monitor your cluster performances with Prometheus & Grafana",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/swarm/monitoring/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/swarm-monitoring/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "59ee5b7dfa9de2949ff5f03ffde2201a5f240b2e4669d636746014481077ce14",
+  "tags": [
+    "Monitoring"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/portainer.png"
+}

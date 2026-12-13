@@ -1,0 +1,15 @@
+{
+  "id": "psitransfer",
+  "name": "PsiTransfer",
+  "description": "File sharing in the WeTransfer mould: drop in files, pick how long they last, and send the link. Big uploads resume after a dropped connection, downloads come as single files, zip or tar.gz, and links can be one-time or password protected. Source: https://github.com/psi-4ward/psitransfer",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/psitransfer/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/psitransfer/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "523619e22fe7e02299d9312f6f0508bffc8c4e2239fb4a1ba31b8a5369368afb",
+  "tags": [
+    "File-Sharing"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/1191572?s=256"
+}

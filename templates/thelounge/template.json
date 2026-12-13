@@ -1,0 +1,16 @@
+{
+  "id": "thelounge",
+  "name": "Thelounge",
+  "description": "[Thelounge](https://thelounge.github.io/) (a fork of shoutIRC) is a web IRC client that you host on your own server.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/thelounge/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/thelounge/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "fcb646e906bed6d62608ea38918bcc5a373217d6e8048edcc923199fd8f033b4",
+  "tags": [
+    "Irc",
+    "Chat"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/thelounge/thelounge/master/client/img/logo-vertical-transparent-bg.svg?sanitize=true"
+}

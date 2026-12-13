@@ -1,0 +1,16 @@
+{
+  "id": "stalwart-mail",
+  "name": "Stalwart Mail Server",
+  "description": "All-in-one mail server supporting SMTP, IMAP, JMAP, and more, with a built-in web administration interface. Source: https://github.com/stalwartlabs/stalwart",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/stalwart-mail/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/stalwart-mail/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "9e021905a6a40c80cebf5a440ee1d5ffd0f4c17d75885c9b4b59b6c2f231a852",
+  "tags": [
+    "Email",
+    "Networking"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/114914856"
+}

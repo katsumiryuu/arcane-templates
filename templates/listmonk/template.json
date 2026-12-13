@@ -1,0 +1,16 @@
+{
+  "id": "listmonk",
+  "name": "Listmonk",
+  "description": "High performance self-hosted newsletter and mailing list manager with a modern dashboard. Source: https://github.com/knadh/listmonk",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/lissy93/portainer-templates/main/sources/stacks/listmonk.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/listmonk/.env.example",
+  "documentation_url": "https://github.com/lissy93/portainer-templates",
+  "content_hash": "2f5f867aae22ad11dac82403f2ba4ecf46fbfb4809ed278e19314fec78e3e254",
+  "tags": [
+    "Email",
+    "Marketing"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/17838164"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "valheim-server-docker",
+  "name": "Valheim Server",
+  "description": "Valheim dedicated gameserver in Docker with full modding support. Source: https://github.com/lloesche/valheim-server-docker",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/lissy93/portainer-templates/main/sources/stacks/valheim-server-docker.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/valheim-server-docker/.env.example",
+  "documentation_url": "https://github.com/lissy93/portainer-templates",
+  "content_hash": "6e5ab9124a16148ac09f06d7d577d32f63de20046a2e8d891577aeca86a753b2",
+  "tags": [
+    "Games",
+    "Other"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/82116562"
+}

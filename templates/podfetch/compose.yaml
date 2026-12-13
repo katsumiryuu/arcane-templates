@@ -1,0 +1,17 @@
+services:
+  podfetch:
+    image: samuel19982/podfetch:latest
+    container_name: podfetch
+    restart: unless-stopped
+    ports:
+    - 8000:8000/tcp
+    volumes:
+    - /portainer/Files/AppData/PodFetch/podcasts:/app/podcasts
+    - /portainer/Files/AppData/PodFetch/db:/app/db
+    environment:
+      DATABASE_URL: ${DATABASE_URL}
+      POLLING_INTERVAL: ${POLLING_INTERVAL}
+      BASIC_AUTH: ${BASIC_AUTH}
+      USERNAME: ${USERNAME}
+      PASSWORD: ${PASSWORD}
+      GPODDER_INTEGRATION_ENABLED: ${GPODDER_INTEGRATION_ENABLED}

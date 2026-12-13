@@ -1,0 +1,16 @@
+{
+  "id": "livebook",
+  "name": "Livebook",
+  "description": "Interactive Elixir notebooks saved as plain Markdown, with charts, tables, maps and forms built in, plus a way to turn a notebook into a small web app. Pulls in any Hex package from inside a notebook. Source: https://github.com/livebook-dev/livebook",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/livebook/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/livebook/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "2fd92b4fc0304b2a9b4d637878d6459f8438e3ecf1bbcb0576ed460c23decf81",
+  "tags": [
+    "Development",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/livebook-dev/livebook/main/assets/public/images/logo.png"
+}

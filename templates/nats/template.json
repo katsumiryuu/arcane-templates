@@ -1,0 +1,14 @@
+{
+  "id": "nats",
+  "name": "NATS Cluster",
+  "description": "NATS - the lightweight, blazing-fast messaging system: subjects, pub/sub, request/reply, and JetStream for persistent streams and key-value/object stores.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/nats/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nats/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "a41820d1504d8e90112e620be47b3cafe396dfa1927c20f4127a3d760dbd0b39",
+  "tags": [
+    "Streaming-Messaging"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cloudcmd",
+  "name": "Cloud Commander",
+  "description": "Cloud Commander a file manager for the web with console and editor.",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cloudcmd/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cloudcmd/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "4b6fdd304a7e237cc96333d8f0322f748b589ae2bfdf51a3643f0d1d6231eef3",
+  "tags": [
+    "Documents",
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/cloudcmd-logo.png"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "pairdrop",
+  "name": "PairDrop",
+  "description": "Local file sharing in your browser, inspired by Apple's AirDrop. Source: https://github.com/schlagmichdoch/PairDrop",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pairdrop/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pairdrop/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "da80182e2590619d71b571dbcfeb62527adda12b2660f3a8d4317d00b774bd06",
+  "tags": [
+    "File-Sharing",
+    "Networking"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/52242352"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "digikam",
+  "name": "Digikam",
+  "description": "[digiKam](https://www.digikam.org/): Professional Photo Management with the Power of Open Source",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/digikam/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/digikam/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "69fe7dfd7e4fc11b9bca2e17759a89b669bcdddbd9c03d225780a24865be294f",
+  "tags": [
+    "Photos"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/digikam.png"
+}

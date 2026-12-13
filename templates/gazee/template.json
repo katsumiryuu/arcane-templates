@@ -1,0 +1,17 @@
+{
+  "id": "gazee",
+  "name": "Gazee",
+  "description": "A WebApp Comic Reader for your favorite digital comics. Reach and read your comic library from any web connected device with a modern web browser.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/gazee/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/gazee/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "f87f5ed4c0ef8b7e1fe8f17567a9a483928c7a8e3959b07579e3eb8096db9e9b",
+  "tags": [
+    "Web",
+    "Books",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/gazee-logo.png"
+}

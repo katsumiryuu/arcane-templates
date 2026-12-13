@@ -1,0 +1,16 @@
+{
+  "id": "librechat",
+  "name": "LibreChat",
+  "description": "Self-hosted AI chat for OpenAI, Claude, Gemini and local models in one place, with an account for everyone in the house or team, agents, MCP tools, scheduled chats, image uploads and shared prompts. Source: https://github.com/LibreChat-AI/LibreChat",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/librechat/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/librechat/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "5da8d4bdf2a2b8fc9b5e103220c95e27f4183ba6b1770c29df826b79364530bd",
+  "tags": [
+    "AI",
+    "Chat"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/LibreChat-AI/LibreChat/main/client/public/assets/logo.svg"
+}

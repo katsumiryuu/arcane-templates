@@ -1,0 +1,15 @@
+{
+  "id": "snibox-2",
+  "name": "Snibox (stack)",
+  "description": "Self-hosted snippet manager.Label-oriented interface with search. Supports various programming languages, markdown, plain text.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/snibox.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/snibox-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "cf3346c6aa4fc6d37f73b15b8c0ecc49925bc244bea900b11eda09464025af2a",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://user-images.githubusercontent.com/312873/35063615-acf68302-fbd8-11e7-91c5-0b3b6f5966c4.png"
+}

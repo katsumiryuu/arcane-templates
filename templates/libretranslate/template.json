@@ -1,0 +1,16 @@
+{
+  "id": "libretranslate",
+  "name": "LibreTranslate",
+  "description": "Machine translation server with a page for translating text and documents, plus a JSON API for other apps to call. Runs its own models, so nothing you translate leaves the box. Source: https://github.com/LibreTranslate/LibreTranslate",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/libretranslate/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/libretranslate/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "92c7194ff04bc2891fd202f97ffcd915f1c8c01f80054343bd3f47f0af070250",
+  "tags": [
+    "Tools",
+    "AI"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/77352747?s=256"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "tei",
+  "name": "TEI Embeddings",
+  "description": "TEI - Hugging Face's Rust embeddings server: small models like `BAAI/bge-small-en-v1.5` (384-dim) serve real RAG workloads from CPU in ~512 MB, over both TEI's native API and an OpenAI-compatible `/v1/embeddings` endpoint.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/tei/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/tei/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "7ef34ba6a5ebfdcb90792f1f34c1bf6df73a22e548db04130b7e2984df130d2f",
+  "tags": [
+    "LLM-Infrastructure"
+  ]
+}

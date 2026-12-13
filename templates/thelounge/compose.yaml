@@ -1,0 +1,13 @@
+services:
+  thelounge:
+    image: linuxserver/thelounge:latest
+    container_name: thelounge
+    restart: unless-stopped
+    ports:
+    - 9000:9000/tcp
+    volumes:
+    - /srv/lsio/thelounge/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

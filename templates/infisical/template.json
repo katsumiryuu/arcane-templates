@@ -1,0 +1,15 @@
+{
+  "id": "infisical",
+  "name": "Infisical",
+  "description": "Infisical - the open-source secrets manager: projects with environments, secret versioning, references, dynamic secrets, and first-class integrations (Kubernetes operator, CI runners, Terraform, SDKs).",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/infisical/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/infisical/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "501e245489865ff0b6811edfa84215f02e9a399b616ad34505f107e39b44516c",
+  "tags": [
+    "Security"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/infisical.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "romm",
+  "name": "RomM",
+  "description": "A beautiful, powerful, self-hosted rom manager.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/romm.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/romm/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "4f5864789532aa0a9dc836700749b91063bf80866806edc28b903e4ff8b03a5c",
+  "tags": [
+    "Entertainment"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/rommapp/romm/release/.github/resources/romm_complete.png"
+}

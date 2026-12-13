@@ -1,0 +1,15 @@
+{
+  "id": "gokapi",
+  "name": "Gokapi",
+  "description": "Gokapi is a lightweight server to share files, which expire after a set amount of downloads or days. It is similar to the discontinued Firefox Send, with the difference that only the admin is allowed to upload files",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/gokapi.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/gokapi/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "89f2401102e4a5006d863f70c991478ba5f74637760894952d5aa7b95a096def",
+  "tags": [
+    "Cloud"
+  ],
+  "icon_url": "https://noted.lol/content/images/2023/02/gokapi-self-hosted-main.png"
+}

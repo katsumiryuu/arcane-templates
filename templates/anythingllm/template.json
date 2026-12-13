@@ -1,0 +1,17 @@
+{
+  "id": "anythingllm",
+  "name": "AnythingLLM",
+  "description": "Private ChatGPT-style workspace for your own documents: upload files or scrape web pages, then chat with them using whichever model you like, from OpenAI or Anthropic keys to a local Ollama. Embeddings and the vector store run built in. Source: https://github.com/Mintplex-Labs/anything-llm",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/anythingllm/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/anythingllm/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "b04e193a9f5e2dc67d850756caceaa4b5d8242e74f35b991b27993664e861066",
+  "tags": [
+    "AI",
+    "Documents",
+    "Productivity"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/frontend/public/favicon.png"
+}

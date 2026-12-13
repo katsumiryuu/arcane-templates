@@ -1,0 +1,15 @@
+{
+  "id": "umami-2",
+  "name": "Umami.is",
+  "description": "Umami is a simple, easy to use, self-hosted web analytics solution. The goal is to provide you with a friendlier, privacy-focused alternative to Google Analytics and a free, open-sourced alternative to paid solutions",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/umami.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/umami-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "bed558fc680efdc26f611d3453529b054853674735315029fa68b5bdf2fcc32f",
+  "tags": [
+    "Analytics"
+  ],
+  "icon_url": "https://icons.duckduckgo.com/ip3/umami.is.ico"
+}

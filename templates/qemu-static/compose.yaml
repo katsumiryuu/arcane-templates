@@ -1,0 +1,13 @@
+services:
+  qemu-static:
+    image: linuxserver/qemu-static:latest
+    container_name: qemu-static
+    restart: unless-stopped
+    ports:
+    - 80:80/tcp
+    volumes:
+    - /srv/lsio/qemu-static/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

@@ -1,0 +1,15 @@
+{
+  "id": "brave",
+  "name": "Brave",
+  "description": "[The Brave browser](https://brave.com/) is a fast, private and secure web browser for PC, Mac and mobile.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/brave/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/brave/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "0b4f6d8325c2de29d91304fcd7ba0bf027065ebebb84d784e0048d2f5834a667",
+  "tags": [
+    "Web-Browser"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/brave-logo.png"
+}

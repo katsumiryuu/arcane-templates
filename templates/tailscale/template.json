@@ -1,0 +1,16 @@
+{
+  "id": "tailscale",
+  "name": "Tailscale (container)",
+  "description": "Connect your devices and users together in your own secure Zero config virtual private network.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/tailscale/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/tailscale/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "9dffc14826bf7d596245e50d38b73bf99feb8b6f8727c4eeba8315c4f7ab0c4b",
+  "tags": [
+    "Other",
+    "VPN"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/tailscale-icon.png"
+}

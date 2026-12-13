@@ -1,0 +1,19 @@
+{
+  "id": "invoice-ninja-2",
+  "name": "Invoice Ninja (swarm)",
+  "description": "Invoices, Expenses and Tasks built with Laravel and Flutter.",
+  "version": "1.0.0",
+  "author": "https://github.com/mikestraney/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/mikestraney/portainer-templates/main/stacks/invoice-ninja/docker-stack.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/invoice-ninja-2/.env.example",
+  "documentation_url": "https://github.com/mikestraney/portainer-templates",
+  "content_hash": "45e53cf620c5f552e598fc7e2049da92e7589a1d9e49c49149be2f62b3cf7edd",
+  "tags": [
+    "Cloud",
+    "Productivity",
+    "Tools",
+    "Other",
+    "Web"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/mikestraney/portainer-templates/master/Images/invoice_ninja.png"
+}

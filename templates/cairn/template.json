@@ -1,0 +1,16 @@
+{
+  "id": "cairn",
+  "name": "cairn",
+  "description": "The directory page for the people you host services for: no account, multilingual, live status, one tiny container. Source: https://github.com/MorganKryze/cairn",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cairn/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cairn/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "103556b0e0ccccfbf1b6dba6c1494268a3d1be0d6e79882f61231cdb2fe9e01d",
+  "tags": [
+    "Dashboard",
+    "Web"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/MorganKryze/cairn/main/docs/assets/brand/cairn.svg"
+}

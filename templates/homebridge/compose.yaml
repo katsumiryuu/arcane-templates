@@ -1,0 +1,15 @@
+services:
+  homebridge:
+    image: homebridge/homebridge:latest
+    container_name: homebridge
+    restart: unless-stopped
+    privileged: true
+    volumes:
+    - /portainer/Files/AppData/Config/homebridge:/homebridge
+    environment:
+      PGID: ${PGID}
+      PUID: ${PUID}
+      HOMEBRIDGE_CONFIG_UI: ${HOMEBRIDGE_CONFIG_UI}
+      HOMEBRIDGE_CONFIG_UI_PORT: ${HOMEBRIDGE_CONFIG_UI_PORT}
+      TZ: ${TZ}
+    network_mode: host

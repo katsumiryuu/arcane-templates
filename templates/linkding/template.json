@@ -1,0 +1,16 @@
+{
+  "id": "linkding",
+  "name": "Linkding",
+  "description": "Self-hosted bookmark manager that is minimal and fast. Source: https://github.com/sissbruecker/linkding",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/linkding/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/linkding/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "81aa284e2716d43cf57be34af3826b1c6f79315a342fa40c8cdd58ef76c9f69c",
+  "tags": [
+    "Bookmarks",
+    "Productivity"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/357820"
+}

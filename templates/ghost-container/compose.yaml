@@ -1,0 +1,8 @@
+services:
+  ghost-container:
+    image: ghost:latest
+    container_name: ghost-container
+    ports:
+    - 2368/tcp
+    volumes:
+    - /var/lib/ghost/content

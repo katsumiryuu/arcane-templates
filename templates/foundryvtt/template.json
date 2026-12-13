@@ -1,0 +1,16 @@
+{
+  "id": "foundryvtt",
+  "name": "FoundryVTT Server",
+  "description": "This docker image provides the FoundryVTT system for hosting your own virtual table top games.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/foundryvtt/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/foundryvtt/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "026a556fd41102a79202324684ad9f79009093e1adbfc7234cf118fa3d6ffd7b",
+  "tags": [
+    "Other",
+    "Games"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/foundrylogo.png"
+}

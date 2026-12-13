@@ -1,0 +1,17 @@
+{
+  "id": "cloudreve",
+  "name": "Cloudreve",
+  "description": "Cloud drive for your own files, with share links, WebDAV, previews for documents, photos and video, and offline downloads. Source: https://github.com/cloudreve/cloudreve",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cloudreve/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cloudreve/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "b72791c88db72259f9e5ed88ecb70038edde531ea17b5c9e0e9b5f50ec8ce866",
+  "tags": [
+    "Cloud",
+    "File-Sharing",
+    "Storage"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/cloudreve/frontend/master/public/static/img/logo512.png"
+}

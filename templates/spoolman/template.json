@@ -1,0 +1,15 @@
+{
+  "id": "spoolman",
+  "name": "Spoolman",
+  "description": "3D printer filament tracker that keeps count of your spools, what's left on each and where they live, makes printable QR labels, and takes usage straight from Moonraker (Klipper) or OctoPrint as you print. Source: https://github.com/Donkie/Spoolman",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/spoolman/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/spoolman/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "3d38c2e0a07bfa4885bc2cfc4e9c189d8c6b5a5757a5c1088ad54b54d1aa2ebc",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Donkie/Spoolman/master/client_v2/static/favicon.svg"
+}

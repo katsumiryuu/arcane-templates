@@ -1,0 +1,16 @@
+{
+  "id": "fenrus",
+  "name": "Fenrus",
+  "description": "Fenrus is a Node application and requires NodeJS to run. Once NodeJS is installed you can run Fenrus",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/fenrus.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/fenrus/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "1c5b17ed9c8a4eb320d3eb98ce9133a02f2db77c0a4211a9833f994de0a254e5",
+  "tags": [
+    "Tools",
+    "Dashboard"
+  ],
+  "icon_url": "https://user-images.githubusercontent.com/958400/154829266-62206846-c6ef-4718-9910-2b83eb6aa41c.png"
+}

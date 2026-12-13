@@ -1,0 +1,13 @@
+services:
+  freshrss:
+    image: linuxserver/freshrss:latest
+    container_name: freshrss
+    restart: unless-stopped
+    ports:
+    - 80:80/tcp
+    volumes:
+    - /srv/lsio/freshrss/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

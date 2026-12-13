@@ -1,0 +1,15 @@
+{
+  "id": "terraria-server-2",
+  "name": "Terraria Server {shmolf}",
+  "description": "Docker container for a Terraria dedicated server.",
+  "version": "1.0.0",
+  "author": "https://github.com/shmolf/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/terraria-server-2/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/terraria-server-2/.env.example",
+  "documentation_url": "https://github.com/shmolf/portainer-templates/",
+  "content_hash": "cb925e264a35dc91f1d0a597583317ddb6070cec8fe48e7d489d38873950fd1c",
+  "tags": [
+    "Games"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/shmolf/portainer-templates/main/assets/logos/terraria-server.png"
+}

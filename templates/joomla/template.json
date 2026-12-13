@@ -1,0 +1,15 @@
+{
+  "id": "joomla",
+  "name": "Joomla",
+  "description": "Another free and open-source CMS",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/joomla/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/joomla/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "6a54a3e69ee409139d1e025d10a5f5838d827ebad076b4b66ae207ea0e1d52a3",
+  "tags": [
+    "CMS"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/joomla.png"
+}

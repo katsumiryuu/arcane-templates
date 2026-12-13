@@ -1,0 +1,16 @@
+{
+  "id": "dashmachine",
+  "name": "DashMachine",
+  "description": "Another application bookmark , with fun features.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/dashmachine/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/dashmachine/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "d5488f32295b3340b270ba2bf9a902fe8cd01f5803b0e08c1a835fcbcd5667ae",
+  "tags": [
+    "Tools",
+    "Dashboard"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/dashmachine_logo.png"
+}

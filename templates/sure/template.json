@@ -1,0 +1,15 @@
+{
+  "id": "sure",
+  "name": "Sure",
+  "description": "Personal finance app for keeping your whole net worth in one place, with accounts, investments, budgets, transaction rules, CSV imports and reports, plus an optional AI assistant. A community fork of Maybe Finance. Source: https://github.com/we-promise/sure",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/sure/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/sure/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "9ec62190a7c4731284a4a235d274a7e6999add64b02842bb7487cce57c4f5a24",
+  "tags": [
+    "Finance"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/we-promise/sure/main/public/android-chrome-512x512.png"
+}

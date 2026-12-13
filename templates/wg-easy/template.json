@@ -1,0 +1,16 @@
+{
+  "id": "wg-easy",
+  "name": "Wireguard Server",
+  "description": "Fast VPN Server with easy to use User Interface",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/main/stack/wireguard-easy.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/wg-easy/.env.example",
+  "documentation_url": "https://github.com/pi-hosted/pi-hosted",
+  "content_hash": "d60cf63b862987b68322be8703944ef57d430de1051f8e061ccf07155edc656d",
+  "tags": [
+    "Other",
+    "VPN"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/wireguard.png"
+}

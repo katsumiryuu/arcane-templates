@@ -1,0 +1,18 @@
+{
+  "id": "owncloud",
+  "name": "Owncloud",
+  "description": "ownCloud is a self-hosted file sync and share server. It provides access to your data through a web interface, sync clients or WebDAV while providing a platform to view, sync and share across devices easily—all under your control. ownCloud’s open architecture is extensible via a simple but powerful API for applications and plugins and it works with any storage.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/owncloud.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/owncloud/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "1a57248fb5bd4dce99526031005d417dbe5e347b84a8c91edc7ab3269d53b591",
+  "tags": [
+    "Cloud",
+    "Productivity",
+    "Tools",
+    "Web"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/docker-library/docs/9d36b4ed7cabc35dbd3849272ba2bd7abe482172/owncloud/logo.png"
+}

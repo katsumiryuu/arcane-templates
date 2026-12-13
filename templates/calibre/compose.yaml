@@ -1,0 +1,17 @@
+services:
+  calibre:
+    image: linuxserver/calibre:latest
+    container_name: calibre
+    restart: unless-stopped
+    ports:
+    - 8080:8080/tcp
+    - 8181:8181/tcp
+    - 8081:8081/tcp
+    volumes:
+    - /srv/lsio/calibre/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      PASSWORD: ${PASSWORD}
+      CLI_ARGS: ${CLI_ARGS}

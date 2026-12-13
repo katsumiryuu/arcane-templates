@@ -1,0 +1,15 @@
+{
+  "id": "cockpit-cms",
+  "name": "Cockpit {shmolf}",
+  "description": "Cockpit is a headless CMS with an API-first approach that puts content first.",
+  "version": "1.0.0",
+  "author": "https://github.com/shmolf/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cockpit-cms/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cockpit-cms/.env.example",
+  "documentation_url": "https://github.com/shmolf/portainer-templates/",
+  "content_hash": "9a3758ed9f47f05f5be481c4f8993328da1c125418528550e683f82bba126d3b",
+  "tags": [
+    "CMS"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/shmolf/portainer-templates/main/assets/logos/cockpit.svg"
+}

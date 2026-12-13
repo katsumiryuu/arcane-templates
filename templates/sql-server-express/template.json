@@ -1,0 +1,15 @@
+{
+  "id": "sql-server-express",
+  "name": "SQL Server Express",
+  "description": "Microsoft SQL Server Express for Windows containers",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/sql-server-express/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/sql-server-express/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "c0312d9e39fdb103aa2f2e64e0b3296c01e603755d7bdf858ed7ed20563f472a",
+  "tags": [
+    "Database"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/microsoft.png"
+}

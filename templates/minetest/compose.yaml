@@ -1,0 +1,12 @@
+services:
+  minetest:
+    image: linuxserver/minetest:latest
+    container_name: minetest
+    restart: unless-stopped
+    ports:
+    - 30000:30000/udp
+    volumes:
+    - /config/.minetest
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}

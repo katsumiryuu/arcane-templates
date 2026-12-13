@@ -1,0 +1,15 @@
+{
+  "id": "pi-alert",
+  "name": "Pi.alert",
+  "description": "WIFI / LAN intruder detector",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pi-alert/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pi-alert/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "04b29d879b7e9e21ca882187d2a9b5ef450c5e8a10e0d35ac1e9b61e6bd46b06",
+  "tags": [
+    "Network"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pucherot/Pi.Alert/main/docs/img/1_devices.jpg"
+}

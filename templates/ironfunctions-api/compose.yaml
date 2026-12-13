@@ -1,0 +1,9 @@
+services:
+  ironfunctions-api:
+    image: iron/functions:latest
+    container_name: ironfunctions-api
+    privileged: true
+    ports:
+    - 8080/tcp
+    volumes:
+    - /app/data

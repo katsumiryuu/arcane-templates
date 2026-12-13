@@ -1,0 +1,16 @@
+{
+  "id": "dashy",
+  "name": "Dashy (container)",
+  "description": "The ultimate personal dashboard, keep all your self-hosted services and websites organized. Includes live status monitoring, widgets, icons, themes, 30+ languages, instant search, multi-page support, UI editor, authentication and more. GitHub: [lissy93/dashy](https://github.com/lissy93/dashy)",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/dashy/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/dashy/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "ac9e1aac6cd0e0e269ef1efd19603eb81b892d6ccba9b98896b511d22916da05",
+  "tags": [
+    "Dashboard",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Lissy93/dashy/master/docs/assets/logo.png"
+}

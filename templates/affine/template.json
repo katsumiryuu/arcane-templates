@@ -1,0 +1,17 @@
+{
+  "id": "affine",
+  "name": "AFFiNE",
+  "description": "Workspace that mixes docs, whiteboards and databases, so a page can flip between writing and an endless canvas. Edits sync to this server as you type. Source: https://github.com/toeverything/AFFiNE",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/affine/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/affine/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "66427394f376c99c3b8d5955d0d217c7c91e693b715986012b6c3c5d63098784",
+  "tags": [
+    "Documents",
+    "Productivity",
+    "Wiki"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/toeverything/AFFiNE/canary/packages/frontend/core/public/favicon-192.png"
+}

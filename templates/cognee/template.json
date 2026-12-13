@@ -1,0 +1,14 @@
+{
+  "id": "cognee",
+  "name": "Cognee",
+  "description": "Cognee - the memory engine for AI agents: ingest documents, chats, and data; cognify them into a knowledge graph + vector index; query the result as long-term memory.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/cognee/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cognee/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "2b57637d3fc56c4b0386c99473f130a573903438b4c65a162005c6808e70169d",
+  "tags": [
+    "LLM-Infrastructure"
+  ]
+}

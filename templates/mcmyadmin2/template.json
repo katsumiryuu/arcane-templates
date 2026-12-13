@@ -1,0 +1,15 @@
+{
+  "id": "mcmyadmin2",
+  "name": "McMyAdmin 2",
+  "description": "McMyAdmin 2 is the leading web control panel and administration console for Minecraft servers.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mcmyadmin2/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mcmyadmin2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "ed5b4f4a00dab1a23cfd65af30af4da0e1baf92f7e218812f4b9aade2ec66af5",
+  "tags": [
+    "Other"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/mcmyadmin-icon.png"
+}

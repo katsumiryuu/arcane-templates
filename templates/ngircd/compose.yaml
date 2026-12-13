@@ -1,0 +1,13 @@
+services:
+  ngircd:
+    image: linuxserver/ngircd:latest
+    container_name: ngircd
+    restart: unless-stopped
+    ports:
+    - 6667:6667/tcp
+    volumes:
+    - /srv/lsio/ngircd/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

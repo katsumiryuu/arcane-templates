@@ -1,0 +1,15 @@
+{
+  "id": "kasmworkspaces",
+  "name": "Kasm Workspaces",
+  "description": "The Workspace Streaming Platform.Stream your workspace directly to your web browser on any device and from any location.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/kasmworkspaces.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/kasmworkspaces/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "9ae19d045ee6b376cf92bba419c09a6641c70e1a49223f66cd4b2d7d89e426db",
+  "tags": [
+    "Productivity"
+  ],
+  "icon_url": "https://kasmweb.com/assets/images/logo.svg"
+}

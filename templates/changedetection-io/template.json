@@ -1,0 +1,16 @@
+{
+  "id": "changedetection-io",
+  "name": "Changedetection.io (container)",
+  "description": "[Changedetection.io](https://github.com/dgtlmoon/changedetection.io) provides free, open-source web page monitoring, notification and change detection.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/changedetection-io/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/changedetection-io/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "5235d89e27982e03740aed193021b776e2feedbe79f57c2cf257ffcfcc7768fc",
+  "tags": [
+    "Web-Tools",
+    "Automation"
+  ],
+  "icon_url": "https://github.com/linuxserver/docker-templates/raw/master/linuxserver.io/img/changedetection-icon.png"
+}

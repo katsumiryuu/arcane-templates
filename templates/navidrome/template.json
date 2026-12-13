@@ -1,0 +1,16 @@
+{
+  "id": "navidrome",
+  "name": "Navidrome",
+  "description": "Navidrome is an open source web-based music collection server and streamer. It gives you freedom to listen to your music collection from any browser or mobile device. It's like your personal Spotify!",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/navidrome.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/navidrome/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "36cf3c9de2d2145a5f3457eeb018e32f8ae725b56dec1748f9cd93c8202f3765",
+  "tags": [
+    "Multimedia",
+    "Music"
+  ],
+  "icon_url": "https://github.com/navidrome/navidrome/raw/master/resources/logo-192x192.png"
+}

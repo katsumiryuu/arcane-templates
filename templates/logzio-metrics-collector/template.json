@@ -1,0 +1,15 @@
+{
+  "id": "logzio-metrics-collector",
+  "name": "Logzio Metrics Collector",
+  "description": "Docker Metrics Collector is a container that runs Metricbeat with the modules you enable at runtime.",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/logzio-metrics-collector/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/logzio-metrics-collector/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "decb933d9a4ab9cb2bcbb60ff15ed0e4d1a679a9473e9b0ba3e1fc5896102e0a",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/logzio-icon.png"
+}

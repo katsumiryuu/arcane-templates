@@ -1,0 +1,15 @@
+{
+  "id": "kumbara",
+  "name": "Kumbara",
+  "description": "Budgeting that files your bank feed for you and opens instantly on your phone.",
+  "version": "1.0.0",
+  "author": "https://github.com/armanckeser/selfhost-apps/",
+  "compose_url": "https://raw.githubusercontent.com/armanckeser/kumbara/main/app/docker-compose.selfhost.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/kumbara/.env.example",
+  "documentation_url": "https://github.com/armanckeser/kumbara",
+  "content_hash": "1c865c2b90eace72e3eaffa537d0993fe7c838a53b7d37ae2319cd8d551c6272",
+  "tags": [
+    "Finance"
+  ],
+  "icon_url": "https://armanckeser.github.io/selfhost-apps/portainer/kumbara.png"
+}

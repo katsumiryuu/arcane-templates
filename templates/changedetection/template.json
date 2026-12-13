@@ -1,0 +1,15 @@
+{
+  "id": "changedetection",
+  "name": "Change Detection",
+  "description": "Self-hosted website change detection monitoring.\n\nSource: https://github.com/dgtlmoon/changedetection.io",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/changedetection/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/changedetection/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "11366839c749e6c94664b015a9897b77bc26a4ff61fb37da84a0f16244fc2707",
+  "tags": [
+    "Network"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/changedetection-custom.png"
+}

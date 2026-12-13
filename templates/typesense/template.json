@@ -1,0 +1,15 @@
+{
+  "id": "typesense",
+  "name": "Typesense",
+  "description": "Typesense - the typo-tolerant instant-search engine built for raw speed: a C++ binary with in-memory indexes, facets, filtering, vector + hybrid search, and an InstantSearch-compatible adapter.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/typesense/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/typesense/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "bdad6a35153f312af9257f3ec5ce14446695d78a6146e576925455e2a5ebe5f1",
+  "tags": [
+    "Search-Vectors"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/typesense.png"
+}

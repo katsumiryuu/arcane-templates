@@ -1,0 +1,16 @@
+{
+  "id": "excalidraw",
+  "name": "Excalidraw",
+  "description": "Virtual whiteboard for sketching hand-drawn like diagrams. Collaborative and end-to-end encrypted.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/excalidraw.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/excalidraw/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "bf4a53a1bb703852d100a4f57e95a4be1f0d7474efae513cd65fb61cf828e8e4",
+  "tags": [
+    "Productivity",
+    "Drawing"
+  ],
+  "icon_url": "https://github.com/excalidraw/excalidraw/raw/master/public/og-image-sm.png"
+}

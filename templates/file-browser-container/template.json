@@ -1,0 +1,16 @@
+{
+  "id": "file-browser-container",
+  "name": "File browser (container)",
+  "description": "A web file manager",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/file-browser-container/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/file-browser-container/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "78031fd044fd277b1178a0a493323ee259aeb2824cee5b68cbfdf8e44ef4d4d7",
+  "tags": [
+    "Filesystem",
+    "Storage"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/filebrowser.png"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "nuts",
+  "name": "NUTS",
+  "description": "Network UPS Tools server",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nuts/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nuts/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "1e8df1fab143b062e5dd0c2270b0a919cc9ba4cfa94d2b6fd3ec6478eb1b0345",
+  "tags": [
+    "Network"
+  ]
+}

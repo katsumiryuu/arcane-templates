@@ -1,0 +1,17 @@
+services:
+  smokeping:
+    image: linuxserver/smokeping:latest
+    container_name: smokeping
+    restart: unless-stopped
+    ports:
+    - 80:80/tcp
+    volumes:
+    - /srv/lsio/smokeping/config:/config
+    - /srv/lsio/smokeping/data:/data
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      MASTER_URL: ${MASTER_URL}
+      SHARED_SECRET: ${SHARED_SECRET}
+      CACHE_DIR: ${CACHE_DIR}

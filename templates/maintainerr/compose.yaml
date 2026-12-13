@@ -1,0 +1,11 @@
+services:
+  maintainerr:
+    image: ghcr.io/maintainerr/maintainerr:3
+    container_name: maintainerr
+    restart: unless-stopped
+    ports:
+    - 6246:6246/tcp
+    volumes:
+    - /opt/data
+    environment:
+      TZ: ${TZ}

@@ -1,0 +1,18 @@
+services:
+  flexget:
+    image: linuxserver/flexget:latest
+    container_name: flexget
+    restart: unless-stopped
+    ports:
+    - 5050:5050/tcp
+    volumes:
+    - /srv/lsio/flexget/config:/config
+    - /srv/lsio/flexget/data:/data
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      FG_LOG_LEVEL: ${FG_LOG_LEVEL}
+      FG_LOG_FILE: ${FG_LOG_FILE}
+      FG_CONFIG_FILE: ${FG_CONFIG_FILE}
+      FG_WEBUI_PASSWORD: ${FG_WEBUI_PASSWORD}

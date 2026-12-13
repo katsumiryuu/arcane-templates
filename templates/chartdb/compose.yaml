@@ -1,0 +1,10 @@
+services:
+  chartdb:
+    image: ghcr.io/chartdb/chartdb:latest
+    container_name: chartdb
+    restart: unless-stopped
+    ports:
+    - 8087:80/tcp
+    environment:
+      DISABLE_ANALYTICS: ${DISABLE_ANALYTICS}
+      HIDE_CHARTDB_CLOUD: ${HIDE_CHARTDB_CLOUD}

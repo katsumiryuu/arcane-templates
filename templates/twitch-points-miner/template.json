@@ -1,0 +1,16 @@
+{
+  "id": "twitch-points-miner",
+  "name": "Twitch Points Miner",
+  "description": "A simple script that will watch a stream for you and earn the channel points.",
+  "version": "1.0.0",
+  "author": "https://github.com/Qballjos/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/twitch-points-miner/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/twitch-points-miner/.env.example",
+  "documentation_url": "https://github.com/Qballjos/portainer_templates/",
+  "content_hash": "cc27a89b6ba1425907b59e0bbbaef84774cd4d7680e68b065266e479cc713263",
+  "tags": [
+    "Tools",
+    "Other"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Qballjos/portainer_templates/master/Images/twitchpointsminer.png"
+}

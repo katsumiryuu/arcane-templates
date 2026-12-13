@@ -1,0 +1,16 @@
+{
+  "id": "libreddit",
+  "name": "libreddit",
+  "description": "An alternative private front-end to Reddit",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/libreddit/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/libreddit/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "0d7483cc7945db6109a301d17b7a6e7a583058fa9546690eb066eb3f132b033f",
+  "tags": [
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/libreddit.png"
+}

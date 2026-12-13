@@ -1,0 +1,15 @@
+{
+  "id": "quassel-core-2",
+  "name": "quassel-core",
+  "description": "Quassel IRC is a modern, cross-platform, distributed IRC client, meaning that one (or multiple) client(s) can attach to and detach from a central core -- much like the popular combination of screen and a text-based IRC client such as WeeChat, but graphical. Blowfish support and optional web-ui included.",
+  "version": "1.0.0",
+  "author": "https://github.com/dnburgess/self-hosted-template/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/quassel-core-2/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/quassel-core-2/.env.example",
+  "documentation_url": "https://github.com/dnburgess/self-hosted-template/",
+  "content_hash": "6be31ed1b1c9c01fb4927105521c8561569a6b3d8b84bccaa4e0dca7132940ec",
+  "tags": [
+    "Messenger"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/thesugarat/portainer_templates-1/master/Images/quassel-core-icon.png"
+}

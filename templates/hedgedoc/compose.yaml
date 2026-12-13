@@ -1,0 +1,24 @@
+services:
+  hedgedoc:
+    image: linuxserver/hedgedoc:latest
+    container_name: hedgedoc
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    volumes:
+    - /srv/lsio/hedgedoc/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      DB_HOST: ${DB_HOST}
+      DB_PORT: ${DB_PORT}
+      DB_USER: ${DB_USER}
+      DB_PASS: ${DB_PASS}
+      DB_NAME: ${DB_NAME}
+      CMD_DOMAIN: ${CMD_DOMAIN}
+      CMD_URL_ADDPORT: ${CMD_URL_ADDPORT}
+      CMD_PROTOCOL_USESSL: ${CMD_PROTOCOL_USESSL}
+      CMD_PORT: ${CMD_PORT}
+      CMD_ALLOW_ORIGIN: ${CMD_ALLOW_ORIGIN}
+      CMD_DB_DIALECT: ${CMD_DB_DIALECT}

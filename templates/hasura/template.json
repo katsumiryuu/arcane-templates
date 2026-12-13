@@ -1,0 +1,14 @@
+{
+  "id": "hasura",
+  "name": "Hasura",
+  "description": "Hasura v2 CE - instant GraphQL over Postgres: track tables and get queries, mutations, and live subscriptions with row-level permissions, remote schemas, and event triggers. Stateless single container; everything lives in the database.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/hasura/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/hasura/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "dd8aff979d5938ab8f117380ba589c2e849bdd3926d45f22a1328e26e6eee4c8",
+  "tags": [
+    "Backend-Platforms"
+  ]
+}

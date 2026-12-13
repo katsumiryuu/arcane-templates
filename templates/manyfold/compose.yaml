@@ -1,0 +1,17 @@
+services:
+  manyfold:
+    image: linuxserver/manyfold:latest
+    container_name: manyfold
+    restart: unless-stopped
+    ports:
+    - 3214:3214/tcp
+    volumes:
+    - /srv/lsio/manyfold/config:/config
+    - /srv/lsio/manyfold/libraries:/libraries
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      DATABASE_URL: ${DATABASE_URL}
+      REDIS_URL: ${REDIS_URL}
+      SECRET_KEY_BASE: ${SECRET_KEY_BASE}

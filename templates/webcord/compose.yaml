@@ -1,0 +1,14 @@
+services:
+  webcord:
+    image: linuxserver/webcord:latest
+    container_name: webcord
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/webcord/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

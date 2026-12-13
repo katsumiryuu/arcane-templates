@@ -1,0 +1,16 @@
+{
+  "id": "nocobase",
+  "name": "NocoBase",
+  "description": "No-code platform for building internal tools and business apps: define your own data tables and relations, then build pages, forms, kanbans and calendars on top, with roles, permissions and workflows. Source: https://github.com/nocobase/nocobase",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/nocobase/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nocobase/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "52666eac46a0c2d2576a6917cee41a537e7c62cc09d64ffb2c5696e269adc298",
+  "tags": [
+    "Database",
+    "Productivity"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/66196787?s=256"
+}

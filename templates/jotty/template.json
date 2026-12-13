@@ -1,0 +1,15 @@
+{
+  "id": "jotty",
+  "name": "jotty·page",
+  "description": "Checklists and notes app that keeps everything as plain Markdown files, with kanban boards, sharing between users, optional note encryption and a mobile-friendly PWA. Source: https://github.com/fccview/jotty",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/jotty/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/jotty/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "7f4c9f33feb9d44153469d7734b39fdd3e58f53940175d290f597e231a01b16c",
+  "tags": [
+    "Productivity"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/fccview/jotty/main/public/app-icons/android-chrome-512x512.png"
+}

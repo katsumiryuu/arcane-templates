@@ -1,0 +1,14 @@
+{
+  "id": "saleor",
+  "name": "Saleor",
+  "description": "Saleor - headless, GraphQL-first e-commerce (BSD-3): the API your custom storefront talks to, with a polished dashboard for the team. Official images, mirrored from the saleor-platform compose.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/saleor/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/saleor/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "25a1e868e13ca1691dfd24d12282c21d513a7139846cfea4b5b502b6704fcad4",
+  "tags": [
+    "CMS-Publishing"
+  ]
+}

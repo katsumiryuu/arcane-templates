@@ -1,0 +1,15 @@
+{
+  "id": "documize",
+  "name": "Documize",
+  "description": "Documize Community is an open source, modern, self-hosted, enterprise-grade knowledge management solution.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/documize.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/documize/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "3890f0f0a762645aaab140f8ec787704cccd0fee7439c1172b7ec55e81650642",
+  "tags": [
+    "Wiki",
+    "Knowledge-Base"
+  ]
+}

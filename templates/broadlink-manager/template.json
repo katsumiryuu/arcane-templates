@@ -1,0 +1,15 @@
+{
+  "id": "broadlink-manager",
+  "name": "Broadlink Manager",
+  "description": "BroadlinkManager is a Flask powerd, easy to use system that hepls you to work with Broadlink Devices.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/broadlink-manager.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/broadlink-manager/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "090f5e0913343aa1e53575490810bf727bd043d042f22ae915a262b167814477",
+  "tags": [
+    "Smart-Home"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/broadlink.png"
+}

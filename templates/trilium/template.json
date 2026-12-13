@@ -1,0 +1,15 @@
+{
+  "id": "trilium",
+  "name": "Trilium",
+  "description": "Trilium Notes is a hierarchical note taking application with focus on building large personal knowledge bases",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/trilium/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/trilium/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "f39c8056bd82d992a2a8d097763f9f725b17570235fafb5c962137cc34c92644",
+  "tags": [
+    "Productivity"
+  ],
+  "icon_url": "https://www.saashub.com/images/app/service_logos/55/2901389fab77/large.png?1561117248"
+}

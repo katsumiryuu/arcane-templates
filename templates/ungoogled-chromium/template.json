@@ -1,0 +1,15 @@
+{
+  "id": "ungoogled-chromium",
+  "name": "Ungoogled-chromium",
+  "description": "[Ungoogled Chromium](https://github.com/ungoogled-software/ungoogled-chromium) is Google Chromium, sans dependency on Google web services.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ungoogled-chromium/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ungoogled-chromium/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "09709d82cdf0765cb47724bb7c32ddc9c59115403a9816a5ac7c9f7b20e2426c",
+  "tags": [
+    "Web-Browser"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/ungoogled-chromium-logo.png"
+}

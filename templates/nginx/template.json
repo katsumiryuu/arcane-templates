@@ -1,0 +1,15 @@
+{
+  "id": "nginx",
+  "name": "Nginx",
+  "description": "High performance web server",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nginx/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nginx/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "7685a7bed2f5d33b2350345bf76789229abfd1b67a13359f4720e1ffa9cfe8b6",
+  "tags": [
+    "Webserver"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/nginx.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "valkey-cluster",
+  "name": "Valkey Cluster",
+  "description": "Horizontally-scaled Valkey where the keyspace is partitioned across multiple master shards, each with a replica - the same design as Redis Cluster, BSD-licensed and Redis-protocol compatible.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/valkey-cluster/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/valkey-cluster/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "493096f372ae737fd9a4d02c96918fbf8b5b4d5e4ba00f876c126edbc7ddeb27",
+  "tags": [
+    "Caches-Key-Value"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/valkey.png"
+}

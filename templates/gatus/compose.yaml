@@ -1,0 +1,9 @@
+services:
+  gatus:
+    image: twinproduction/gatus:stable
+    container_name: gatus
+    restart: unless-stopped
+    ports:
+    - 8080:8080/tcp
+    volumes:
+    - /config

@@ -1,0 +1,15 @@
+{
+  "id": "metabase",
+  "name": "Metabase",
+  "description": "Metabase OSS - the BI tool non-analysts actually use: point-and-click questions, dashboards, and SQL when you want it. One JVM container + a managed Postgres for the app database.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/metabase/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/metabase/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "7cf28288700eef239c9b49ffa545f96a50fcdd5e5a2c96b8c43016763b36edaa",
+  "tags": [
+    "Monitoring-Analytics"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/metabase.png"
+}

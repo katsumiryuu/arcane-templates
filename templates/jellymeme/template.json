@@ -1,0 +1,15 @@
+{
+  "id": "jellymeme",
+  "name": "Jellymeme",
+  "description": "Describe a scene from your Jellyfin library and get it as a captioned GIF or clip.",
+  "version": "1.0.0",
+  "author": "https://github.com/armanckeser/selfhost-apps/",
+  "compose_url": "https://raw.githubusercontent.com/armanckeser/jellymeme/main/docker-compose.selfhost.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/jellymeme/.env.example",
+  "documentation_url": "https://github.com/armanckeser/jellymeme",
+  "content_hash": "8147d44d1f8f49106f707e6d01b81f8ff1dccf0086d2a6d9c0a6fac1b2e577bd",
+  "tags": [
+    "Media"
+  ],
+  "icon_url": "https://armanckeser.github.io/selfhost-apps/portainer/jellymeme.png"
+}

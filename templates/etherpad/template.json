@@ -1,0 +1,16 @@
+{
+  "id": "etherpad",
+  "name": "Etherpad",
+  "description": "Collaborative text editor where everyone types in the same document at once, with history, chat and plugins. This one runs on Postgres. Source: https://github.com/ether/etherpad",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/etherpad/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/etherpad/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "29a65824f0d3aa74ac4917831fdf02f0c936a3fc463c51d8e718e174995e295c",
+  "tags": [
+    "Documents",
+    "Productivity"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/ether/etherpad/develop/admin/public/brand.svg"
+}

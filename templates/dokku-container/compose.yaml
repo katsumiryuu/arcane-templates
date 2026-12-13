@@ -1,0 +1,14 @@
+services:
+  dokku-container:
+    image: dokku/dokku:latest
+    container_name: dokku-container
+    ports:
+    - 22/tcp
+    - 80/tcp
+    - 443/tcp
+    volumes:
+    - /var/lib/dokku:/mnt/dokku
+    - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      DOKKU_HOSTNAME: ${DOKKU_HOSTNAME}
+      DOKKU_HOST_ROOT: ${DOKKU_HOST_ROOT}

@@ -1,0 +1,16 @@
+{
+  "id": "planka-2",
+  "name": "Planka (stack)",
+  "description": "Open source Trello-like kanban board for project management built with React and Node.js. Source: https://github.com/plankanban/planka",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/lissy93/portainer-templates/main/sources/stacks/planka.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/planka-2/.env.example",
+  "documentation_url": "https://github.com/lissy93/portainer-templates",
+  "content_hash": "07ee0ba257149f0527c70d7f4eb8855fc36ddb641f0a5ac8c1ab9ad2366b8c54",
+  "tags": [
+    "Productivity",
+    "Project-Management"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/64215741"
+}

@@ -1,0 +1,14 @@
+services:
+  pycharm:
+    image: linuxserver/pycharm:latest
+    container_name: pycharm
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/pycharm/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

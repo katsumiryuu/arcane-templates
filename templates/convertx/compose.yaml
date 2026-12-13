@@ -1,0 +1,13 @@
+services:
+  convertx:
+    image: ghcr.io/c4illin/convertx:latest
+    container_name: convertx
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    volumes:
+    - /app/data
+    environment:
+      HTTP_ALLOWED: ${HTTP_ALLOWED}
+      AUTO_DELETE_EVERY_N_HOURS: ${AUTO_DELETE_EVERY_N_HOURS}
+      TZ: ${TZ}

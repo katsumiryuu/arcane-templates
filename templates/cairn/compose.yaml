@@ -1,0 +1,9 @@
+services:
+  cairn:
+    image: ghcr.io/morgankryze/cairn:latest
+    container_name: cairn
+    restart: unless-stopped
+    ports:
+    - 8080:8080/tcp
+    volumes:
+    - /config

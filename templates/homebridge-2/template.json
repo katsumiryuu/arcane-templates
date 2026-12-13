@@ -1,0 +1,15 @@
+{
+  "id": "homebridge-2",
+  "name": "Homebridge (stack)",
+  "description": "HomeKit support for the impatient.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/homebridge.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/homebridge-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "8f8708494d9d7d08eda330d8358f5b2a15e350052bfc780fe3604caad24dbe03",
+  "tags": [
+    "Smart-Home"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/homebridge/branding/master/logos/homebridge-color-round-stylized.png"
+}

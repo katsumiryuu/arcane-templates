@@ -1,0 +1,15 @@
+{
+  "id": "aria2-pro",
+  "name": "Aria2 Pro",
+  "description": "A perfect Aria2 Docker image. Out of the box, just add download tasks and don't need to think about anything else.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/aria2pro.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/aria2-pro/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "6fa29e24006dabe2f98ac57349010111aa3c58a12a8f93151a1c9be9bb0f8c41",
+  "tags": [
+    "Downloaders"
+  ],
+  "icon_url": "https://imgcdn.p3terx.com/post/20201113041845.jpg"
+}

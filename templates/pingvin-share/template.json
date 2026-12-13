@@ -1,0 +1,15 @@
+{
+  "id": "pingvin-share",
+  "name": "Pingvin",
+  "description": "Pingvin Share is self-hosted file sharing platform and an alternative for WeTransfer.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/pingvin.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pingvin-share/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "cca7c092d5d6b09f73c64800e02ea57248b6c43176620a9de6d46eeb2a793df7",
+  "tags": [
+    "File-Browsers"
+  ],
+  "icon_url": "https://user-images.githubusercontent.com/58886915/166198400-c2134044-1198-4647-a8b6-da9c4a204c68.svg"
+}

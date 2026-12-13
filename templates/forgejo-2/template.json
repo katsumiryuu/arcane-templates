@@ -1,0 +1,15 @@
+{
+  "id": "forgejo-2",
+  "name": "Forgejo (stack)",
+  "description": "Forgejo - the community-governed git forge (the hard fork of Gitea, run by the non-profit Codeberg e.V.): repositories, issues, pull requests, packages, and CI via Forgejo Actions. One light Go binary + a managed Postgres.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/forgejo/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/forgejo-2/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "ce6d0d42c10df4b2e3b20b42a177f76dba22f47db40425d9f2b6bf483ccb636b",
+  "tags": [
+    "Dev-Tools"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/forgejo.png"
+}

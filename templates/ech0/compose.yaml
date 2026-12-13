@@ -1,0 +1,11 @@
+services:
+  ech0:
+    image: sn0wl1n/ech0:latest
+    container_name: ech0
+    restart: unless-stopped
+    ports:
+    - 6277:6277/tcp
+    volumes:
+    - /app/data
+    environment:
+      ECH0_SETTING_ALLOW_REGISTER: ${ECH0_SETTING_ALLOW_REGISTER}

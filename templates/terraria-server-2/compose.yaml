@@ -1,0 +1,13 @@
+services:
+  terraria-server-2:
+    image: passivelemon/terraria-docker:latest
+    container_name: terraria-server-2
+    restart: unless-stopped
+    ports:
+    - 7777:7777/tcp
+    volumes:
+    - /portainer/Files/AppData/Libraries/StirlingPDF/tessdata:/usr/share/tesseract-ocr/5/tessdata
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      WORLD: ${WORLD}

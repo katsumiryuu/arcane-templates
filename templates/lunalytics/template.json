@@ -1,0 +1,15 @@
+{
+  "id": "lunalytics",
+  "name": "Lunalytics",
+  "description": "Open source monitoring tool built with Node.js & React",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/lunalytics.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/lunalytics/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "b96038bf37e246a0a825b31e8a1d418a52a567135132ee7de1e98227f2e0df1a",
+  "tags": [
+    "Analytics"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/KSJaay/Lunalytics/main/public/LogoWithName.png"
+}

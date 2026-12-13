@@ -1,0 +1,15 @@
+{
+  "id": "leantime",
+  "name": "Leantime",
+  "description": "Leantime is an open source project management solution to make your ideas reality.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/leantime.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/leantime/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "35524b7a1251a9cb5c6cf1ca5e998e24d23e7860288d455c4472cad8623c6e00",
+  "tags": [
+    "Productivity"
+  ],
+  "icon_url": "https://s3-us-west-2.amazonaws.com/leantime-website/wp-content/uploads/2022/07/24022056/logo-large.png"
+}

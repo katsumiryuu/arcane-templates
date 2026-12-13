@@ -1,0 +1,15 @@
+{
+  "id": "qflood",
+  "name": "qFlood",
+  "description": "A docker image with qBittorrent and the Flood UI, also optional WireGuard VPN support. See the official documentation for WireGuard VPN support at https://hotio.dev/containers/qflood/",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/qflood/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/qflood/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "1da0cbb4635df1f26e9392ebf1499be770a3d0ac8d7e5e9688898bf253dc658c",
+  "tags": [
+    "Downloaders"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/jesec/flood/master/flood.svg"
+}

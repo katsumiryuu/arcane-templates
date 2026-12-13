@@ -1,0 +1,17 @@
+{
+  "id": "archisteamfarm",
+  "name": "ArchiSteamFarm",
+  "description": "C# application with primary purpose of farming Steam cards from multiple accounts simultaneously.\n\nSource: https://github.com/JustArchiNET/ArchiSteamFarm",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/archisteamfarm/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/archisteamfarm/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "117223058b037ed5110c4c48c9946141a86e15936dc61d03a960e0d5545c6513",
+  "tags": [
+    "Other",
+    "Tools",
+    "Games"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/JustArchiNET/ArchiSteamFarm/main/resources/ASF_184x184.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "surrealdb",
+  "name": "SurrealDB",
+  "description": "SurrealDB is an end-to-end cloud native database for web, mobile, serverless, jamstack, backend, and traditional applications.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/surrealdb/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/surrealdb/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "bb4f8c58d89f488493410ef9d3d359d708ca4d3a19d7f7864aea3375d7432491",
+  "tags": [
+    "Other",
+    "Tools"
+  ]
+}

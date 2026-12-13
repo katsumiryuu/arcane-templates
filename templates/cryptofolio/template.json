@@ -1,0 +1,17 @@
+{
+  "id": "cryptofolio",
+  "name": "Cryptofolio",
+  "description": "Cryptofolio is an open-source, and self-hosted solution for tracking your cryptocurrency holdings. It features a web interface, an Android mobile app, and a cross-platform desktop application for Windows, macOS, and Linux.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cryptofolio/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cryptofolio/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "f9e32900fbb2fa873c34e1add7913757b346b38548a821a233fe0ac7d948a8f7",
+  "tags": [
+    "Dashboard",
+    "Crypto",
+    "Finance"
+  ],
+  "icon_url": "https://i.imgur.com/5v8lzea.png"
+}

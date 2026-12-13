@@ -1,0 +1,15 @@
+{
+  "id": "clickhouse",
+  "name": "ClickHouse Cluster",
+  "description": "3-node ClickHouse cluster, one shard, three replicas, with embedded ClickHouse Keeper (no separate ZooKeeper pods). Internal-only; 20 GB per node.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/clickhouse/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/clickhouse/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "5dd217fd01b8d104952a6624dcb9024279090ee60dd2be81d691d3b7614b17e6",
+  "tags": [
+    "Database"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/clickhouse.png"
+}

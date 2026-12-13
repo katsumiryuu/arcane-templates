@@ -1,0 +1,17 @@
+{
+  "id": "audiomuse-ai",
+  "name": "AudioMuse-AI",
+  "description": "Automatic playlist generation for self-hosted music servers. Analyses your library locally to group tracks by how they sound. Works with Navidrome, Jellyfin, LMS, Lyrion, Emby and Plex. GitHub: [NeptuneHub/AudioMuse-AI](https://github.com/NeptuneHub/AudioMuse-AI)",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/lissy93/portainer-templates/main/sources/stacks/audiomuse-ai.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/audiomuse-ai/.env.example",
+  "documentation_url": "https://github.com/lissy93/portainer-templates",
+  "content_hash": "5969fbf28af940c0f3ae34ed9e60d1192d27475e2f66b358021052c923d950ef",
+  "tags": [
+    "Music",
+    "Media",
+    "AI"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/NeptuneHub/AudioMuse-AI/main/native-build/linux/packaging/icons/audiomuse-ai_128.png"
+}

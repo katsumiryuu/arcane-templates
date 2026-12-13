@@ -1,0 +1,9 @@
+services:
+  rsshub:
+    image: diygod/rsshub:latest
+    container_name: rsshub
+    restart: unless-stopped
+    ports:
+    - 1200:1200/tcp
+    environment:
+      ACCESS_KEY: ${ACCESS_KEY}

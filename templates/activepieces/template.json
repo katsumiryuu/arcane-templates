@@ -1,0 +1,16 @@
+{
+  "id": "activepieces",
+  "name": "Activepieces",
+  "description": "Automate your marketing, sales and operations",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/activepieces.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/activepieces/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "792ebd367c259313004ae70e0eaaf18e890e67c25169349477d2ad956c8eaa8b",
+  "tags": [
+    "Automation",
+    "AI"
+  ],
+  "icon_url": "https://cdn.activepieces.com/brand/full-logo-white.svg"
+}

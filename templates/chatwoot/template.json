@@ -1,0 +1,15 @@
+{
+  "id": "chatwoot",
+  "name": "Chatwoot",
+  "description": "Chatwoot - open-source customer support: shared team inbox, website live-chat widget, email and social channels, help center, and automations. This template runs the community-edition image (`v4-ce`, pure MIT - no enterprise code).",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/chatwoot/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/chatwoot/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "9119023e9d99ed9f916bdc9a3f748bcacd9c08f2689e0fa2940bb55b237d5e08",
+  "tags": [
+    "Business-Apps"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/chatwoot.png"
+}

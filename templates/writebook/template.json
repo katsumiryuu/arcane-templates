@@ -1,0 +1,14 @@
+{
+  "id": "writebook",
+  "name": "Writebook",
+  "description": "Writebook - 37signals' free, self-hosted publishing tool: write and share books, manuals, and documentation with a clean, fast reader. It is a Rails app (the same stack behind Basecamp and HEY) fronted by Thruster, 37signals' HTTP/2 proxy.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/writebook/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/writebook/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "f2d27948b786e558268e261784521bce52143559bda2fc0af6b34155814168cc",
+  "tags": [
+    "CMS-Publishing"
+  ]
+}

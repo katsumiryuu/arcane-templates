@@ -1,0 +1,17 @@
+{
+  "id": "dockroute",
+  "name": "DockRoute",
+  "description": "External-DNS for plain Docker hosts: watches running containers, reads dockroute.* labels and reconciles the matching DNS records — and Cloudflare Tunnel routes — in a pluggable provider. TXT-based ownership means it never alters records it cannot prove it manages. Source: https://github.com/Dockroute/Dockroute",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/dockroute/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/dockroute/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "bca4bb07eb9910c1fc79b356d223687abe31103af5756f9b6e0b81ae9d221d09",
+  "tags": [
+    "DNS",
+    "Networking",
+    "Tools"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/309590892"
+}

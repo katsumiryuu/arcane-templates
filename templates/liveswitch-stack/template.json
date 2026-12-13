@@ -1,0 +1,15 @@
+{
+  "id": "liveswitch-stack",
+  "name": "LiveSwitch (stack)",
+  "description": "A basic LiveSwitch compose with gateway, caching, database and media server",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/stacks/liveswitch/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/liveswitch-stack/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "ecf929330d5f68637ae3afc3fa631d86c7f4c0b7d2518b5b03f8c04bc53ecffd",
+  "tags": [
+    "Media"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/liveswitch.png"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "nginx-proxy-manager-sqlite",
+  "name": "Nginx Proxy Manager v2 with Sqllite",
+  "description": "Nginx Proxy Manager v2 with Sqlite enables you to easily forward to your websites running at home or otherwise, including free SSL, without having to know too much about Nginx or Letsencrypt.  Please see the install document at https://github.com/pi-hosted/pi-hosted/tree/master/docs installing the template",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nginx-proxy-manager-sqlite/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nginx-proxy-manager-sqlite/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "d1d97d0f7b97501d8b9005c6fc239f26fa6a86a66f0336ad3ea0a7fd37784321",
+  "tags": [
+    "Proxy",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/proxy_mgr.png"
+}

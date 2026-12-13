@@ -1,0 +1,18 @@
+{
+  "id": "overseerr",
+  "name": "Overseerr (container)",
+  "description": "Overseerr is a request management and media discovery tool built to work with your existing Plex ecosystem.",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/overseerr/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/overseerr/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "c6a7430c7cbbc3dad48a0c708bf67b0016620cd0ea71d72f342d37614fd77b44",
+  "tags": [
+    "Downloaders",
+    "Other",
+    "Video",
+    "Tools"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/overseerr.png"
+}

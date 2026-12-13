@@ -1,0 +1,16 @@
+{
+  "id": "pwndrop",
+  "name": "Pwndrop",
+  "description": "[Pwndrop](https://github.com/kgretzky/pwndrop) is a self-deployable file hosting service for sending out red teaming payloads or securely sharing your private files over HTTP and WebDAV.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pwndrop/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pwndrop/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "cece640e8e4a506e9383d3b7878c0c489c1b95ded3edc70bffc7cd9a679628f8",
+  "tags": [
+    "File-Sharing",
+    "Security"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/kgretzky/pwndrop/master/media/pwndrop-logo-512.png"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "photoprism",
+  "name": "Photoprism",
+  "description": "PhotoPrism is an AI-powered app for browsing, organizing & sharing your photo collection. It makes use of the latest technologies to tag and find pictures automatically without getting in your way.| Copy as Custom stack and EDIT environment variables.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/photoprism.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/photoprism/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "9dba7d4cd777f8c967ae7bf72ff08fcd9b17ab38d3b43ebb70802ec6f946c086",
+  "tags": [
+    "Photos",
+    "AI"
+  ],
+  "icon_url": "https://photoprism.app/static/img/logo.svg"
+}

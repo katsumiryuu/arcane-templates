@@ -1,0 +1,15 @@
+{
+  "id": "jenkins-container",
+  "name": "Jenkins (container)",
+  "description": "Open-source continuous integration tool",
+  "version": "1.0.0",
+  "author": "https://github.com/mikestraney/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/jenkins-container/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/jenkins-container/.env.example",
+  "documentation_url": "https://github.com/mikestraney/portainer-templates/",
+  "content_hash": "58227e6bf53c0a72ca6073e2b9019d56ace92f1397e9d702ddfefe646d98ee22",
+  "tags": [
+    "Continuous-Integration"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/jenkins.png"
+}

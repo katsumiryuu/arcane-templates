@@ -1,0 +1,16 @@
+{
+  "id": "sematext-agent",
+  "name": "Sematext Docker Agent (container)",
+  "description": "Collect logs, metrics and docker events",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/sematext-agent/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/sematext-agent/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "2c75e45e5c9499aaf3454d59c93f110cf199e23cf21bb87d73222a84de002d6e",
+  "tags": [
+    "Log-Management",
+    "Monitoring"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/sematext_agent.png"
+}

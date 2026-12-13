@@ -1,0 +1,16 @@
+{
+  "id": "mermaid-live-editor",
+  "name": "Mermaid Live Editor",
+  "description": "Browser editor for Mermaid diagrams, previewing flowcharts, sequence, class, Gantt and dozens of other diagram types live as you write them in plain text, then exporting them as PNG or SVG or sharing them as a link. Source: https://github.com/mermaid-js/mermaid-live-editor",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mermaid-live-editor/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mermaid-live-editor/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "0a63513f352cbd3a420c9de1c8a41753907a882aee96f05f8cc6cea22272d39d",
+  "tags": [
+    "Development",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/mermaid-js/mermaid-live-editor/develop/static/favicon.svg"
+}

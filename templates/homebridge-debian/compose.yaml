@@ -1,0 +1,15 @@
+services:
+  homebridge-debian:
+    image: homebridge/homebridge:ubuntu-arm32v7
+    container_name: homebridge-debian
+    restart: unless-stopped
+    privileged: true
+    volumes:
+    - /portainer/Files/AppData/Config/debian-homebridge:/homebridge
+    environment:
+      PGID: ${PGID}
+      PUID: ${PUID}
+      HOMEBRIDGE_CONFIG_UI: ${HOMEBRIDGE_CONFIG_UI}
+      HOMEBRIDGE_CONFIG_UI_PORT: ${HOMEBRIDGE_CONFIG_UI_PORT}
+      TZ: ${TZ}
+    network_mode: host

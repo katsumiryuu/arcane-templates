@@ -1,0 +1,15 @@
+{
+  "id": "pcsx2",
+  "name": "Pcsx2",
+  "description": "[PCSX2](https://pcsx2.net/) is an open source PS2 Emulator.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pcsx2/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pcsx2/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "93dca7b28611e20dc7568a7107893ca29ebd9215e70229501bd489751d5d864c",
+  "tags": [
+    "Games"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/pcsx2-logo.png"
+}

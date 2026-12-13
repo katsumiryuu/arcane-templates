@@ -1,0 +1,15 @@
+{
+  "id": "commandbox",
+  "name": "CommandBox",
+  "description": "ColdFusion (CFML) CLI",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/commandbox/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/commandbox/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "a3a4691668e930c15b88b6b09d18a5d6466ff7d16f4956600aa38e3b8fa6d228",
+  "tags": [
+    "Development"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/ortussolutions-commandbox.png"
+}

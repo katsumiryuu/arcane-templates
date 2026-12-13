@@ -1,0 +1,15 @@
+{
+  "id": "calcom",
+  "name": "Cal.com",
+  "description": "Cal.com - open-source scheduling: personal and team booking pages, availability rules, round-robin and collective events, workflows and reminders, and two-way calendar sync (Google, Office 365, CalDAV). A self-hosted Calendly alternative.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/calcom/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/calcom/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "76d6d0f6d5e630a5e0e6241d06070ecb83bc856cb43ea84080dac24ef0661245",
+  "tags": [
+    "Scheduling"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/cal-com.png"
+}

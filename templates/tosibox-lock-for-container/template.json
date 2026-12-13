@@ -1,0 +1,15 @@
+{
+  "id": "tosibox-lock-for-container",
+  "name": "TOSIBOX Lock for Container",
+  "description": "Lock for Container brings secure connectivity inside your industrial IoT devices",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/stacks/tosibox/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/tosibox-lock-for-container/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "1f1618bcaa5fd19659ee62300a90a14a29f86a1fb9909b641b6ee97b77e23f52",
+  "tags": [
+    "edge"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/tosibox.png"
+}

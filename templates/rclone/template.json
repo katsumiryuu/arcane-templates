@@ -1,0 +1,18 @@
+{
+  "id": "rclone",
+  "name": "Rclone Config Backup",
+  "description": "Rclone is a command line program to sync files and directories to and from cloud providers (Dropbox, GDrive, Box, etc)",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/rclone/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/rclone/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "5d0e95ffb1927cdb7bda1d16c4faa4bf8b67c5270a2769038e77d2feda9f45af",
+  "tags": [
+    "Backup",
+    "Cloud",
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/rclone.png"
+}

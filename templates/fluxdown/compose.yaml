@@ -1,0 +1,12 @@
+services:
+  fluxdown:
+    image: ghcr.io/zerx-lab/fluxdown-server:0.2.3
+    container_name: fluxdown
+    restart: unless-stopped
+    ports:
+    - 17800:17800/tcp
+    volumes:
+    - /data
+    - /root/Downloads
+    environment:
+      TZ: ${TZ}

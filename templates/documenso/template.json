@@ -1,0 +1,15 @@
+{
+  "id": "documenso",
+  "name": "Documenso",
+  "description": "Documenso - the open-source DocuSign alternative: signing workflows, templates, teams, and an API, with real PKCS#12 document sealing. One app container + a managed Postgres; no volumes (the signing cert rides env as base64).",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/documenso/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/documenso/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "e2a0c5e86d50ce2ab612dd10888f436540698f530fc4dd9ce1ef5859ce7ca7c2",
+  "tags": [
+    "Business-Apps"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/documenso.png"
+}

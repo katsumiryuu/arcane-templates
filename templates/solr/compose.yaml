@@ -1,0 +1,8 @@
+services:
+  solr:
+    image: solr:latest
+    container_name: solr
+    ports:
+    - 8983/tcp
+    volumes:
+    - /opt/solr/mydata

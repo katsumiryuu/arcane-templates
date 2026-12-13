@@ -1,0 +1,9 @@
+services:
+  reach-me-out:
+    image: kartikey31choudhary/reach-me-out:latest
+    container_name: reach-me-out
+    restart: unless-stopped
+    ports:
+    - 8080:80/tcp
+    volumes:
+    - /path/to/config.yaml:/usr/share/nginx/html/config.yaml:ro

@@ -1,0 +1,15 @@
+{
+  "id": "wizarr",
+  "name": "Wizarr",
+  "description": "Wizarr is an advanced user invitation and management system for Jellyfin, Plex, Emby etc.",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/wizarr/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/wizarr/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "c476c5bb6150f861e1a40c5ccd1e5a221afcd60a28b8306e1c8c4cbfca75993b",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/wizarr-logo.png"
+}

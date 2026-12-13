@@ -1,0 +1,16 @@
+{
+  "id": "cashpilot",
+  "name": "CashPilot",
+  "description": "Self-hosted passive income orchestrator for bandwidth sharing, DePIN, storage, and GPU compute services. Source: https://github.com/GeiserX/CashPilot",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cashpilot/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cashpilot/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "07d6b3105c53193cd3b1bca6af1e6c28a66ed6a6b22eb4a761d11de71452ebe0",
+  "tags": [
+    "Tools",
+    "Monitoring"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/9169332"
+}

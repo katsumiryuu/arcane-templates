@@ -1,0 +1,16 @@
+{
+  "id": "yamtrack",
+  "name": "Yamtrack",
+  "description": "Media tracker for films, TV, anime, manga, games, books, comics and board games, with ratings, progress, a calendar of upcoming releases and imports from Trakt, Simkl, AniList, IMDb and more. Source: https://github.com/FuzzyGrim/Yamtrack",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/yamtrack/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/yamtrack/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "a2aceac3908b6871131b78fea1f4ec20d7d8630438997c821f44290c24df9802",
+  "tags": [
+    "Media",
+    "Productivity"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/FuzzyGrim/Yamtrack/dev/src/static/favicon/android-chrome-512x512.png"
+}

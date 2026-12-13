@@ -1,0 +1,9 @@
+services:
+  watchtower-2:
+    image: containrrr/watchtower:latest
+    container_name: watchtower-2
+    restart: always
+    ports:
+    - 9001/tcp
+    volumes:
+    - /var/run/docker.sock:/var/run/docker.sock

@@ -1,0 +1,16 @@
+{
+  "id": "kaneo",
+  "name": "Kaneo",
+  "description": "Project management for small teams: kanban boards, a backlog, Gantt charts, labels, time tracking and GitHub, GitLab or Gitea issue sync, in workspaces you invite people into. Source: https://github.com/usekaneo/kaneo",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/kaneo/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/kaneo/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "b91f55dc886b42b81a454485a3d61a19959e128f8648e2f9c6b44817ec5fab6a",
+  "tags": [
+    "Project-Management",
+    "Productivity"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/usekaneo/kaneo/main/apps/web/public/favicon.svg"
+}

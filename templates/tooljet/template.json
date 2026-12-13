@@ -1,0 +1,17 @@
+{
+  "id": "tooljet",
+  "name": "Tooljet",
+  "description": "Tooljet is an Open-source low-code application development platform for building and deploying business applications.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/tooljet.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/tooljet/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "9adfbebae2f9f44d68bd4eba752cef7ed069763003e5d6af501de5ed7d3392ca",
+  "tags": [
+    "Development",
+    "Low-Code",
+    "No-Code"
+  ],
+  "icon_url": "https://uploads-ssl.webflow.com/6266634263b9179f76b2236e/63aaa161e3b3be42ec50eb6f_Logomark.svg"
+}

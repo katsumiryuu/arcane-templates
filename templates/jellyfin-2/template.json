@@ -1,0 +1,15 @@
+{
+  "id": "jellyfin-2",
+  "name": "Jellyfin (stack)",
+  "description": "Jellyfin - the free, self-hosted media server: stream your movies, TV shows, music, and photos to any device through a web UI and native apps (Android, iOS, Android TV, Roku, Kodi, and more).\n\nSource: https://github.com/jellyfin/jellyfin",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/jellyfin/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/jellyfin-2/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "d66c1701caca5bc12f32bb8d6f7760b4ab77a37c2fa0811111b8bec38282ebb9",
+  "tags": [
+    "Media"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/jellyfin.png"
+}

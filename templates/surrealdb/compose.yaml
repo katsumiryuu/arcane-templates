@@ -1,0 +1,13 @@
+services:
+  surrealdb:
+    image: surrealdb/surrealdb:latest
+    container_name: surrealdb
+    restart: unless-stopped
+    command: start --user ${SDB_USERNAME} --pass ${SDB_PASSWORD} file:/data/database.db
+    ports:
+    - 8020:8000/tcp
+    volumes:
+    - /portainer/Files/AppData/Config/surrealdb/data:/data
+    environment:
+      SDB_USERNAME: ${SDB_USERNAME}
+      SDB_PASSWORD: ${SDB_PASSWORD}

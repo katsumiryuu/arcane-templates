@@ -1,0 +1,14 @@
+{
+  "id": "percona-xtradb-cluster",
+  "name": "Percona XtraDB Cluster",
+  "description": "Percona XtraDB Cluster - synchronous, multi-primary MySQL high availability built on Galera.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/percona-xtradb-cluster/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/percona-xtradb-cluster/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "2d08f1281f888f2075c8f87746365138313853ccbc8e8030e17728372c24c35e",
+  "tags": [
+    "Database"
+  ]
+}

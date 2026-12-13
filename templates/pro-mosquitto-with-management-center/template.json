@@ -1,0 +1,15 @@
+{
+  "id": "pro-mosquitto-with-management-center",
+  "name": "Pro Mosquitto with Management Center",
+  "description": "Commercial-grade Mosquitto MQTT broker with Management Center",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/edge/cedalo-mosquitto-mc/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pro-mosquitto-with-management-center/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "12c626e538d66437b980bf77513015805c903a88a0a600de32ab7b74b570be66",
+  "tags": [
+    "edge"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/cedalo.png"
+}

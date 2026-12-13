@@ -1,0 +1,16 @@
+{
+  "id": "n8n",
+  "name": "n8n (container)",
+  "description": "n8n allows you to build flexible workflows focused on deep data integration.",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/n8n/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/n8n/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "37ca330eb6cf8aee2ea9c427891f7dec897fd6ec78df1eb97a91dd89f5a2285d",
+  "tags": [
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/n8n.png"
+}

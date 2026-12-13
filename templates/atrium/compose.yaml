@@ -1,0 +1,20 @@
+services:
+  atrium:
+    image: vibralabs/atrium:latest
+    container_name: atrium
+    restart: unless-stopped
+    ports:
+    - 8080:8080/tcp
+    volumes:
+    - /var/lib/postgresql/data
+    - /app/uploads
+    environment:
+      BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET}
+      WEB_URL: ${WEB_URL}
+      API_URL: ${API_URL}
+      SECURE_COOKIES: ${SECURE_COOKIES}
+      DATABASE_URL: ${DATABASE_URL}
+      STORAGE_PROVIDER: ${STORAGE_PROVIDER}
+      MAX_FILE_SIZE_MB: ${MAX_FILE_SIZE_MB}
+      RESEND_API_KEY: ${RESEND_API_KEY}
+      EMAIL_FROM: ${EMAIL_FROM}

@@ -1,0 +1,15 @@
+{
+  "id": "azahar",
+  "name": "Azahar",
+  "description": "[Azahar](https://azahar-emu.org/) is an open-source 3DS emulator based on Citra.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/azahar/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/azahar/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "b18e5b7dc75c04ed69a74429681d2fb36b9f19e547ce23fe1e6a61a21994dbd8",
+  "tags": [
+    "Games"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/azahar-logo.png"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "nogon",
+  "name": "Nogon",
+  "description": "Search engine for your own browsing history, formerly Hister. A browser extension sends every page you visit to it, and you search the full text of everything you've read, with previews, rules for what gets kept and an MCP server for AI tools. Source: https://github.com/asciimoo/nogon",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/nogon/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nogon/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "9811e4d1cc0e77bfed24bd971495ab2f28a23504a88da50a767649498e7febb7",
+  "tags": [
+    "Tools",
+    "Productivity"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/asciimoo/nogon/master/webui/app/static/logo.png"
+}

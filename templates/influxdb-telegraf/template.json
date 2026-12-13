@@ -1,0 +1,16 @@
+{
+  "id": "influxdb-telegraf",
+  "name": "Influxdb & Telegraf",
+  "description": "InfluxDB is an open source time series database for recording metrics, events, and analytics. Telegraf is an agent for collecting metrics and writing them to InfluxDB or other outputs.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/influxdb2_telegraf.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/influxdb-telegraf/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "21c7e4867a0678eb5d02d8e156fc159803124a7dca204066dd294830538178c8",
+  "tags": [
+    "Database",
+    "Metrics"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/influxdb_telegraf.jpg"
+}

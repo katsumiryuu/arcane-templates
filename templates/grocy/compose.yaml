@@ -1,0 +1,13 @@
+services:
+  grocy:
+    image: linuxserver/grocy:latest
+    container_name: grocy
+    restart: unless-stopped
+    ports:
+    - 9283:80/tcp
+    volumes:
+    - /srv/lsio/grocy/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

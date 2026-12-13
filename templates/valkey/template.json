@@ -1,0 +1,15 @@
+{
+  "id": "valkey",
+  "name": "Valkey",
+  "description": "Valkey - the BSD-licensed, Redis-compatible in-memory data store, forked and stewarded by the Linux Foundation after Redis changed its license. Drop-in for Redis clients: caching, queues, pub/sub, streams, and data structures.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/valkey/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/valkey/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "3f2f8c0357c8edf0a2c640b93a21286af3265d41207a1e7fa473986dd98093b3",
+  "tags": [
+    "Caches-Key-Value"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/valkey.png"
+}

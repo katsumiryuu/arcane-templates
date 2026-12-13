@@ -1,0 +1,15 @@
+{
+  "id": "influxdb2",
+  "name": "Influxdb",
+  "description": "InfluxDB is an open source time series database for recording metrics, events, and analytics.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/influxdb2.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/influxdb2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "04165b64785f47cb47f21767b30d9b94552b746da47fcaf4b63150de2bd71f4f",
+  "tags": [
+    "Database"
+  ],
+  "icon_url": "https://www.niagaramarketplace.com/media/catalog/product/cache/f7420c7cfd302c73440e50c5a6066c3c/m/a/marketplace_icons_13_.png"
+}

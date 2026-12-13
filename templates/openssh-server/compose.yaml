@@ -1,0 +1,23 @@
+services:
+  openssh-server:
+    image: linuxserver/openssh-server:latest
+    container_name: openssh-server
+    restart: unless-stopped
+    ports:
+    - 2222:2222/tcp
+    volumes:
+    - /srv/lsio/openssh-server/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      PUBLIC_KEY: ${PUBLIC_KEY}
+      PUBLIC_KEY_FILE: ${PUBLIC_KEY_FILE}
+      PUBLIC_KEY_DIR: ${PUBLIC_KEY_DIR}
+      PUBLIC_KEY_URL: ${PUBLIC_KEY_URL}
+      SUDO_ACCESS: ${SUDO_ACCESS}
+      PASSWORD_ACCESS: ${PASSWORD_ACCESS}
+      USER_PASSWORD: ${USER_PASSWORD}
+      USER_PASSWORD_FILE: ${USER_PASSWORD_FILE}
+      USER_NAME: ${USER_NAME}
+      LOG_STDOUT: ${LOG_STDOUT}

@@ -1,0 +1,15 @@
+{
+  "id": "revealjs",
+  "name": "Reveal.js",
+  "description": "It is an open source HTML presentation framework. It enables anyone with a web browser to create fully featured and beautiful presentations for free | Production Mode",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/revealjs/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/revealjs/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "683794afd65557080125590b4a8d2e327b67054e1b95a9d702431bbb0f201909",
+  "tags": [
+    "Presentation"
+  ],
+  "icon_url": "https://pbs.twimg.com/profile_images/1260911777929400325/_ClbHpsz_400x400.jpg"
+}

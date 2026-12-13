@@ -1,0 +1,14 @@
+{
+  "id": "factorio",
+  "name": "Factorio Server",
+  "description": "Headless Factorio via factoriotools/factorio - the community-standard image. Saves, mods, and server settings live on the `/factorio` volume; a new map generates on first boot and the latest save loads thereafter.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/factorio/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/factorio/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "9ff7bb54733f5d51313cf77fd5cfb1048145aa84f16429c6613152fd9397d6b0",
+  "tags": [
+    "Game-Servers"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "github-runner",
+  "name": "GitHub Actions Runner",
+  "description": "A self-hosted GitHub Actions runner: your workflows, your hardware, zero per-minute billing. Uses `myoung34/github-runner` (the de-facto env-driven runner image) with PAT-based auto-registration.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/github-runner/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/github-runner/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "49f502daa1666dda99bc93b68d04eec87fdf56e48115f54799fbe60ac6966974",
+  "tags": [
+    "Dev-Tools"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/github.png"
+}

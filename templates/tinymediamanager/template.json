@@ -1,0 +1,15 @@
+{
+  "id": "tinymediamanager",
+  "name": "TinyMediaManager",
+  "description": "TinyMediaManager is a media management tool written in Java/Swing. It is written to provide metadata for the Kodi Media Center (formerly known as XBMC), MediaPortal and Plex media server.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/tinymediamanager.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/tinymediamanager/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "962da9a65d0ff29cc147b408b61e5de3e2f8917af539f4ae11a7a8dd748992aa",
+  "tags": [
+    "Multimedia"
+  ],
+  "icon_url": "https://www.tinymediamanager.org/images/avatar.png"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "cockroachdb-stack",
+  "name": "CockroachDB (stack)",
+  "description": "CockroachDB cluster",
+  "version": "1.0.0",
+  "author": "https://github.com/mikestraney/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/mikestraney/portainer-templates/main/stacks/cockroachdb/edge/docker-stack.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cockroachdb-stack/.env.example",
+  "documentation_url": "https://github.com/mikestraney/portainer-templates",
+  "content_hash": "6c25dabe5b7dd6b083d50ad3be4055f8867d2b38469c23d0328248ff60bc149a",
+  "tags": [
+    "edge"
+  ]
+}

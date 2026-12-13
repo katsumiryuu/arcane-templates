@@ -1,0 +1,12 @@
+services:
+  organizr-v2:
+    image: organizr/organizr:latest
+    container_name: organizr-v2
+    restart: unless-stopped
+    ports:
+    - 80/tcp
+    volumes:
+    - /portainer/Files/AppData/Config/Organizr:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}

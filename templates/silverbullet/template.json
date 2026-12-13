@@ -1,0 +1,17 @@
+{
+  "id": "silverbullet",
+  "name": "SilverBullet",
+  "description": "Notes app for Markdown pages you can program, with two-way links, tasks, queries over everything you've written and Lua scripting for your own commands and widgets. Source: https://github.com/silverbulletmd/silverbullet",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/silverbullet/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/silverbullet/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "d9b646397ca3269eee4e087d3a88d01437c4a8dbed13574d6e2625deebecd4c8",
+  "tags": [
+    "Documents",
+    "Productivity",
+    "Wiki"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/silverbulletmd/silverbullet/main/client/images/logo.png"
+}

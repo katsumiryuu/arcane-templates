@@ -1,0 +1,15 @@
+{
+  "id": "maintainerr",
+  "name": "Maintainerr",
+  "description": "Library tidier for Plex, Jellyfin and Emby. You write rules like \"nobody's watched it in six months\", it gathers what matches into a leaving-soon collection, then has Sonarr and Radarr delete it once the grace period's up. Source: https://github.com/Maintainerr/Maintainerr",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/maintainerr/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/maintainerr/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "8d1ef80e947308637af5cfecc64e88b04becaaa53ed26a2601c780d31b0d0f53",
+  "tags": [
+    "Media"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Maintainerr/Maintainerr/development/apps/ui/public/logo.png"
+}

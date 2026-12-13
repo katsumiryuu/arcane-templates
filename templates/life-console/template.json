@@ -1,0 +1,16 @@
+{
+  "id": "life-console",
+  "name": "Life Console",
+  "description": "Keyboard-first planner that shows what to do right now: time-block your week, count down deadlines and link tasks to goals.",
+  "version": "1.0.0",
+  "author": "https://github.com/TJ-coding/life-console/",
+  "compose_url": "https://raw.githubusercontent.com/TJ-coding/life-console/main/packaging/portainer/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/life-console/.env.example",
+  "documentation_url": "https://github.com/TJ-coding/life-console",
+  "content_hash": "5f357d2c59f33fc2d74fecf9ede1fdeef7d2071f1bffe1ccf093092223d15437",
+  "tags": [
+    "Productivity",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/TJ-coding/life-console/main/packaging/assets/icon-512.png"
+}

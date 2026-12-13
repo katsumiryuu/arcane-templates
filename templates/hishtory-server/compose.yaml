@@ -1,0 +1,15 @@
+services:
+  hishtory-server:
+    image: linuxserver/hishtory-server:latest
+    container_name: hishtory-server
+    restart: unless-stopped
+    ports:
+    - 8080:8080/tcp
+    volumes:
+    - /srv/lsio/hishtory-server/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      HISHTORY_POSTGRES_DB: ${HISHTORY_POSTGRES_DB}
+      HISHTORY_SQLITE_DB: ${HISHTORY_SQLITE_DB}

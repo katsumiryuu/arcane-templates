@@ -1,0 +1,15 @@
+services:
+  phpmyadmin:
+    image: linuxserver/phpmyadmin:latest
+    container_name: phpmyadmin
+    restart: unless-stopped
+    ports:
+    - 80:80/tcp
+    volumes:
+    - /srv/lsio/phpmyadmin/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      PMA_ARBITRARY: ${PMA_ARBITRARY}
+      PMA_ABSOLUTE_URI: ${PMA_ABSOLUTE_URI}

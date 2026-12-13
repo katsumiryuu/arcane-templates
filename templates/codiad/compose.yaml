@@ -1,0 +1,12 @@
+services:
+  codiad:
+    image: linuxserver/codiad:latest
+    container_name: codiad
+    restart: unless-stopped
+    ports:
+    - 80/tcp
+    volumes:
+    - /portainer/Files/AppData/Config/Codiad:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}

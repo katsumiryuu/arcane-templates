@@ -1,0 +1,14 @@
+services:
+  octoprint:
+    image: octoprint/octoprint:latest
+    container_name: octoprint
+    restart: unless-stopped
+    privileged: true
+    ports:
+    - 8051:80/tcp
+    volumes:
+    - /portainer/Files/AppData/Config/OctoPrint:/octoprint
+    - /dev:/dev
+    environment:
+      NODE_ENV: ${NODE_ENV}
+      ENABLE_MJPG_STREAMER: ${ENABLE_MJPG_STREAMER}

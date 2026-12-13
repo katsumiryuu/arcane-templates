@@ -1,0 +1,13 @@
+services:
+  plexrequests:
+    image: linuxserver/plexrequests:latest
+    container_name: plexrequests
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    volumes:
+    - /portainer/Files/AppData/Config/PlexRequests:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      URL_BASE: ${URL_BASE}

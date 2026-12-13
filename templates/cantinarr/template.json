@@ -1,0 +1,16 @@
+{
+  "id": "cantinarr",
+  "name": "Cantinarr",
+  "description": "Media requests and server management in one app. Household members browse and request movies, shows, books, and music, follow downloads, and get notified when content is ready. Administrators manage Radarr, Sonarr, Chaptarr, Lidarr, and download clients, review approvals, and investigate stuck downloads. AI is optional, and authorized MCP clients can use the same server. GitHub: [windoze95/cantinarr](https://github.com/windoze95/cantinarr)",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cantinarr/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cantinarr/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "cad83d4db424c0e46c794abec616dc93b40421fee2d9fbd6a5c7db108dcb5e34",
+  "tags": [
+    "Media",
+    "Tools"
+  ],
+  "icon_url": "https://cantinarr.com/static/symbol-transparent-v1.png"
+}

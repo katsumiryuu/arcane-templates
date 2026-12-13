@@ -1,0 +1,14 @@
+services:
+  pwndrop:
+    image: linuxserver/pwndrop:latest
+    container_name: pwndrop
+    restart: unless-stopped
+    ports:
+    - 8080:8080/tcp
+    volumes:
+    - /srv/lsio/pwndrop/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      SECRET_PATH: ${SECRET_PATH}

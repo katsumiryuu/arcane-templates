@@ -1,0 +1,15 @@
+{
+  "id": "ollama",
+  "name": "Ollama",
+  "description": "Ollama - run open large language models locally behind a simple HTTP API. Pull a model (Llama, Mistral, Qwen, Gemma, Phi, and many more) and serve it from your own infrastructure, with OpenAI-compatible endpoints.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/ollama/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ollama/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "f0bba566ab711d84a2d1f8edcd58844a3c7f07406747371cc627fe790bec43ef",
+  "tags": [
+    "LLM-Infrastructure"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/ollama.png"
+}

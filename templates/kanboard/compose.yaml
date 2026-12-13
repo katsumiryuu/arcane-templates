@@ -1,0 +1,10 @@
+services:
+  kanboard:
+    image: kanboard/kanboard:latest
+    container_name: kanboard
+    restart: unless-stopped
+    ports:
+    - 8094:80/tcp
+    volumes:
+    - /var/www/app/data
+    - /var/www/app/plugins

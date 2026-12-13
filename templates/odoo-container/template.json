@@ -1,0 +1,15 @@
+{
+  "id": "odoo-container",
+  "name": "Odoo (container)",
+  "description": "Open-source business apps",
+  "version": "1.0.0",
+  "author": "https://github.com/mikestraney/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/odoo-container/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/odoo-container/.env.example",
+  "documentation_url": "https://github.com/mikestraney/portainer-templates/",
+  "content_hash": "2cfbd7628ed5c2056a8216e9a2e561581a5c1963cf78f89c05de2b732e729b74",
+  "tags": [
+    "Project-Management"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/odoo.png"
+}

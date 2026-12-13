@@ -1,0 +1,15 @@
+{
+  "id": "whisparr",
+  "name": "Whisparr",
+  "description": "Whisparr is an adult movie collection manager for Usenet and BitTorrent users.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/whisparr.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/whisparr/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "4a2ebab3939ef9cbb4c168dda749e904ef32bea24adcf8bfed9e8d4758b0b022",
+  "tags": [
+    "Adult"
+  ],
+  "icon_url": "https://whisparr.com/logo/256.png"
+}

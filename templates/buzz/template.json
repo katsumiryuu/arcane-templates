@@ -1,0 +1,14 @@
+{
+  "id": "buzz",
+  "name": "Buzz",
+  "description": "Buzz - a self-hosted workspace where humans and AI agents share the same rooms. Under the hood it is a Nostr relay: every message, reaction, workflow step, review approval, and git event is a signed event in one log, whether the author is",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/buzz/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/buzz/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "35be5de3d3badcc883ad1e7bfd94c4075d55eac57c72f3b780df3bb97486c66a",
+  "tags": [
+    "Productivity-Pm"
+  ]
+}

@@ -1,0 +1,14 @@
+services:
+  pidgin:
+    image: linuxserver/pidgin:latest
+    container_name: pidgin
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/pidgin/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

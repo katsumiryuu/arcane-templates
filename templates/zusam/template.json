@@ -1,0 +1,16 @@
+{
+  "id": "zusam",
+  "name": "Zus.am",
+  "description": "Zusam is a free and open-source way to self-host private forums for groups of friends.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/zusam/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/zusam/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "a57d807efb11da37f987c1cd02e0e7069bcd31fd7ecf3cb4686dfbe878d5c497",
+  "tags": [
+    "Social",
+    "Forum"
+  ],
+  "icon_url": "https://github.com/zusam/zusam/raw/master/app/src/assets/zusam_logo.png"
+}

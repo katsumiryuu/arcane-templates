@@ -1,0 +1,14 @@
+services:
+  homeassistant:
+    image: linuxserver/homeassistant:latest
+    container_name: homeassistant
+    restart: unless-stopped
+    ports:
+    - 8123:8123/tcp
+    volumes:
+    - /srv/lsio/homeassistant/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+    network_mode: host

@@ -1,0 +1,9 @@
+services:
+  wbo:
+    image: lovasoa/wbo:latest
+    container_name: wbo
+    restart: unless-stopped
+    ports:
+    - 5001:80/tcp
+    volumes:
+    - /opt/app/server-data

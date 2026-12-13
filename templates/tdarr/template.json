@@ -1,0 +1,15 @@
+{
+  "id": "tdarr",
+  "name": "Tdarr",
+  "description": "Tdarr is a popular conditional transcoding application for processing large (or small) media libraries.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/tdarr.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/tdarr/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "57ddb22b286a3de93fdf0ee51c6c4d78cc349b3e68d325258a933126b918c9a2",
+  "tags": [
+    "Multimedia"
+  ],
+  "icon_url": "https://tdarr.io/static/media/logo3.02a3f4a3.png"
+}

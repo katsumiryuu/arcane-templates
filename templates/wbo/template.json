@@ -1,0 +1,16 @@
+{
+  "id": "wbo",
+  "name": "WBO",
+  "description": "Collaborative whiteboard where everyone on a board draws at once and sees each other's strokes live, with a pencil, lines, shapes, text and a big canvas to zoom around, saved as SVG. Source: https://github.com/lovasoa/whitebophir",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/wbo/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/wbo/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "3322bae7169d5bce39e5110086057e0b066bdf9067ff3183b16429ddc3b8ed06",
+  "tags": [
+    "Productivity",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/lovasoa/whitebophir/master/client-data/apple-touch-icon.png"
+}

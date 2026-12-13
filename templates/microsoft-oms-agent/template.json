@@ -1,0 +1,15 @@
+{
+  "id": "microsoft-oms-agent",
+  "name": "Microsoft OMS Agent",
+  "description": "Microsoft Operations Management Suite Linux agent.",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/stacks/microsoft-oms/docker-stack.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/microsoft-oms-agent/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "339c9a97b826f262cdf37834c382403c93c51b4b4aac87324a7dff8c41cdac6d",
+  "tags": [
+    "Ops"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/microsoft.png"
+}

@@ -1,0 +1,14 @@
+services:
+  flycast:
+    image: linuxserver/flycast:latest
+    container_name: flycast
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/flycast/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

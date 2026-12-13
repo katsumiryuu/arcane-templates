@@ -1,0 +1,17 @@
+{
+  "id": "omnitools",
+  "name": "OmniTools",
+  "description": "Toolbox of over a hundred small utilities for images, PDFs, video, audio, text, JSON, CSV and lists, like resizing, compressing, merging, trimming and converting, all run in your browser so files never reach the server. Source: https://github.com/iib0011/omni-tools",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/omnitools/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/omnitools/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "293e5570fb0dd7339fc0374e4b94f3e39fe4a8264660e969b093b8a06a574b9c",
+  "tags": [
+    "Tools",
+    "Documents",
+    "Media"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/iib0011/omni-tools/main/public/apple-touch-icon.png"
+}

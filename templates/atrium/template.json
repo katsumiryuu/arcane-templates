@@ -1,0 +1,16 @@
+{
+  "id": "atrium",
+  "name": "Atrium",
+  "description": "Client portal for agencies and freelancers. Share project progress, files, tasks and invoices through a branded portal. Source: https://github.com/Vibra-Labs/Atrium",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/atrium/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/atrium/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "1c89d6395ec73c1ba83de2f46fa726ccc0fb7350732d64445655e68d0e872a31",
+  "tags": [
+    "Productivity",
+    "Project-Management"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/258646867"
+}

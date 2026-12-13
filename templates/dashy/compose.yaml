@@ -1,0 +1,12 @@
+services:
+  dashy:
+    image: lissy93/dashy:latest
+    container_name: dashy
+    restart: unless-stopped
+    ports:
+    - 4000:8080/tcp
+    volumes:
+    - /app/user-data
+    environment:
+      NODE_ENV: ${NODE_ENV}
+      TZ: ${TZ}

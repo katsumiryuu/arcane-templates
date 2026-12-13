@@ -1,0 +1,13 @@
+services:
+  libredb-studio:
+    image: ghcr.io/libredb/libredb-studio:latest
+    container_name: libredb-studio
+    restart: unless-stopped
+    ports:
+    - 3006:3000/tcp
+    volumes:
+    - /app/data
+    environment:
+      AUTH_COOKIE_SECURE: ${AUTH_COOKIE_SECURE}
+      STORAGE_PROVIDER: ${STORAGE_PROVIDER}
+      STORAGE_SQLITE_PATH: ${STORAGE_SQLITE_PATH}

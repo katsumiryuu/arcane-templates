@@ -1,0 +1,16 @@
+{
+  "id": "super-productivity",
+  "name": "Super Productivity",
+  "description": "To-do list with timeboxing and time tracking built in, and it can pull in issues from Jira, GitHub and GitLab. Source: https://github.com/super-productivity/super-productivity",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/super-productivity/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/super-productivity/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "3d638c8b6472c9010e8dbe7ad52650fce879693e2c8924e773388004fa18ca87",
+  "tags": [
+    "Productivity",
+    "Project-Management"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/super-productivity/super-productivity/master/src/assets/icons/icon-512x512.png"
+}

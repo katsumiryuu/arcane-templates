@@ -1,0 +1,16 @@
+{
+  "id": "unifi-controller",
+  "name": "UniFi Controller",
+  "description": "The Unifi-controller Controller software is a powerful, enterprise wireless software engine ideal for high-density client deployments requiring low latency and high uptime performance.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/unifi-controller/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/unifi-controller/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "41424e73be71b12b4ca7d1e0f5ad5d4bac5b0f8aa3a76a0fd6933a8669f83401",
+  "tags": [
+    "Management",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/unifi-icon.png"
+}

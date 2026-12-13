@@ -1,0 +1,13 @@
+services:
+  grav:
+    image: linuxserver/grav:latest
+    container_name: grav
+    restart: unless-stopped
+    ports:
+    - 80:80/tcp
+    volumes:
+    - /srv/lsio/grav/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

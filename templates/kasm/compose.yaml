@@ -1,0 +1,20 @@
+services:
+  kasm:
+    image: linuxserver/kasm:latest
+    container_name: kasm
+    restart: unless-stopped
+    privileged: true
+    ports:
+    - 127.0.0.1:3000:3000/tcp
+    - 443:443/tcp
+    volumes:
+    - /srv/lsio/kasm/opt:/opt
+    - /srv/lsio/kasm/profiles:/profiles
+    - /dev/input:/dev/input
+    - /run/udev/data:/run/udev/data
+    environment:
+      KASM_PORT: ${KASM_PORT}
+      KASM_SETUP: ${KASM_SETUP}
+      DOCKER_HUB_USERNAME: ${DOCKER_HUB_USERNAME}
+      DOCKER_HUB_PASSWORD: ${DOCKER_HUB_PASSWORD}
+      DOCKER_MTU: ${DOCKER_MTU}

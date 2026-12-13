@@ -1,0 +1,15 @@
+{
+  "id": "scrutiny",
+  "name": "Scrutiny",
+  "description": "WebUI for smartd S.M.A.R.T monitoring",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/scrutiny/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/scrutiny/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "60071b11d9f67591f95ee4bf6a9ee8100acc4944d16ebf1790e669433defa715",
+  "tags": [
+    "Monitoring"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/scrutiny.png"
+}

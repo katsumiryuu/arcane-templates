@@ -1,0 +1,16 @@
+{
+  "id": "watcharr",
+  "name": "Watcharr",
+  "description": "Watched list for movies, TV shows and anime, where you mark what you've watched, are watching or plan to watch, rate it, follow friends, and bring your history over from Trakt, IMDb, MyAnimeList, Ryot and a few others. Source: https://github.com/sbondCo/Watcharr",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/watcharr/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/watcharr/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "310b6b955922fcdcf92a581ae97ba81cb97e0cd716a9ce74dbc221bb1a561f68",
+  "tags": [
+    "Media",
+    "Video"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/sbondCo/Watcharr/dev/static/logo-sqre.png"
+}

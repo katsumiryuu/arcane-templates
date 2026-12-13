@@ -1,0 +1,9 @@
+services:
+  rabbitmq-container:
+    image: rabbitmq:latest
+    container_name: rabbitmq-container
+    ports:
+    - 5671/tcp
+    - 5672/tcp
+    volumes:
+    - /var/lib/rabbitmq

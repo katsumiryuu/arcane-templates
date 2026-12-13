@@ -1,0 +1,15 @@
+{
+  "id": "umami",
+  "name": "Umami",
+  "description": "Umami v3 - privacy-first web analytics: no cookies, no cross-site tracking, GDPR/PECR-friendly, with a clean dashboard and a ~2 KB tracking script. One stateless container + a managed Postgres (Umami v3 dropped MySQL - Postgres only).",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/umami/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/umami/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "265c586cb3c882f3aa93e83f9bab88941bdac6b915cc550281c7c2542b5828ac",
+  "tags": [
+    "Monitoring-Analytics"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/umami.png"
+}

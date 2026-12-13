@@ -1,0 +1,11 @@
+services:
+  seerr:
+    image: ghcr.io/seerr-team/seerr:v3
+    container_name: seerr
+    restart: unless-stopped
+    ports:
+    - 5055:5055/tcp
+    volumes:
+    - /app/config
+    environment:
+      TZ: ${TZ}

@@ -1,0 +1,10 @@
+services:
+  floating-license-server:
+    image: softingindustrial/floating-license-server:latest
+    container_name: floating-license-server
+    stdin_open: true
+    tty: true
+    ports:
+    - 6200/tcp
+    volumes:
+    - /licsrv/licenses

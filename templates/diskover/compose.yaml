@@ -1,0 +1,16 @@
+services:
+  diskover:
+    image: linuxserver/diskover:latest
+    container_name: diskover
+    restart: unless-stopped
+    ports:
+    - 80:80/tcp
+    volumes:
+    - /srv/lsio/diskover/config:/config
+    - /srv/lsio/diskover/data:/data
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      ES_HOST: ${ES_HOST}
+      ES_PORT: ${ES_PORT}

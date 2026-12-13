@@ -1,0 +1,16 @@
+{
+  "id": "stirling-pdf-2",
+  "name": "Stirling-PDF",
+  "description": "This is a powerful locally hosted web based PDF manipulation tool using docker that allows you to perform various operations on PDF files, such as splitting merging, converting, reorganizing, adding images, rotating, compressing, and more.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/stirling-pdf.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/stirling-pdf-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "4997cdab49840dbd38f702e306d3ef9c2f7d5a00138a1396a921d75be27936f9",
+  "tags": [
+    "PDF-Tools",
+    "Productivity"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/main/docs/stirling.png"
+}

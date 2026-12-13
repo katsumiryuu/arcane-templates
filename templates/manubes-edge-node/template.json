@@ -1,0 +1,15 @@
+{
+  "id": "manubes-edge-node",
+  "name": "Manubes Edge Node",
+  "description": "High-performance cloud platform for industrial production management. Manubes is a no-code solution that is used to structure, monitor and control production data, systems and processes in the cloud.",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/edge/inray-manubes-edge-node/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/manubes-edge-node/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "e30e38a56d4d876649251bf96a2659962728f9d92a0e41882e823a8fabda4a6b",
+  "tags": [
+    "edge"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/inray-manubes.png"
+}

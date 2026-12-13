@@ -1,0 +1,15 @@
+{
+  "id": "filebrowser",
+  "name": "FileBrowser (stack)",
+  "description": "FileBrowser - a fast web UI over a file volume: upload, organize, preview, edit, and share files via public links, with per-user scopes. Apache-2.0, non-root, ~30 MB of Go.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/filebrowser/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/filebrowser/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "79a205fc66d460726466d4430e374d5671dbe2ddfbb452447ea0172b09bbeb71",
+  "tags": [
+    "Object-Storage"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/file-browser.png"
+}

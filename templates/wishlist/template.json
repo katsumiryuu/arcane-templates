@@ -1,0 +1,15 @@
+{
+  "id": "wishlist",
+  "name": "Wishlist",
+  "description": "A wishlist that makes you wait before you buy.",
+  "version": "1.0.0",
+  "author": "https://github.com/armanckeser/selfhost-apps/",
+  "compose_url": "https://raw.githubusercontent.com/armanckeser/wishlist/main/docker-compose.selfhost.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/wishlist/.env.example",
+  "documentation_url": "https://github.com/armanckeser/wishlist",
+  "content_hash": "85e1cb69b4da435452597bd6d6ab52987e4a01b0acaddd29a65f13be1e0b55bb",
+  "tags": [
+    "Shopping"
+  ],
+  "icon_url": "https://armanckeser.github.io/selfhost-apps/portainer/wishlist.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "karakeep",
+  "name": "Karakeep",
+  "description": "Karakeep (formerly Hoarder) - a self-hosted \"bookmark everything\" app: save links, notes, and images, and it automatically crawls and archives the page (so your links never rot), takes a screenshot, full-text indexes everything, and can",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/karakeep/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/karakeep/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "aa1a648b3053b8d83ecf2fb612d565a99762e8977c449760261c349c2744f63a",
+  "tags": [
+    "Productivity-Pm"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/karakeep.png"
+}

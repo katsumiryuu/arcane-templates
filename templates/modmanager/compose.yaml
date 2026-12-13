@@ -1,0 +1,13 @@
+services:
+  modmanager:
+    image: linuxserver/modmanager:latest
+    container_name: modmanager
+    restart: unless-stopped
+    ports:
+    - 80:80/tcp
+    volumes:
+    - /srv/lsio/modmanager/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

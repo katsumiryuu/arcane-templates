@@ -1,0 +1,15 @@
+{
+  "id": "wallos",
+  "name": "Wallos",
+  "description": "Subscription tracker for keeping an eye on recurring bills, with stats, multiple currencies and reminders before things renew. Source: https://github.com/ellite/wallos",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/wallos/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/wallos/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "9b720e96da06d77189072593687a66d951d08e95399177f79a13f31a11aef786",
+  "tags": [
+    "Finance"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/ellite/wallos/main/images/icon/android-chrome-512x512.png"
+}

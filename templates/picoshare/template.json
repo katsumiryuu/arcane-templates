@@ -1,0 +1,15 @@
+{
+  "id": "picoshare",
+  "name": "PicoShare",
+  "description": "Minimalist file sharing: upload any file and get a direct link to it, with no re-encoding, no size limit and an optional expiry date. Guest links let other people upload files to you. Source: https://codefloe.com/mtlynch/picoshare",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/picoshare/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/picoshare/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "3bcfc6ebd18b734777a5eafd6636c525874f154ac9f5a4dc3afe9553c0419567",
+  "tags": [
+    "File-Sharing"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/mtlynch/picoshare/master/handlers/static/android-chrome-384x384.png"
+}

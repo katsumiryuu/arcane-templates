@@ -1,0 +1,14 @@
+services:
+  audiosilo:
+    image: linuxserver/audiosilo:latest
+    container_name: audiosilo
+    restart: unless-stopped
+    ports:
+    - 8080:8080/tcp
+    volumes:
+    - /srv/lsio/audiosilo/config:/config
+    - /srv/lsio/audiosilo/audiobooks:ro:/audiobooks:ro
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

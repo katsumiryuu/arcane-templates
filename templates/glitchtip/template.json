@@ -1,0 +1,15 @@
+{
+  "id": "glitchtip",
+  "name": "GlitchTip",
+  "description": "GlitchTip, open-source, Sentry-API-compatible error tracking (point any Sentry SDK at its DSN) at a fraction of self-hosted Sentry's footprint.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/glitchtip/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/glitchtip/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "6ce98496ccbd473e02de96c6f5ffd65e9e9cdfcf454f3322d1d766787c444a56",
+  "tags": [
+    "Error-Tracking"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/glitchtip.png"
+}

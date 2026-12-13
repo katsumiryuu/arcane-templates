@@ -1,0 +1,14 @@
+{
+  "id": "azp-agent",
+  "name": "Azure Pipelines Agent",
+  "description": "A self-hosted Azure Pipelines agent (Azure DevOps), built from Microsoft's official Dockerfile recipe - the agent ships no container image, this is the documented path.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/azp-agent/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/azp-agent/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "f709d68bc987cc16a1b69c59db34357e6711ee892bd41185efe42fd0c2d0757f",
+  "tags": [
+    "Dev-Tools"
+  ]
+}

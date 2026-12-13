@@ -1,0 +1,15 @@
+{
+  "id": "homepage-2",
+  "name": "Homepage (stack)",
+  "description": "Homepage is a new dashboard implementation that creates a super fast static site.\n\nSource: https://github.com/benphelps/homepage",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/homepage.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/homepage-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "05a525ef51c2b0aaf0cdb6ffe0f9244b54ecd9ac16d9b9fdc34a2887c025d9ee",
+  "tags": [
+    "Dashboard"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/benphelps/homepage/main/images/preview.png"
+}

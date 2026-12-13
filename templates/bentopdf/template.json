@@ -1,0 +1,16 @@
+{
+  "id": "bentopdf",
+  "name": "BentoPDF",
+  "description": "PDF toolkit that runs in your browser, so files never leave your machine. Merge, split, compress, convert, sign and edit. Source: https://github.com/alam00000/bentopdf",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/bentopdf/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/bentopdf/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "fe8c31c9a07e2e2dfbb804a5965676befe1b4c4af03d4658554b19b5be1d511e",
+  "tags": [
+    "Documents",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/alam00000/bentopdf/main/public/images/favicon-512x512.png"
+}

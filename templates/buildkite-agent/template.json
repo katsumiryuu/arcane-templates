@@ -1,0 +1,14 @@
+{
+  "id": "buildkite-agent",
+  "name": "Buildkite Agent",
+  "description": "A Buildkite agent: Buildkite hosts the UI and orchestration, your agents run the jobs - the hybrid-CI model where compute was always meant to be yours. This is the cleanest runner in the catalogue: official image, one token, done.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/buildkite-agent/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/buildkite-agent/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "e50e38af230baa9a044a78aa86e0df875b970efc96fd2314aa1dc2654b58236b",
+  "tags": [
+    "Dev-Tools"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "passbolt",
+  "name": "Passbolt",
+  "description": "Passbolt is a free and open source password manager designed for collaboration. With Passbolt you can securely generate, store, manage and monitor your team credentials. Get access to all of your logins and passwords from multiple browsers or even your mobile phone.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/main/stack/passbolt.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/passbolt/.env.example",
+  "documentation_url": "https://github.com/pi-hosted/pi-hosted",
+  "content_hash": "b1a309538aaf36e2e24f0ca129f5670dd45009ac78ab639d273cb936e120d67a",
+  "tags": [
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/passbolt.png"
+}

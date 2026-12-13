@@ -1,0 +1,16 @@
+{
+  "id": "authelia",
+  "name": "Authelia",
+  "description": "An open-source authentication and authorization server providing 2-factor authentication and single sign-on (SSO) for your applications via a web portal.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/authelia/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/authelia/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "79c77cfc52dab5bc410054ac83b0381fad578d90302655c32e3c9e3d61fd6954",
+  "tags": [
+    "Tools",
+    "Authentication"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/authelia.png"
+}

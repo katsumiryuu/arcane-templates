@@ -1,0 +1,15 @@
+{
+  "id": "emqx-open-source-mqtt-broker",
+  "name": "EMQX Open Source MQTT Broker",
+  "description": "Open-source MQTT broker for IoT, IIoT, and connected vehicles - Single Broker deployment",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/edge/emqx/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/emqx-open-source-mqtt-broker/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "76ee07090090bc3ef3b5294b298d1c30b628923ef5c61be4d1bf9bbc9981b195",
+  "tags": [
+    "edge"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/docker-library/docs/68aa4264fa058f323993fdaceacd63a8acbbeb48/emqx/logo.svg"
+}

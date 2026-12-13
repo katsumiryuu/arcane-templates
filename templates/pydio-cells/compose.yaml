@@ -1,0 +1,15 @@
+services:
+  pydio-cells:
+    image: linuxserver/pydio-cells:latest
+    container_name: pydio-cells
+    restart: unless-stopped
+    ports:
+    - 8080:8080/tcp
+    volumes:
+    - /srv/lsio/pydio-cells/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      EXTERNALURL: ${EXTERNALURL}
+      SERVER_IP: ${SERVER_IP}

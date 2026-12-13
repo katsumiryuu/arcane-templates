@@ -1,0 +1,22 @@
+services:
+  wireguard:
+    image: linuxserver/wireguard:latest
+    container_name: wireguard
+    restart: unless-stopped
+    ports:
+    - 51820:51820/udp
+    volumes:
+    - /srv/lsio/wireguard/config:/config
+    - /lib/modules:/lib/modules
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      SERVERURL: ${SERVERURL}
+      SERVERPORT: ${SERVERPORT}
+      PEERS: ${PEERS}
+      PEERDNS: ${PEERDNS}
+      INTERNAL_SUBNET: ${INTERNAL_SUBNET}
+      ALLOWEDIPS: ${ALLOWEDIPS}
+      PERSISTENTKEEPALIVE_PEERS: ${PERSISTENTKEEPALIVE_PEERS}
+      LOG_CONFS: ${LOG_CONFS}

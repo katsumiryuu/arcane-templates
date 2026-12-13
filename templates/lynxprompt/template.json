@@ -1,0 +1,16 @@
+{
+  "id": "lynxprompt",
+  "name": "LynxPrompt",
+  "description": "Self-hostable AI config management platform for AGENTS.md, CLAUDE.md, Cursor rules, and 30+ AI assistant formats. Source: https://github.com/GeiserX/LynxPrompt",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/lissy93/portainer-templates/main/sources/stacks/lynxprompt.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/lynxprompt/.env.example",
+  "documentation_url": "https://github.com/lissy93/portainer-templates",
+  "content_hash": "93dc9357f6ef0051e39cd6ddfcdeed3bc6d20664a063e8f8ee37a0a09c0e3abf",
+  "tags": [
+    "Development",
+    "Productivity"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/9169332"
+}

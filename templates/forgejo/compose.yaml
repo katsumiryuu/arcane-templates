@@ -1,0 +1,13 @@
+services:
+  forgejo:
+    image: codeberg.org/forgejo/forgejo:15
+    container_name: forgejo
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 222:22/tcp
+    volumes:
+    - /data
+    environment:
+      USER_UID: ${USER_UID}
+      USER_GID: ${USER_GID}

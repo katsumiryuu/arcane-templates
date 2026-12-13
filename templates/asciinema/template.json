@@ -1,0 +1,15 @@
+{
+  "id": "asciinema",
+  "name": "Asciinema {shmolf}",
+  "description": "Self-hosted terminal recording and playback",
+  "version": "1.0.0",
+  "author": "https://github.com/shmolf/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/shmolf/portainer-templates/main/stacks/asciinema/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/asciinema/.env.example",
+  "documentation_url": "https://github.com/shmolf/portainer-templates",
+  "content_hash": "84c9c44c15acc49163440829907db24c700a652d7422fd9c081c46eb45620f13",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/shmolf/portainer-templates/main/assets/logos/asciinema.svg"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "foldingathome",
+  "name": "Foldingathome",
+  "description": "[Folding@home](https://foldingathome.org/) is a distributed computing project for simulating protein dynamics, including the process of protein folding and the movements of proteins implicated in a variety of diseases. It brings together citizen scientists who volunteer to run simulations of protein dynamics on their personal computers. Insights from this data are helping scientists to better understand biology, and providing new opportunities for developing therapeutics.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/foldingathome/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/foldingathome/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "b8844a3ebef2af46c851ac29397b828f6c0e496f9232d2b460f31d43e6072b84",
+  "tags": [
+    "Science"
+  ],
+  "icon_url": "https://foldingathome.org/wp-content/uploads/2016/09/folding-at-home-logo.png"
+}

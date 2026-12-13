@@ -1,0 +1,13 @@
+services:
+  cashpilot:
+    image: drumsergio/cashpilot:latest
+    container_name: cashpilot
+    restart: unless-stopped
+    ports:
+    - 8080:8080/tcp
+    volumes:
+    - /data
+    environment:
+      TZ: ${TZ}
+      CASHPILOT_SECRET_KEY: ${CASHPILOT_SECRET_KEY}
+      CASHPILOT_API_KEY: ${CASHPILOT_API_KEY}

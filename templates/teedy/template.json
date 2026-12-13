@@ -1,0 +1,16 @@
+{
+  "id": "teedy",
+  "name": "Teedy",
+  "description": "Document management for scans and everyday files: tag them, search inside them (text in images and PDFs gets read too), keep old versions and share a document by link. Source: https://github.com/sismics/docs",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/teedy/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/teedy/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "442a2b1deec16f469efbd6780bd6c09fc4e160432cc35035e09fa5f4c675837d",
+  "tags": [
+    "Documents",
+    "Productivity"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/sismics/docs/master/docs-web/src/main/webapp/src/img/icons/icon-384x384.png"
+}

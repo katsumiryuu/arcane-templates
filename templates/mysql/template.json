@@ -1,0 +1,15 @@
+{
+  "id": "mysql",
+  "name": "MySQL (stack)",
+  "description": "MySQL 8.4 LTS - the world's most popular open- source relational database, as a single self-hosted node. Configured entirely through the official image's environment variables, with data on a volume.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/mysql/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mysql/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "3e0b7dad616c4a3c43918586f66a7568155fad593e092602ec284fe976bb6483",
+  "tags": [
+    "Database"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/mysql.png"
+}

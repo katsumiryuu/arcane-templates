@@ -1,0 +1,15 @@
+{
+  "id": "servas",
+  "name": "Servas",
+  "description": "A self-hosted bookmark management tool.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/servas.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/servas/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "8a50940e7f1bc9ac1a3c4d0bba1e4b9743e73d86e282cf99190aade742780965",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://github.com/beromir/Servas/raw/main/docs/images/home.png"
+}

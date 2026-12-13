@@ -1,0 +1,16 @@
+{
+  "id": "gitlab-ce",
+  "name": "GitLab CE",
+  "description": "Open-source end-to-end software development platform",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/gitlab-ce/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/gitlab-ce/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "e18fd1f619f76ea07f65f2fad29b291a8ce9b19ec099de550585054307ca1701",
+  "tags": [
+    "Development",
+    "Project-Management"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/gitlab_ce.png"
+}

@@ -1,0 +1,10 @@
+services:
+  mariadb-container:
+    image: mariadb:latest
+    container_name: mariadb-container
+    ports:
+    - 3306/tcp
+    volumes:
+    - /var/lib/mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}

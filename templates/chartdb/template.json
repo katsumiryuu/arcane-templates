@@ -1,0 +1,17 @@
+{
+  "id": "chartdb",
+  "name": "ChartDB",
+  "description": "Database diagram editor that draws your real schema from one query's output, for PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, Oracle, ClickHouse and more, then lets you edit it and export it as SQL, even for a different database. Source: https://github.com/chartdb/chartdb",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/chartdb/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/chartdb/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "3596360fe64f2ccca99ab1ab3f44bbd22d63ff53c7454e8cb87af5a7a847667c",
+  "tags": [
+    "Database",
+    "Development",
+    "Tools"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/177466511?s=256"
+}

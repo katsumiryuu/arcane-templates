@@ -1,0 +1,15 @@
+{
+  "id": "telegram",
+  "name": "Telegram",
+  "description": "[Telegram](https://telegram.org/) is a cloud-based mobile and desktop messaging app.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/telegram/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/telegram/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "5fb8b60fb62e32b1a0e2be446a712be3554e57e33999a8072647713d4e9ebfdd",
+  "tags": [
+    "Chat"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/telegram-logo.png"
+}

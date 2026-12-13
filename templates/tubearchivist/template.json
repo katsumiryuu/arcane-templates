@@ -1,0 +1,15 @@
+{
+  "id": "tubearchivist",
+  "name": "Tubearchivist",
+  "description": "Tubearchivist is your self hosted YouTube media server",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/tubearchivist.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/tubearchivist/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "564bafc538d4320b62e980f36e2b4a7ece29e4f7d08ef6080f9a0e89de8f9901",
+  "tags": [
+    "Multimedia"
+  ],
+  "icon_url": "https://nas.mengkai.fun:88/images/2023/11/17/tube-archivist.png"
+}

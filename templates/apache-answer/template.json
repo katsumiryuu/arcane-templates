@@ -1,0 +1,16 @@
+{
+  "id": "apache-answer",
+  "name": "Apache Answer",
+  "description": "Question-and-answer site for a community, product forum or team knowledge base, with voting, accepted answers, tags, reputation and badges. Source: https://github.com/apache/answer",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/apache-answer/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/apache-answer/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "e6fdfe3c150f29152334be9b03bba94ecaf9756ca7faed3a124bfa52d747f41a",
+  "tags": [
+    "Social",
+    "Wiki"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/apache/answer-website/main/static/img/head-icon.png"
+}

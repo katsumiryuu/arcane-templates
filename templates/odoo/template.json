@@ -1,0 +1,15 @@
+{
+  "id": "odoo",
+  "name": "Odoo (stack)",
+  "description": "Odoo Community 18 - the open-source business suite: CRM, sales, inventory, accounting, projects, manufacturing, website, and ecommerce, with a vast app store. LGPL-3 Community edition on a managed Postgres.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/odoo/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/odoo/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "bed9c69037247c3a92bbcb5a554183131693c644eab8f87061bb14a77dd0b5c6",
+  "tags": [
+    "Business-Apps"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/odoo.png"
+}

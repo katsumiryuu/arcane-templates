@@ -1,0 +1,15 @@
+{
+  "id": "bookstack-swarm",
+  "name": "Bookstack (swarm)",
+  "description": "Bookstack is a free and open source Wiki designed for creating beautiful documentation. Feautring a simple, but powerful WYSIWYG editor it allows for teams to create detailed and useful documentation with ease.",
+  "version": "1.0.0",
+  "author": "https://github.com/mikestraney/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/mikestraney/portainer-templates/main/stacks/bookstack/docker-stack.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/bookstack-swarm/.env.example",
+  "documentation_url": "https://github.com/mikestraney/portainer-templates",
+  "content_hash": "3956dadd6b17bc62b3a6d15a65e1e9226fb0b0c353a159f79dae8815f91060a3",
+  "tags": [
+    "Wiki"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/mikestraney/portainer-templates/master/Images/bookstack2.png"
+}

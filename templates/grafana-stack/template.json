@@ -1,0 +1,15 @@
+{
+  "id": "grafana-stack",
+  "name": "Grafana Stack",
+  "description": "Grafana + Prometheus + Loki - dashboards, metrics, and logs for everything in your project, at a flat price instead of per-host or per-GB-ingested SaaS pricing.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/grafana-stack/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/grafana-stack/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "8bcfb9af687e9d85679976d92e1a1d14debfc1f133833035734f29746619132d",
+  "tags": [
+    "Monitoring-Analytics"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/grafana.png"
+}

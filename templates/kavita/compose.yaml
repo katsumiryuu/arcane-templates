@@ -1,0 +1,14 @@
+services:
+  kavita:
+    image: linuxserver/kavita:latest
+    container_name: kavita
+    restart: unless-stopped
+    ports:
+    - 5000:5000/tcp
+    volumes:
+    - /srv/lsio/kavita/config:/config
+    - /srv/lsio/kavita/data:/data
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

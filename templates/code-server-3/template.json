@@ -1,0 +1,15 @@
+{
+  "id": "code-server-3",
+  "name": "Code-server {shmolf}",
+  "description": "Code-server (https://coder.com) is VS Code running on a remote server, accessible through the browser. - Code on your Chromebook, tablet, and laptop with a consistent dev environment. - If you have a Windows or Mac workstation, more easily develop for Linux. - Take advantage of large cloud servers to speed up tests, compilations, downloads, and more. - Preserve battery life when you're on the go. - All intensive computation runs on your server. - You're no longer running excess instances of Chrome.",
+  "version": "1.0.0",
+  "author": "https://github.com/shmolf/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/code-server-3/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/code-server-3/.env.example",
+  "documentation_url": "https://github.com/shmolf/portainer-templates/",
+  "content_hash": "2576774cb5b88affe5c3d55509f9f9a453a205b5621a28452aedcc206f445fc0",
+  "tags": [
+    "Development"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/code-server-banner.png"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "flagsmith",
+  "name": "Flagsmith",
+  "description": "Feature flags and remote config for your apps: switch features on per environment, roll out to a percentage or a segment of users, and change values without a deploy, with SDKs for most languages. Source: https://github.com/Flagsmith/flagsmith",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/flagsmith/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/flagsmith/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "bbc63256aea75ce362e286fde02ab4c86de412df2f26e9ec90d00162f64d731a",
+  "tags": [
+    "Development",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Flagsmith/flagsmith/main/docs/static/img/logo.svg"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "grafana",
+  "name": "Grafana",
+  "description": "Grafana is the open source analytics & monitoring solution for every database.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/grafana.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/grafana/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "22d99506c988996ea7f393dffad659af2ab1d4afadf44d1ffd76cbd78a4308f8",
+  "tags": [
+    "Analytics",
+    "Monitoring",
+    "Visualization"
+  ],
+  "icon_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Grafana_logo.png?20170804201233"
+}

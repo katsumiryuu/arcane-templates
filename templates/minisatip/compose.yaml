@@ -1,0 +1,16 @@
+services:
+  minisatip:
+    image: linuxserver/minisatip:latest
+    container_name: minisatip
+    restart: unless-stopped
+    ports:
+    - 8875:8875/tcp
+    - 554:554/tcp
+    - 1900:1900/udp
+    volumes:
+    - /srv/lsio/minisatip/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      RUN_OPTS: ${RUN_OPTS}

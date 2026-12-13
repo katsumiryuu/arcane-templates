@@ -1,0 +1,17 @@
+{
+  "id": "fuuz-device-gateway",
+  "name": "Fuuz Device Gateway",
+  "description": "A secure gateway that connects on-premise devices, PLCs, and data sources to the Fuuz Cloud for seamless, real-time integration.",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/fuuz-device-gateway/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/fuuz-device-gateway/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "fe55804e57347bfb35d9b236d13ba3849ca9581048d039702c808bd7212394ca",
+  "tags": [
+    "Ops",
+    "Mes",
+    "Wms"
+  ],
+  "icon_url": "https://mfgx-public.s3.us-east-1.amazonaws.com/assets/Favicon_A_60x60.png"
+}

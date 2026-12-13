@@ -1,0 +1,16 @@
+{
+  "id": "nginx-proxy-manager",
+  "name": "Nginx Proxy Manager (container)",
+  "description": "Nginx Proxy Manager enables you to easily forward to your websites running at home or otherwise, including free SSL, without having to know too much about Nginx or Letsencrypt.",
+  "version": "1.0.0",
+  "author": "https://github.com/Qballjos/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nginx-proxy-manager/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nginx-proxy-manager/.env.example",
+  "documentation_url": "https://github.com/Qballjos/portainer_templates/",
+  "content_hash": "ba0ec4cba5c337c648fdab8b26656450a7005941618bc56f8c623810887efe4b",
+  "tags": [
+    "Proxy",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Qballjos/portainer_templates/master/Images/proxy_mgr.png"
+}

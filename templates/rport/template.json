@@ -1,0 +1,15 @@
+{
+  "id": "rport",
+  "name": "Rport",
+  "description": "RPort is free remote access and remote management, now acquired by RealVNC",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/rport.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/rport/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "b791375608e898ee0d5a04d3b229edf4381bf6fe75d33bc2de547b6d84bc9c3d",
+  "tags": [
+    "Remote-Control"
+  ],
+  "icon_url": "https://images.g2crowd.com/uploads/product/image/large_detail/large_detail_634014ae8000cebecce8a571f9ea316f/cloudradar-gmbh-rport.png"
+}

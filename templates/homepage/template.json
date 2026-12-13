@@ -1,0 +1,18 @@
+{
+  "id": "homepage",
+  "name": "Homepage (container)",
+  "description": "A modern (fully static, fast), secure (fully proxied), highly customizable application dashboard with integrations for more than 25 services and translations for over 15 languages. Easily configured via YAML files (or discovery via docker labels).",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/homepage/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/homepage/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "06fde5221d52ff0a3b0efdce1586caa0863334102ee08227eb8bd23cc79782e6",
+  "tags": [
+    "Tools",
+    "Web",
+    "Other",
+    "Stable"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/homepage.png"
+}

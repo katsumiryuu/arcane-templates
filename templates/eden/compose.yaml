@@ -1,0 +1,14 @@
+services:
+  eden:
+    image: linuxserver/eden:latest
+    container_name: eden
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/eden/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

@@ -1,0 +1,12 @@
+services:
+  cloudflared-web:
+    image: wisdomsky/cloudflared-web:latest
+    container_name: cloudflared-web
+    restart: unless-stopped
+    volumes:
+    - /config
+    environment:
+      WEBUI_PORT: ${WEBUI_PORT}
+      BASIC_AUTH_USER: ${BASIC_AUTH_USER}
+      BASIC_AUTH_PASS: ${BASIC_AUTH_PASS}
+    network_mode: host

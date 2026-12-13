@@ -1,0 +1,15 @@
+{
+  "id": "silverstripe",
+  "name": "Silverstripe",
+  "description": "Silverstripe CMS is a free and open source Content Management System (CMS) and Framework for creating and maintaining websites and web applications.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/silverstripe.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/silverstripe/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "4ef4e128aa9e2145f70dce47086fa88b6db96285bee0271c023bc516c529f39f",
+  "tags": [
+    "CMS"
+  ],
+  "icon_url": "https://github.com/brettt89/silverstripe-docker/raw/master/docs/logo.png"
+}

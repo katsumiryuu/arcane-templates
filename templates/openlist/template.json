@@ -1,0 +1,17 @@
+{
+  "id": "openlist",
+  "name": "OpenList",
+  "description": "File list that puts your cloud drives and storage behind one web UI and WebDAV server, from OneDrive, Google Drive, Dropbox and S3 to SMB, FTP and local folders, with previews, share links and offline downloads. Source: https://github.com/OpenListTeam/OpenList",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/openlist/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/openlist/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "d831e73da9d8718a89813d7abb6437b3ecc762a037ba88b92db9ed06095fb759",
+  "tags": [
+    "File-Sharing",
+    "Storage",
+    "Cloud"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/OpenListTeam/Logo/main/logo.svg"
+}

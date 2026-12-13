@@ -1,0 +1,8 @@
+services:
+  plone:
+    image: plone:latest
+    container_name: plone
+    ports:
+    - 8080/tcp
+    volumes:
+    - /data

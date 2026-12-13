@@ -1,0 +1,17 @@
+{
+  "id": "nitter",
+  "name": "Nitter",
+  "description": "A free and open source alternative Twitter front-end focused on privacy and performance.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/main/stack/nitter.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nitter/.env.example",
+  "documentation_url": "https://github.com/pi-hosted/pi-hosted/",
+  "content_hash": "bb313a89514feddbf0b50c01e5e329a61da2a282eef75a28b1932756a344b117",
+  "tags": [
+    "Other",
+    "Tools",
+    "Web"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/nitter.png"
+}

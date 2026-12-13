@@ -1,0 +1,15 @@
+{
+  "id": "vaultwarden-2",
+  "name": "Vaultwarden (stack)",
+  "description": "Vaultwarden - the Bitwarden-compatible server in Rust: the official Bitwarden browser extensions, mobile and desktop apps, and CLI all connect to it unchanged. One ~tiny container + a 2 GB volume (SQLite, attachments, keys).",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/vaultwarden/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/vaultwarden-2/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "52b6bf6c5b8ffb589f585404bf5d5a147af29e1a912e71299ed383eac771091b",
+  "tags": [
+    "Security"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/vaultwarden.png"
+}

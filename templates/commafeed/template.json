@@ -1,0 +1,16 @@
+{
+  "id": "commafeed",
+  "name": "CommaFeed",
+  "description": "RSS reader in the style of Google Reader, with four layouts, keyboard shortcuts for nearly everything, rules that mark entries as read, OPML import and the Fever and Google Reader APIs for mobile apps. Source: https://github.com/Athou/commafeed",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/commafeed/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/commafeed/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "002a60a8a7435cb61bbae792247b9b62e126a78a3ae94159cbe3460e7d8e27b4",
+  "tags": [
+    "Productivity",
+    "Social"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Athou/commafeed/master/commafeed-client/src/assets/logo.svg"
+}

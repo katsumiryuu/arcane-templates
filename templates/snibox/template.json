@@ -1,0 +1,16 @@
+{
+  "id": "snibox",
+  "name": "Snibox (container)",
+  "description": "Self-hosted snippet manager.",
+  "version": "1.0.0",
+  "author": "https://github.com/Qballjos/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/snibox/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/snibox/.env.example",
+  "documentation_url": "https://github.com/Qballjos/portainer_templates/",
+  "content_hash": "496aa4d7b2c6e37dc779a46d442fb374f03e8a4901880199584da9c312e5557b",
+  "tags": [
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Qballjos/portainer_templates/master/Images/snibox.png"
+}

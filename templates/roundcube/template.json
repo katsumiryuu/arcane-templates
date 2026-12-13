@@ -1,0 +1,15 @@
+{
+  "id": "roundcube",
+  "name": "Roundcube",
+  "description": "Roundcube - the standard open-source webmail client: folders, search, contacts, filters, and a clean responsive skin.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/roundcube/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/roundcube/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "535493e4c29ea0be4e032ad93f5fe6881e4dc5fe8a851d6d4d2f8e54e23c32f2",
+  "tags": [
+    "Email-Newsletters"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/roundcube.png"
+}

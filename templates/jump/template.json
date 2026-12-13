@@ -1,0 +1,14 @@
+{
+  "id": "jump",
+  "name": "Jump",
+  "description": "Jump is yet another self-hosted startpage for your server designed to be simple, stylish, fast and secure.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/jump.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/jump/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "0d936a5e7a579274f23c2748ffea362b7c953e14f3527e5d0f7a8a40cf89aca2",
+  "tags": [
+    "Dashboard"
+  ]
+}

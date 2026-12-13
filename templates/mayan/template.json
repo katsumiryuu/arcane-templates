@@ -1,0 +1,16 @@
+{
+  "id": "mayan",
+  "name": "Mayan EDMS",
+  "description": "Mayan EDMS is an electronic vault for your documents.",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/mediadepot/templates/main/stacks/mayan/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mayan/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates",
+  "content_hash": "e0b80968f094445631f9b640db3af220ac3d19a68634c2a9f57f796a254cb3a4",
+  "tags": [
+    "Documents",
+    "Tools"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/mayan-logo.png"
+}

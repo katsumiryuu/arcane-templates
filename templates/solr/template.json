@@ -1,0 +1,15 @@
+{
+  "id": "solr",
+  "name": "Solr",
+  "description": "Open-source enterprise search platform",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/solr/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/solr/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "05f6fcf6fb4926eea3e3ca349a61368bfa25b9277305381f0f4e087b73b61ce6",
+  "tags": [
+    "Search-Engine"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/solr.png"
+}

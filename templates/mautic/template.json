@@ -1,0 +1,15 @@
+{
+  "id": "mautic",
+  "name": "Mautic (stack)",
+  "description": "Mautic provides free and open source marketing automation software available to everyone.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/mautic.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mautic/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "4d09c21209da1e7669f8caa8ab670179bbd7b8a2a0723f4a2eae1891bb6a552b",
+  "tags": [
+    "Marketing"
+  ],
+  "icon_url": "https://www.mautic.org/themes/custom/mauticorg_base/logo.svg"
+}

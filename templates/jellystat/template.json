@@ -1,0 +1,16 @@
+{
+  "id": "jellystat",
+  "name": "Jellystat",
+  "description": "Statistics for Jellyfin and Emby: who watched what, when and on which device, with live sessions, watch history, per-user and per-library stats, custom reports and webhooks. Source: https://github.com/JellyStat/Jellystat",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/jellystat/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/jellystat/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "52c7dcac104422e7ddea49e610ceb046ed3de824f491052bde2e74f7ac33ede2",
+  "tags": [
+    "Media",
+    "Analytics"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/JellyStat/Jellystat-UI/main/public/icon-b-512.png"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "usesend",
+  "name": "useSend",
+  "description": "useSend (formerly Unsend) - the open-source Resend alternative: transactional email API, campaigns, contacts, and delivery analytics, with the actual sending done by your AWS SES (~$0.10 per 1,000 emails - deliverability is SES's job, the",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/usesend/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/usesend/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "da0be477b1a9f17784400aaa64e5c3b1fc11b34b2b87f14c740d3c71872b3a40",
+  "tags": [
+    "Email-Newsletters"
+  ]
+}

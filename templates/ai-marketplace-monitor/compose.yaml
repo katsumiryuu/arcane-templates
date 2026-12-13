@@ -1,0 +1,17 @@
+services:
+  ai-marketplace-monitor:
+    image: ghcr.io/bopeng/ai-marketplace-monitor:latest
+    container_name: ai-marketplace-monitor
+    restart: unless-stopped
+    ports:
+    - 8467:8467/tcp
+    volumes:
+    - /data
+    environment:
+      FACEBOOK_USERNAME: ${FACEBOOK_USERNAME}
+      FACEBOOK_PASSWORD: ${FACEBOOK_PASSWORD}
+      UNITYSVC_API_KEY: ${UNITYSVC_API_KEY}
+      TZ: ${TZ}
+      AIMM_WEBUI_AUTH: ${AIMM_WEBUI_AUTH}
+      AIMM_WEBUI_USERNAME: ${AIMM_WEBUI_USERNAME}
+      AIMM_WEBUI_PASSWORD: ${AIMM_WEBUI_PASSWORD}

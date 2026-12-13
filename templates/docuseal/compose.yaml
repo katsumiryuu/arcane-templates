@@ -1,0 +1,11 @@
+services:
+  docuseal:
+    image: docuseal/docuseal:latest
+    container_name: docuseal
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    volumes:
+    - /data
+    environment:
+      HOST: ${HOST}

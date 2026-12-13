@@ -1,0 +1,15 @@
+{
+  "id": "kener",
+  "name": "Kener",
+  "description": "Status page with built-in monitoring: it checks your sites, APIs, ports and DNS on a schedule and shows uptime, response times, incidents and planned maintenance on a public page. Source: https://github.com/rajnandan1/kener",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/kener/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/kener/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "ac63b91e124ad1cb28d286c6049a01a599948674f4989fb3ca2aa847393478a2",
+  "tags": [
+    "Monitoring"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/rajnandan1/kener/main/static/logo.png"
+}

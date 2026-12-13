@@ -1,0 +1,15 @@
+{
+  "id": "sftpgo",
+  "name": "SFTPGo",
+  "description": "SFTPGo - the upload portal for Miget Buckets: create users whose storage IS an S3 bucket (custom endpoint, path-style, optional key prefix per user), give outsiders share-upload links, and optionally front it all with SFTP or WebDAV.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/sftpgo/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/sftpgo/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "c9366572e970f61792b8f488516c43dbe2f0b9c634a03872a1bd5b520d87e1af",
+  "tags": [
+    "Object-Storage"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/sftpgo.png"
+}

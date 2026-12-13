@@ -1,0 +1,15 @@
+{
+  "id": "cronicle",
+  "name": "Cronicle",
+  "description": "Cronicle, a cron replacement with a web UI: schedules, run history, chaining, retries, and alerts. Single container, two small volumes (job data + logs).",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/cronicle/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/cronicle/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "8a3a182f61c821e696908613d0c1ad6161b99fcc039308e381b5a2f5aeeec833",
+  "tags": [
+    "Automation-Jobs"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/cronicle.png"
+}

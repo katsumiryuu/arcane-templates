@@ -1,0 +1,15 @@
+{
+  "id": "redmine",
+  "name": "Redmine",
+  "description": "Open-source project management tool",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/redmine/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/redmine/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "c101634977b91e4a7c9e5d2acc8e6753b7ea7c9a6ab695bbaa16d5144e69fbb8",
+  "tags": [
+    "Project-Management"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/redmine.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "chibisafe",
+  "name": "Chibisafe",
+  "description": "Chibisafe is a modern and self-hosted take on file uploading services that can handle anything you throw at it thanks to it's robust and fast API, chunked uploads support and more.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/chibisafe.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/chibisafe/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "846051c247e105961c654d25c812af2b70761ff41080d647f9662cbf254e2335",
+  "tags": [
+    "File-Browsers"
+  ],
+  "icon_url": "https://chibisafe.moe/logo.svg"
+}

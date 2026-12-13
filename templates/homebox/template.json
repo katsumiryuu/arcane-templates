@@ -1,0 +1,16 @@
+{
+  "id": "homebox",
+  "name": "Homebox",
+  "description": "Inventory and organization system built for the home user. Source: https://github.com/sysadminsmedia/homebox",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/homebox/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/homebox/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "7c60ee34a3acc246c5299c6d37180536d9b6164e7e9e19a3eb32e2043408475e",
+  "tags": [
+    "Inventory",
+    "Productivity"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/151488376"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "kong",
+  "name": "Kong Gateway",
+  "description": "DB-backed Kong Gateway (OSS) in front of your project's apps, deployable locally with plain Docker Compose or to Miget as a compose stack.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/kong/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/kong/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "55e42df091122953df3050d72695284bba7f6821244732d007a3481ed6912b9a",
+  "tags": [
+    "Auth-API-Gateway"
+  ]
+}

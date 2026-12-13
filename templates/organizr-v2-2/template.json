@@ -1,0 +1,16 @@
+{
+  "id": "organizr-v2-2",
+  "name": "Organizr (stack)",
+  "description": "Organizr allows you to setup Tabs that will be loaded all in one webpage. You can then work on your server with ease.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/organizr.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/organizr-v2-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "3271b9e5a503667e8b32dcee19172e2c0382a1215e1683ca4fbcfbd939239c9d",
+  "tags": [
+    "Tools",
+    "Dashboard"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/organizr-icon.png"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "grist",
+  "name": "Grist",
+  "description": "Spreadsheet that works like a database, with typed columns, Python formulas, linked tables, charts and forms. Source: https://github.com/gristlabs/grist-core",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/grist/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/grist/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "eddf12558c7c93d380a97672a1067c3bfa82a9087eb7de91fc55e93b05f6570e",
+  "tags": [
+    "Database",
+    "Productivity"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/gristlabs/grist-core/main/static/icons/favicon.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "dockercomposemaker",
+  "name": "Docker Compose maker",
+  "description": "DCM (Docker Compose Maker) is a simple yet powerful tool that helps you create docker-compose.yaml files for your self-hosted applications.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/dockercomposemaker.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/dockercomposemaker/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "866b3ff74ad8425f488cf4fbb88a624f172a792917224e5858e76a2d31904c9a",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://github.com/ajnart/dcm/raw/main/public/favicon.png"
+}

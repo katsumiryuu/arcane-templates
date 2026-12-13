@@ -1,0 +1,14 @@
+{
+  "id": "beszel",
+  "name": "Beszel",
+  "description": "A lightweight server resource monitoring hub with historical data, docker stats, and alerts.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/beszel.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/beszel/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "9cd1cf3c536c7986d8372c1737d59422c5f8f061c9e6daa03a0f3805acadf654",
+  "tags": [
+    "Monitoring"
+  ]
+}

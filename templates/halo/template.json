@@ -1,0 +1,16 @@
+{
+  "id": "halo",
+  "name": "Halo",
+  "description": "Website and blogging platform with a rich editor, themes, plugins, comments and pages, run from a web console. This one runs on Postgres. Source: https://github.com/halo-dev/halo",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/halo/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/halo/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "97f9a77fd2967147346dab38bcb8f79d8869b5b73a5f2e82ef5501d712f2275e",
+  "tags": [
+    "CMS",
+    "Web"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/halo-dev/halo/main/ui/src/assets/logo.png"
+}

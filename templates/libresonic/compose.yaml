@@ -1,0 +1,17 @@
+services:
+  libresonic:
+    image: linuxserver/libresonic:latest
+    container_name: libresonic
+    ports:
+    - 4040/tcp
+    volumes:
+    - /music
+    - /playlists
+    - /podcasts
+    - /media
+    - /config
+    environment:
+      CONTEXT_PATH: ${CONTEXT_PATH}
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

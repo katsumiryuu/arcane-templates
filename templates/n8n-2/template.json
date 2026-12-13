@@ -1,0 +1,15 @@
+{
+  "id": "n8n-2",
+  "name": "N8n (stack)",
+  "description": "The world's most popular workflow automation platform for technical teams",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/n8n.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/n8n-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "f3863e9ef52224d04bdcbce8417a1c340ac64fbdaa4aef0e43c6152aa93d42e5",
+  "tags": [
+    "Automation"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/45487711?s=48&v=4"
+}

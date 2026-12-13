@@ -1,0 +1,16 @@
+{
+  "id": "chevereto",
+  "name": "Chevereto",
+  "description": "Chevereto is a powerful and fast image hosting script that allows you to create your very own full featured image hosting website in just minutes. Please note that this offers only the free Chevereto version.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/chevereto/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/chevereto/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "eedaafd11b048b26555616702922a4109c31cd2f71fb2bb590bdbb6a5b26c17a",
+  "tags": [
+    "Tools",
+    "Photos"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/Chevereto.png"
+}

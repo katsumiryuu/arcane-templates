@@ -1,0 +1,15 @@
+{
+  "id": "arcane",
+  "name": "Arcane",
+  "description": "A beautiful, intuitive interface for managing your Docker containers, images, networks, and volumes. No terminal required.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/arcane.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/arcane/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "de3d8345d5c5056442d783e0e9de54ed8e66a5ad3316ef9b04e8279a13198387",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://getarcane.app/_app/immutable/assets/logo-full.BlWsIU1M.svg"
+}

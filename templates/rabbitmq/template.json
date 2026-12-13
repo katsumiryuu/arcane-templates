@@ -1,0 +1,15 @@
+{
+  "id": "rabbitmq",
+  "name": "RabbitMQ (stack)",
+  "description": "3-node RabbitMQ 4.x cluster (quorum-queue ready), deployable locally with plain Docker Compose or to Miget as a compose stack.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/rabbitmq/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/rabbitmq/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "b56b0d24118c1dd3a894ae7fe98122bdbc6228ac18933beb71fa368cb300a50a",
+  "tags": [
+    "Streaming-Messaging"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/rabbitmq.png"
+}

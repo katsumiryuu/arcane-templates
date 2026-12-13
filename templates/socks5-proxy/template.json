@@ -1,0 +1,15 @@
+{
+  "id": "socks5-proxy",
+  "name": "Go-Socks5-Proxy",
+  "description": "Simple socks5 server using go-socks5 with authentication options",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/socks5-proxy/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/socks5-proxy/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "9c87476fe54973ee4ae266fd22c7bd9c26e10faf5f0d1cde8c4af9de21984621",
+  "tags": [
+    "Proxy"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/socks5.png"
+}

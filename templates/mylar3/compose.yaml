@@ -1,0 +1,15 @@
+services:
+  mylar3:
+    image: linuxserver/mylar3:latest
+    container_name: mylar3
+    restart: unless-stopped
+    ports:
+    - 8090:8090/tcp
+    volumes:
+    - /srv/lsio/mylar3/config:/config
+    - /srv/lsio/mylar3/comics:/comics
+    - /srv/lsio/mylar3/downloads:/downloads
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

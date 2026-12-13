@@ -1,0 +1,16 @@
+{
+  "id": "glance",
+  "name": "Glance",
+  "description": "A self-hosted dashboard that puts all your feeds in one place. Source: https://github.com/glanceapp/glance",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/glance/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/glance/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "38cb92f330bad70193391b9f059dfff7ff81e132cdad0df759f553ee1fc282b6",
+  "tags": [
+    "Dashboard",
+    "Monitoring"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/159397742"
+}

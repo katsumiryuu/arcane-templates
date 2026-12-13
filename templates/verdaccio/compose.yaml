@@ -1,0 +1,9 @@
+services:
+  verdaccio:
+    image: verdaccio/verdaccio:7
+    container_name: verdaccio
+    restart: unless-stopped
+    ports:
+    - 4873:4873/tcp
+    volumes:
+    - /verdaccio/storage

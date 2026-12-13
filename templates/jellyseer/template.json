@@ -1,0 +1,15 @@
+{
+  "id": "jellyseer",
+  "name": "Jellyseer",
+  "description": "Jellyseerr is a free and open source fork of Overseerr for managing requests for your media library. It integrates with your existing services, such as Sonarr, Radarr, and Jellyfin!",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/jellyseer.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/jellyseer/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "2e0fd905a37a6c58a7e981c3aca3e346347b984b3e8b964290f76a0215d48bbc",
+  "tags": [
+    "Entertainment"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Fallenbagel/jellyseerr/develop/public/logo_full.svg"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "mylar",
+  "name": "Mylar",
+  "description": "An automated Comic Book downloader (cbr/cbz) for use with SABnzbd, NZBGet and torrents.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mylar/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mylar/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "04d63b38212fbbaea6882670108cceecdd89175ea911fbe2c0e35dfdd1511c90",
+  "tags": [
+    "Downloaders",
+    "Books"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/mylar-icon.png"
+}

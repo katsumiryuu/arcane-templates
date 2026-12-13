@@ -1,0 +1,16 @@
+{
+  "id": "termix",
+  "name": "Termix",
+  "description": "SSH terminal and server manager in the browser, with saved hosts, tunnels and a file editor. Source: https://github.com/Termix-SSH/Termix",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/termix/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/termix/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "077d536536bdeba098b20f1647db4d68915fde87725af61708a5c624cd59011e",
+  "tags": [
+    "Tools",
+    "Networking"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Termix-SSH/Termix/main/public/icon.svg"
+}

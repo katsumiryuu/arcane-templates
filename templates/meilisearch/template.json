@@ -1,0 +1,15 @@
+{
+  "id": "meilisearch",
+  "name": "Meilisearch",
+  "description": "Meilisearch is a **RESTful search API**. It aims to be a **ready-to-go solution** for everyone who wants a **fast and relevant search experience** for their end-users",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/meilisearch.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/meilisearch/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "16686f0a621f92fcac20a041bff716a5f9a355b54e8c6229294435db1ef48ac2",
+  "tags": [
+    "Search"
+  ],
+  "icon_url": "https://docs.meilisearch.com/logo.svg"
+}

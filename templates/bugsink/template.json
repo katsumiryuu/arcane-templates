@@ -1,0 +1,15 @@
+{
+  "id": "bugsink",
+  "name": "Bugsink",
+  "description": "Bugsink, self-hosted error tracking compatible with the Sentry SDKs, in a single container. The lightest way to own your error data: one app + one managed Postgres.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/bugsink/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/bugsink/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "1858c4e2ce6008d03cf145dbcfda40e3d5232650cb06731096b4d1711605fe43",
+  "tags": [
+    "Error-Tracking"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/bugsink.png"
+}

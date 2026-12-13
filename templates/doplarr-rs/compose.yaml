@@ -1,0 +1,13 @@
+services:
+  doplarr-rs:
+    image: linuxserver/doplarr_rs:latest
+    container_name: doplarr-rs
+    restart: unless-stopped
+    ports:
+    - 80:80/tcp
+    volumes:
+    - /srv/lsio/doplarr_rs/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

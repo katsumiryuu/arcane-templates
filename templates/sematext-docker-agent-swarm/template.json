@@ -1,0 +1,16 @@
+{
+  "id": "sematext-docker-agent-swarm",
+  "name": "Sematext Docker Agent (swarm)",
+  "description": "Collect logs, metrics and docker events",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/stacks/sematext-agent-docker/docker-stack.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/sematext-docker-agent-swarm/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "872f67c0ccb81efc82c83977074119ee3fdeb3d58715b0464dbaf6a8d50998fc",
+  "tags": [
+    "Log-Management",
+    "Monitoring"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/sematext_agent.png"
+}

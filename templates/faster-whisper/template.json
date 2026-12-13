@@ -1,0 +1,14 @@
+{
+  "id": "faster-whisper",
+  "name": "Faster-whisper",
+  "description": "[Faster-whisper](https://github.com/SYSTRAN/faster-whisper) is a reimplementation of OpenAI's Whisper model using CTranslate2, which is a fast inference engine for Transformer models. This container provides a Wyoming protocol server for faster-whisper.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/faster-whisper/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/faster-whisper/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "2ce66985f26353b4b55844227f3e658c9f6f99e0baf6bc76662fe949a85dec54",
+  "tags": [
+    "Machine-Learning"
+  ]
+}

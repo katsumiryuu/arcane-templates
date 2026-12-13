@@ -1,0 +1,15 @@
+{
+  "id": "nord-vpn",
+  "name": "nord-vpn",
+  "description": "This is an OpenVPN client docker container that uses recommended NordVPN server. It makes routing containers traffic through OpenVPN easy.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nord-vpn/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nord-vpn/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "5fc6a6420fb7c0a3dd14ef9d0cedacd810f927e0c4af436cef748c0bb524bd5a",
+  "tags": [
+    "Other"
+  ],
+  "icon_url": "https://s3.us-east-2.amazonaws.com/ccp-prd-s3-uploads/2022/3/8/03500108885898f010e823eeb284e393b99e1ad5.png"
+}

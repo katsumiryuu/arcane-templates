@@ -1,0 +1,15 @@
+{
+  "id": "pixel-server",
+  "name": "Pixel-server",
+  "description": "Wireless control of PixelStrips or NeoPixels using a web graphical interface running on a Raspberry Pi.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pixel-server/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pixel-server/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "d23000f4be2952db5f1cc0507130863eeff2673984c4ac8aa72bdf8d539304d0",
+  "tags": [
+    "Other"
+  ],
+  "icon_url": "https://lirp.cdn-website.com/c73f56a6/dms3rep/multi/opt/ir.appnice.controlpad_512x512-640w.png"
+}

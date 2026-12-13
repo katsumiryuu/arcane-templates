@@ -1,0 +1,15 @@
+{
+  "id": "unmanic",
+  "name": "Unmanic",
+  "description": "Unmanic is a simple tool for optimising your file library. You can use it to convert your files into a single, uniform format, manage file movements based on timestamps, or execute custom commands against a file based on its file size.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/unmanic/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/unmanic/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "6f20702daf7a76f1e4f4a67e24932119148b3ddc43a15285c44d1b27e0c7f3e5",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://docs.unmanic.app/img/icon.png"
+}

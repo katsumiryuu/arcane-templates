@@ -1,0 +1,15 @@
+{
+  "id": "teleport",
+  "name": "Teleport",
+  "description": "Teleport allows engineers and security professionals to unify access for SSH servers, Kubernetes clusters, web applications, and databases across all environments.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/teleport.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/teleport/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "cac330cbc79e26959909a61d4a780b9156db7846d8fe067a465fdc9030481c24",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://bookface-images.s3.amazonaws.com/logos/386100350818400a035ac8e0caa84111de3316eb.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "supabase-nano",
+  "name": "Supabase Nano",
+  "description": "supabase-lite squeezed into a 1 GiB plan - the same six services (Postgres, Auth, REST, Kong, Studio, postgres-meta), memory- tuned until the whole stack, dashboard included, allocates exactly 1024 MiB.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/supabase-nano/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/supabase-nano/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "68560eb49e4f273b95a19a047eb730a59f96343018809c527c476a1e2d792d1c",
+  "tags": [
+    "Backend-Platforms"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/supabase.png"
+}

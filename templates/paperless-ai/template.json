@@ -1,0 +1,16 @@
+{
+  "id": "paperless-ai",
+  "name": "Paperless-AI",
+  "description": "AI sidekick for Paperless-ngx that reads each new document and fills in its title, tags, correspondent, type and date, plus a chat for asking questions across your whole archive. Works with OpenAI, Claude, Ollama and other compatible APIs. Source: https://github.com/clusterzx/paperless-ai",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/paperless-ai/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/paperless-ai/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "09bea77575e11c78c77387d47f2b58c8bfa7f6408052eecfc8a4332da09a70f5",
+  "tags": [
+    "Documents",
+    "AI"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/clusterzx/paperless-ai/main/src/web/public/logo.png"
+}

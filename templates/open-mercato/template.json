@@ -1,0 +1,14 @@
+{
+  "id": "open-mercato",
+  "name": "Open Mercato",
+  "description": "Open Mercato - the MIT \"AI-engineering foundation framework\": multi-tenant CRM/ERP/commerce modules on Next.js with RBAC, dynamic entities, and an agent-ready repo layout (specs + skills checked in). Start business apps at \"80% done\".",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/open-mercato/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/open-mercato/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "929355b40dc2c722413350a17ad29b88caa6d4adbdabbf8377012e5aa644af80",
+  "tags": [
+    "Internal-Tools"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "twenty",
+  "name": "Twenty CRM",
+  "description": "Twenty - the open-source CRM rethought for this decade: a modern data model (any object, custom fields), pipelines, notes, tasks, email sync, and workflows.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/twenty/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/twenty/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "9d99cd22518dcc84c6f6465ab90afdd1c2caab6b829fed623f2bca2a2955dfa4",
+  "tags": [
+    "Business-Apps"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/twenty-crm.png"
+}

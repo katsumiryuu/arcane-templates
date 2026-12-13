@@ -1,0 +1,15 @@
+{
+  "id": "owncast",
+  "name": "Owncast",
+  "description": "Owncast - your own self-hosted live streaming server: a Twitch / YouTube Live alternative with a built-in web video player, live chat, and federation.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/owncast/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/owncast/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "257cc7bd74562df4bc35361d57c6ffbdf582676b0c2735d23f56e6b913c60b68",
+  "tags": [
+    "Media"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/owncast.png"
+}

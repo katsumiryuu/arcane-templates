@@ -1,0 +1,17 @@
+{
+  "id": "filerun",
+  "name": "Filerun",
+  "description": "access your files anywhere through self-hosted secure cloud storage, file backup and sharing for your photos, videos, files and more.",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/mediadepot/templates/main/stacks/filerun/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/filerun/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates",
+  "content_hash": "e765262d8fa5d84c53ec03bef4b8b90d463c636822c06dfcd9e972793ea3384b",
+  "tags": [
+    "Documents",
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/filerun-logo.png"
+}

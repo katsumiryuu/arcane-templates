@@ -1,0 +1,16 @@
+{
+  "id": "authentik",
+  "name": "Authentik",
+  "description": "Authentik is an open-source Identity Provider focused on flexibility and versatility",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/authentik.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/authentik/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "fc19a5d2faf181cc0530bc856c4504ae0d93d449530d387ca5ee61875f8ccf7f",
+  "tags": [
+    "Tools",
+    "Authentication"
+  ],
+  "icon_url": "https://d33wubrfki0l68.cloudfront.net/228cc7243c167d0ad9f9adf2129d69b787129ccb/73d36/img/icon_left_brand.svg"
+}

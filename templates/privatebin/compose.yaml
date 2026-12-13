@@ -1,0 +1,14 @@
+services:
+  privatebin:
+    image: privatebin/nginx-fpm-alpine:latest
+    container_name: privatebin
+    restart: unless-stopped
+    privileged: true
+    ports:
+    - 8080:8080/tcp
+    volumes:
+    - /portainer/Files/AppData/PrivateBin:/srv/data
+    - /portainer/Files/AppData/Config/PrivateBin:/srv/cfg
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}

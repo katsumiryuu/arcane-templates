@@ -1,0 +1,16 @@
+{
+  "id": "komga",
+  "name": "Komga",
+  "description": "Komga is a free and open source comics/mangas/magazines server.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/komga/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/komga/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "2ff24631dfe93da0f4a0df82252c0639855a1994e0c848745908134af9a71250",
+  "tags": [
+    "Books",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/komga.png"
+}

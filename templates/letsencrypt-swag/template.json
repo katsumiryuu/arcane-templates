@@ -1,0 +1,16 @@
+{
+  "id": "letsencrypt-swag",
+  "name": "Let's Encrypt / SWAG",
+  "description": "This container sets up an Nginx webserver and reverse proxy with php support and a built-in letsencrypt client that automates free SSL server certificate generation and renewal processes. It also contains fail2ban for intrusion prevention.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/letsencrypt-swag/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/letsencrypt-swag/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "2d8b01954620177a81417cec516a12abbf6592d81bde83b5b4bff80db112b0b0",
+  "tags": [
+    "Tools",
+    "Web"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/letsencrypt.png"
+}

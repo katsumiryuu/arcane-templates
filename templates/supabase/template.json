@@ -1,0 +1,15 @@
+{
+  "id": "supabase",
+  "name": "Supabase",
+  "description": "The full Supabase stack, Postgres (supabase image with extensions), Auth (GoTrue), REST (PostgREST), Realtime, Storage, postgres-meta, Studio, behind the Kong gateway, adapted from the official self-hosting compose.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/supabase/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/supabase/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "d3018c57bbb94447999c161fcca9720dd6fe7e10a744c469b67afec9e4493a46",
+  "tags": [
+    "Backend-Platforms"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/supabase.png"
+}

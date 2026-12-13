@@ -1,0 +1,15 @@
+{
+  "id": "searxng-2",
+  "name": "SearXNG (stack)",
+  "description": "SearXNG - a privacy-respecting metasearch engine: it queries 200+ search engines and aggregates the results with no tracking, no profiling, and no ads.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/searxng/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/searxng-2/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "a5a4b47e6a770756f61e2c0f3d0cfa80b8e46755082b2600e3b09fc8333ac6dc",
+  "tags": [
+    "Search-Vectors"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/searxng.png"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ztnet",
+  "name": "ZTNet",
+  "description": "ZeroTier network controller with a web UI. Source: https://github.com/sinamics/ztnet",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/lissy93/portainer-templates/main/sources/stacks/ztnet/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/ztnet/.env.example",
+  "documentation_url": "https://github.com/lissy93/portainer-templates",
+  "content_hash": "4ba4bda9956d914660efd592dca12e51d2df6b7ea8f1b7e6949fd8383c5cd94a",
+  "tags": [
+    "Networking",
+    "VPN"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/4173285"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "transmission-openvpn-2",
+  "name": "Transmission-OpenVPN",
+  "description": "This container contains OpenVPN and Transmission with a configuration where Transmission is running only when OpenVPN has an active tunnel. It bundles configuration files for many popular VPN providers to make the setup easier.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/transmission-openvpn-2/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/transmission-openvpn-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates/",
+  "content_hash": "b2d5e6bb906d2f14e5ffc579b8bd339f82ef977a098a84ee153afcd433895981",
+  "tags": [
+    "VPN",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/master/Images/transmission-icon.png"
+}

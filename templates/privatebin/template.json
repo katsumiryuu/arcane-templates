@@ -1,0 +1,18 @@
+{
+  "id": "privatebin",
+  "name": "PrivateBin",
+  "description": "PrivateBin is a minimalist, open source online pastebin where the server has zero knowledge of pasted data!",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/privatebin/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/privatebin/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "b30b5af7f1e3dd7e2861ed33b83ea3f2bb0df47e70a850b574db662e0bfb0a72",
+  "tags": [
+    "Cloud",
+    "Productivity",
+    "Tools",
+    "Web"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/privatebin.png"
+}

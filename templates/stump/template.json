@@ -1,0 +1,16 @@
+{
+  "id": "stump",
+  "name": "Stump",
+  "description": "A free and open source comics, manga, and digital book server with OPDS support. Source: https://github.com/stumpapp/stump",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/stump/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/stump/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "58c4d38af7f8e5436bae064ce881b0b0cd6a8adc68285a66db5aa21389eefed1",
+  "tags": [
+    "Media",
+    "Books"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/114969632"
+}

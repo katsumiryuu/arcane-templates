@@ -1,0 +1,15 @@
+{
+  "id": "httpd",
+  "name": "Httpd",
+  "description": "Open-source HTTP server",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/httpd/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/httpd/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "cf1e0a0856e681225c59e462c0912547b7678fd5cf1b1b36752bda089687648f",
+  "tags": [
+    "Webserver"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/httpd.png"
+}

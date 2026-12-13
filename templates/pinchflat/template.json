@@ -1,0 +1,15 @@
+{
+  "id": "pinchflat",
+  "name": "Pinchflat",
+  "description": "Your next YouTube media manager",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/pinchflat.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/pinchflat/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "16ba617bd4c7c1e98319a78e669cd0acd9fa6979fb583d714f990cd9a8294e5e",
+  "tags": [
+    "Multimedia"
+  ],
+  "icon_url": "https://github.com/kieraneglin/pinchflat/raw/master/priv/static/images/originals/logo-white-wordmark-with-background.png"
+}

@@ -1,0 +1,10 @@
+services:
+  registry-cache:
+    image: registry:latest
+    container_name: registry-cache
+    ports:
+    - 5000/tcp
+    volumes:
+    - /var/lib/registry
+    environment:
+      REGISTRY_PROXY_REMOTEURL: ${REGISTRY_PROXY_REMOTEURL}

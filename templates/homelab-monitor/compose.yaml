@@ -1,0 +1,12 @@
+services:
+  homelab-monitor:
+    image: sikamikaniko123/homelab-monitor:latest
+    container_name: homelab-monitor
+    restart: unless-stopped
+    volumes:
+    - /var/run/docker.sock:/var/run/docker.sock:ro
+    - /data
+    environment:
+      SAMPLE_INTERVAL: ${SAMPLE_INTERVAL}
+      RETENTION_DAYS: ${RETENTION_DAYS}
+    network_mode: host

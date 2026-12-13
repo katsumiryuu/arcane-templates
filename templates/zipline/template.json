@@ -1,0 +1,15 @@
+{
+  "id": "zipline",
+  "name": "Zipline",
+  "description": "File sharing and screenshot host that works with ShareX, Flameshot and the like, with a link shortener, text pastes, folders, and files that can expire, need a password or delete themselves after so many views. Source: https://github.com/diced/zipline",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/zipline/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/zipline/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "da3749f007c2db80a9bda0e7888c8891679cb1c27214f851c8ebdcf7e1e9c02e",
+  "tags": [
+    "File-Sharing"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/diced/zipline/trunk/public/favicon-512x512.png"
+}

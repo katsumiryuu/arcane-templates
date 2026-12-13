@@ -1,0 +1,14 @@
+services:
+  ntfy:
+    image: binwiederhier/ntfy:latest
+    container_name: ntfy
+    restart: unless-stopped
+    command: serve --cache-file /var/cache/ntfy/cache.db
+    ports:
+    - 8080:80/tcp
+    volumes:
+    - /var/cache/ntfy
+    - /etc/ntfy
+    environment:
+      NTFY_BASE_URL: ${NTFY_BASE_URL}
+      TZ: ${TZ}

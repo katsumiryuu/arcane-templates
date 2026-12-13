@@ -1,0 +1,15 @@
+{
+  "id": "seerr",
+  "name": "Seerr",
+  "description": "Request manager for Jellyfin, Plex and Emby, where people ask for films and shows and Sonarr and Radarr fetch them. It's the merged successor to Overseerr and Jellyseerr. Source: https://github.com/seerr-team/seerr",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/seerr/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/seerr/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "6d86101938e8468c7821c2a8a97edd139025c8fbe66f3aa0a9a89e7a978ffd4b",
+  "tags": [
+    "Media"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/seerr-team/seerr/develop/public/android-chrome-512x512.png"
+}

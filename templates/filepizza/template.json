@@ -1,0 +1,15 @@
+{
+  "id": "filepizza",
+  "name": "Filepizza",
+  "description": "Peer-to-peer file transfers in your browser",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/filepizza.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/filepizza/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "ee2891a92dfa0c39d5acb7620f99af0eedf84f82c40fdce6b299fc57fbda53d8",
+  "tags": [
+    "Downloaders"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/kern/filepizza/master/src/static/images/wordmark.png"
+}

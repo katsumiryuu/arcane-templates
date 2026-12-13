@@ -1,0 +1,16 @@
+{
+  "id": "adguardhome-sync",
+  "name": "Adguardhome-sync",
+  "description": "[Adguardhome-sync](https://github.com/bakito/adguardhome-sync/) is a tool to synchronize AdGuardHome config to replica instances.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/adguardhome-sync/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/adguardhome-sync/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "291bce0e425d84733875f89bfd295d9c49fdd384d3ca6f85ade35899ca937aae",
+  "tags": [
+    "Network",
+    "DNS"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/adguardhomesync-icon.png"
+}

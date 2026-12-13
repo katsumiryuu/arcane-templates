@@ -1,0 +1,15 @@
+{
+  "id": "part-db",
+  "name": "Part-DB",
+  "description": "Inventory for electronic parts, where you keep track of what's in which drawer, with datasheets, footprints, suppliers and prices for each part, projects and their bills of materials, and labels with QR codes for your boxes. Source: https://github.com/Part-DB/Part-DB-server",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/part-db/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/part-db/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "3aa7c6d9fb98a55f006f649862f8abf9b60607424e352d09bef80728be2ee925",
+  "tags": [
+    "Productivity"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Part-DB/Part-DB-server/master/public/icon/android-chrome-384x384.png"
+}

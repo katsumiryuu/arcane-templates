@@ -1,0 +1,16 @@
+{
+  "id": "docmost",
+  "name": "Docmost",
+  "description": "Open source collaborative wiki and documentation software, an alternative to Confluence and Notion. Source: https://github.com/docmost/docmost",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/lissy93/portainer-templates/main/sources/stacks/docmost.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/docmost/.env.example",
+  "documentation_url": "https://github.com/lissy93/portainer-templates",
+  "content_hash": "982725c6c1362006eb4895804fdb197970831f66c108382e16943b3a49bef3ba",
+  "tags": [
+    "Documentation",
+    "Productivity"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/172325533"
+}

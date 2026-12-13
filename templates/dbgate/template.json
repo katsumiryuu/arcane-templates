@@ -1,0 +1,17 @@
+{
+  "id": "dbgate",
+  "name": "DbGate",
+  "description": "Database manager in the browser for PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, MongoDB, Redis and more: browse and edit tables, write queries, compare schemas, draw diagrams and import or export data. Source: https://github.com/dbgate/dbgate",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/dbgate/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/dbgate/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "58b8d80dcc02b422415df2fe1b09d536633bb3c5408a07592a73f6a9aba4e566",
+  "tags": [
+    "Database",
+    "Development",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/dbgate/dbgate/master/app/icons/128x128.png"
+}

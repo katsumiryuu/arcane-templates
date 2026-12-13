@@ -1,0 +1,14 @@
+{
+  "id": "kilo",
+  "name": "Kilo (headless)",
+  "description": "Kilo, open-source AI coding agent, running in server mode (`kilo serve`) on Miget: a persistent remote agent whose HTTP+SSE API your Kilo clients attach to (IDE extension, `kilo attach`, or the Cloud Agents web UI via Remote Connections).",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/kilo/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/kilo/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "dd29db36bbd3cb0be8f3168027d11a1ddbd7afaa6c9f4e180052cceda5c41a9d",
+  "tags": [
+    "AI-Agents"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "traggo",
+  "name": "Traggo",
+  "description": "Traggo is a tag-based time tracking tool. In Traggo there are no tasks, only tagged time spans.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/traggo.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/traggo/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "90bf48c7e338e8af27281f0c2b1d3674dc61b76042fcf3fd420c3627bc333157",
+  "tags": [
+    "Time-Tracking"
+  ],
+  "icon_url": "https://traggo.net/images/favicon.png"
+}

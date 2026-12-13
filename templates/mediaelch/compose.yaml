@@ -1,0 +1,14 @@
+services:
+  mediaelch:
+    image: linuxserver/mediaelch:latest
+    container_name: mediaelch
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/mediaelch/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

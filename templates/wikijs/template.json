@@ -1,0 +1,15 @@
+{
+  "id": "wikijs",
+  "name": "Wikijs",
+  "description": "[Wikijs](https://github.com/Requarks/wiki) A modern, lightweight and powerful wiki app built on NodeJS.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/wikijs/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/wikijs/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "b87fa990d6116a69fc7f0efe2e36218b39f9206d4fea28ed06af678bb246b1b9",
+  "tags": [
+    "Content-Management"
+  ],
+  "icon_url": "https://static.requarks.io/logo/wikijs-full.svg"
+}

@@ -1,0 +1,13 @@
+services:
+  tautulli:
+    image: linuxserver/tautulli:latest
+    container_name: tautulli
+    restart: unless-stopped
+    ports:
+    - 8181:8181/tcp
+    volumes:
+    - /srv/lsio/tautulli/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

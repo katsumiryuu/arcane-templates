@@ -1,0 +1,15 @@
+{
+  "id": "timescale-db",
+  "name": "Timescale DB",
+  "description": "Open-source time series database developed by Timescale Inc",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/edge/timescaledb/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/timescale-db/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "3e2fef9192ad047fd83e47190711aa88d13a677661a25057ff5571e9f0bddacb",
+  "tags": [
+    "edge"
+  ],
+  "icon_url": "https://pbs.twimg.com/profile_images/1658849767865167876/hA5OXD9m_400x400.jpg"
+}

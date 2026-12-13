@@ -1,0 +1,15 @@
+{
+  "id": "fetchcord",
+  "name": "Fetchcord",
+  "description": "FetchCord grabs your OS info and displays it as Discord Rich Presence",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/fetchcord.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/fetchcord/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "a857f7c348e74906559bb3a422bb93e4bbe1175ff0ce5629cf88406f4ed37bab",
+  "tags": [
+    "System"
+  ],
+  "icon_url": "https://camo.githubusercontent.com/508dbb305be551d7278b5b1decb1a68dbac2558c4a2053da1db44690660d0386/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3639353138323834393437363635373232332f3734323036343435323432313238383037372f46657463684469732e706e67"
+}

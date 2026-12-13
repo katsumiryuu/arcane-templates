@@ -1,0 +1,15 @@
+{
+  "id": "nextcloudstack-swarm",
+  "name": "NextcloudStack (swarm)",
+  "description": "Nextcloud setup with a MySQL database",
+  "version": "1.0.0",
+  "author": "https://github.com/mikestraney/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/mikestraney/portainer-templates/main/stacks/nextcloud/docker-stack.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/nextcloudstack-swarm/.env.example",
+  "documentation_url": "https://github.com/mikestraney/portainer-templates",
+  "content_hash": "f6ea5afffd0b7ef5e5e02bdb44b877cd200146cf645156b35d872c7b5a1b57da",
+  "tags": [
+    "Cloud"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/mikestraney/portainer-templates/master/Images/nextcloud-icon.png"
+}

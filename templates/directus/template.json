@@ -1,0 +1,15 @@
+{
+  "id": "directus",
+  "name": "Directus",
+  "description": "Directus 11 - an instant headless CMS and REST/GraphQL API over Postgres, with a data studio your editors will actually enjoy. One app container + a managed Postgres + an uploads volume.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/directus/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/directus/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "9c5095d1232878cbf6bb6c359d744cc26e0d71612d441bbab11e8765f98f461e",
+  "tags": [
+    "CMS-Publishing"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/directus.png"
+}

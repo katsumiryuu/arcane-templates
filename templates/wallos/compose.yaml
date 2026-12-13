@@ -1,0 +1,12 @@
+services:
+  wallos:
+    image: bellamy/wallos:latest
+    container_name: wallos
+    restart: unless-stopped
+    ports:
+    - 8282:80/tcp
+    volumes:
+    - /var/www/html/db
+    - /var/www/html/images/uploads/logos
+    environment:
+      TZ: ${TZ}

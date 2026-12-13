@@ -1,0 +1,15 @@
+{
+  "id": "redis-sentinel",
+  "name": "Redis Sentinel",
+  "description": "Redis Sentinel - high availability for Redis with automatic failover. This template runs one master, two replicas, and three sentinels that watch the master and promote a replica if it goes down.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/redis-sentinel/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/redis-sentinel/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "e6b8d31f76d03ae21c1d07b3e514f487a641a06433fb876f2f8ca2b3dcddced7",
+  "tags": [
+    "Caches-Key-Value"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/redis.png"
+}

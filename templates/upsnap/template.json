@@ -1,0 +1,15 @@
+{
+  "id": "upsnap",
+  "name": "Upsnap",
+  "description": "UpSnap is a simple wake on lan app written with SvelteKit, Go, PocketBase and nmap.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/upsnap.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/upsnap/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "afac7f34fed90b92090e2a21ba953229b4015e72751ef54cde84683f6ec6ebb9",
+  "tags": [
+    "Network"
+  ],
+  "icon_url": "https://github.com/seriousm4x/UpSnap/raw/master/frontend/static/favicon.png"
+}

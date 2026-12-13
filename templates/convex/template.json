@@ -1,0 +1,14 @@
+{
+  "id": "convex",
+  "name": "Convex",
+  "description": "Convex backend-as-a-service, self-hosted: reactive database + functions + scheduler, with the dashboard. SQLite state on a volume; the open-source backend serves one deployment.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/convex/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/convex/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "a7eefbf08727b05fbac8878f215d40e3c1b0716eba53e041935c061449a2e2e4",
+  "tags": [
+    "Backend-Platforms"
+  ]
+}

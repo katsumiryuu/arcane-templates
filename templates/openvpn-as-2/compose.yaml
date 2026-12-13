@@ -1,0 +1,15 @@
+services:
+  openvpn-as-2:
+    image: linuxserver/openvpn-as:latest
+    container_name: openvpn-as-2
+    ports:
+    - 943/tcp
+    - 9443/tcp
+    - 1194/udp
+    volumes:
+    - /config
+    environment:
+      INTERFACE: ${INTERFACE}
+      PGID: ${PGID}
+      PUID: ${PUID}
+      TZ: ${TZ}

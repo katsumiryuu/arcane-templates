@@ -1,0 +1,16 @@
+{
+  "id": "plextraktsync",
+  "name": "PlexTraktSync",
+  "description": "A python script that syncs the movies, shows and ratings between trakt and Plex",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/mediadepot/templates/main/stacks/plextraktsync/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/plextraktsync/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates",
+  "content_hash": "5be39d12301a0ab107c11af75ddff45d78c167bf55cd2eb0e837a14aceab06a9",
+  "tags": [
+    "Documents",
+    "Tools"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/plex-icon.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "rutorrent",
+  "name": "ruTorrent",
+  "description": "Popular torrent client with a webui for ease of use.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/rutorrent/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/rutorrent/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "d399ed2baeff87819a869e6380d38ceba78e0f2306c654b34b02805b5185130c",
+  "tags": [
+    "Downloaders"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/beta-templates/master/lsiodev/img/rutorrent-icon.png"
+}

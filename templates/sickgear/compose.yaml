@@ -1,0 +1,15 @@
+services:
+  sickgear:
+    image: linuxserver/sickgear:latest
+    container_name: sickgear
+    restart: unless-stopped
+    ports:
+    - 8081:8081/tcp
+    volumes:
+    - /srv/lsio/sickgear/config:/config
+    - /srv/lsio/sickgear/tv:/tv
+    - /srv/lsio/sickgear/downloads:/downloads
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

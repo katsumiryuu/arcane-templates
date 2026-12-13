@@ -1,0 +1,17 @@
+{
+  "id": "traefik",
+  "name": "Traefik (container)",
+  "description": "Cloud-Native Networking Stack That Just Works.\n\nSource: https://github.com/traefik/traefik",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/traefik/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/traefik/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "665f10530bdbbed27d08969e570246878eeeff2426dee57a53318a4b568154bf",
+  "tags": [
+    "Proxy",
+    "Security",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/traefik.png"
+}

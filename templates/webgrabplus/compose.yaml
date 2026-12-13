@@ -1,0 +1,14 @@
+services:
+  webgrabplus:
+    image: linuxserver/webgrabplus:latest
+    container_name: webgrabplus
+    restart: unless-stopped
+    ports:
+    - 80:80/tcp
+    volumes:
+    - /srv/lsio/webgrabplus/config:/config
+    - /srv/lsio/webgrabplus/data:/data
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

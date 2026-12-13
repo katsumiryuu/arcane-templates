@@ -1,0 +1,15 @@
+{
+  "id": "plone",
+  "name": "Plone",
+  "description": "A free and open-source CMS built on top of Zope",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/plone/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/plone/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "b169235d3e69371426597567c7fd0ffb9eb7b8760a1c5791aea251c8aaec1d0e",
+  "tags": [
+    "CMS"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/plone.png"
+}

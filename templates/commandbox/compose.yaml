@@ -1,0 +1,9 @@
+services:
+  commandbox:
+    image: ortussolutions/commandbox:latest
+    container_name: commandbox
+    ports:
+    - 8080/tcp
+    - 8443/tcp
+    environment:
+      CFENGINE: ${CFENGINE}

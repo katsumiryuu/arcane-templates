@@ -1,0 +1,15 @@
+{
+  "id": "typebot",
+  "name": "Typebot",
+  "description": "Typebot - the open-source conversational form builder: drag-and-drop bot flows that outconvert static forms, embeds for any site, and results analytics. Two stateless apps (builder + viewer) on one managed Postgres.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/typebot/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/typebot/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "4c119f7584c30122f2843f5d13f8d3f3418ca01521fb2e6e59724fdcbda283a5",
+  "tags": [
+    "Business-Apps"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/typebot.png"
+}

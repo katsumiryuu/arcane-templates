@@ -1,0 +1,15 @@
+{
+  "id": "chiefonboarding",
+  "name": "Chiefonboarding",
+  "description": "ChiefOnboarding is a free and open source employee onboarding platform. You can onboarding new hires through Slack or the dashboard.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/chiefonboarding.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/chiefonboarding/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "24eb326c5dbc544b4d65b5d9bf731942ae10c29db9297b721af1d5b7c36d0064",
+  "tags": [
+    "Employee"
+  ],
+  "icon_url": "https://chiefonboarding.com/wp-content/uploads/2022/07/ChiefOnBoarding-768x138.png"
+}

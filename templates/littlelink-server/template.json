@@ -1,0 +1,15 @@
+{
+  "id": "littlelink-server",
+  "name": "Littlelink Server",
+  "description": "LittleLink is an open source DIY self-hosted alternative to services like Linktree and many.link.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/littlelink.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/littlelink-server/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "ca61abbeed22d77139aadac4407d7091f5449de049ad82115344b431e103308a",
+  "tags": [
+    "Social"
+  ],
+  "icon_url": "https://littlelink.io/images/avatar@2x.png"
+}

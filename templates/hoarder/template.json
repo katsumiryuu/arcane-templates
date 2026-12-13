@@ -1,0 +1,15 @@
+{
+  "id": "hoarder",
+  "name": "Hoarder",
+  "description": "Hoarder is an open source 'Bookmark Everything' app that uses AI for automatically tagging the content you throw at it.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/hoarder.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/hoarder/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "84bcb4b9c734ed26ace0a7cb239c83b50da821313516553c7e7f589ed3263ef5",
+  "tags": [
+    "Bookmarks"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/hoarder-app/hoarder/main/screenshots/logo.png"
+}

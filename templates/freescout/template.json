@@ -1,0 +1,15 @@
+{
+  "id": "freescout",
+  "name": "Freescout",
+  "description": "FreeScout is the super lightweight free open source help desk and shared inbox written in PHP (Laravel framework) – self hosted clone of HelpScout.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/freescout.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/freescout/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "ccc7971ea3eb0779507e65cca5cf5a584a90b348dcfc8014384935bdf2d23632",
+  "tags": [
+    "Helpdesk"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/freescout-helpdesk/freescout/master/public/img/logo-300.png"
+}

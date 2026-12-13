@@ -1,0 +1,15 @@
+{
+  "id": "dawarich",
+  "name": "Dawarich",
+  "description": "Self-Hosted Location History Tracker. | Visualize your location history, track your movements, and analyze your travel patterns with complete privacy and control.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/dawarich.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/dawarich/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "557543986116fbe57f0a35ae2ec2355086a3c9db76570258dc0b844b55aa815c",
+  "tags": [
+    "Location-Tracking"
+  ],
+  "icon_url": "https://dawarich.app/img/logo.svg"
+}

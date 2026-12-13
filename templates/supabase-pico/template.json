@@ -1,0 +1,15 @@
+{
+  "id": "supabase-pico",
+  "name": "Supabase Pico",
+  "description": "Supabase's API surface - Postgres, Auth (GoTrue) and REST (PostgREST) - in 512 MiB total.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/supabase-pico/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/supabase-pico/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "7bfaba3460c12b0180d65b8edfb6398136d231880fb9e7a8f120151f84e3560d",
+  "tags": [
+    "Backend-Platforms"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/supabase.png"
+}

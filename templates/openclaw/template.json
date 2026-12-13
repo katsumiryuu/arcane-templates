@@ -1,0 +1,15 @@
+{
+  "id": "openclaw",
+  "name": "OpenClaw",
+  "description": "OpenClaw, an autonomous AI agent you run yourself: web dashboard, scheduled tasks, plugins, persistent workspace. This template uses the coollabsio all-in-one image (nginx + gateway, env-driven).",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/openclaw/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/openclaw/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "b188976529472769b7c558c508e3d7adc64c6afb1114b7793ecad62ffecf51dc",
+  "tags": [
+    "AI-Agents"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/openclaw.png"
+}

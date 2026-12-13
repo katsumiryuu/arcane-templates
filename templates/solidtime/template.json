@@ -1,0 +1,15 @@
+{
+  "id": "solidtime",
+  "name": "SolidTime",
+  "description": "The modern Open-Source Time Tracker",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/solidtime.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/solidtime/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "eb60e3c990f8bf0b3af3b41c8fb61f0cafda03065917906f5d92890c87c6b64f",
+  "tags": [
+    "Time-Management"
+  ],
+  "icon_url": "https://github.com/solidtime-io/solidtime/raw/main/docs/solidtime-banner.png"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "wakapi",
+  "name": "Wakapi",
+  "description": "Coding time tracker that works with the WakaTime editor plugins. Point them at your own server and get stats per project, language, editor and machine, plus badges you can put in a README. Source: https://github.com/muety/wakapi",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/wakapi/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/wakapi/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "c8f45b1de23e5138114ef3a30bd6b40e2ab44bbf4ef5309525863833cd5bb4ee",
+  "tags": [
+    "Development",
+    "Analytics"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/muety/wakapi/master/static/assets/images/icon-192x192.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "grafana-dashboard",
+  "name": "Grafana Dashboard",
+  "description": "Multi-platform open-source interactive visualization web application",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/edge/grafana/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/grafana-dashboard/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "ddf55183b195fc442685e50f49d82904044476793c4a2c753a81a5c67429d578",
+  "tags": [
+    "edge"
+  ],
+  "icon_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Grafana_logo.svg/1200px-Grafana_logo.svg.png"
+}

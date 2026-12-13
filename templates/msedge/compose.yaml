@@ -1,0 +1,15 @@
+services:
+  msedge:
+    image: linuxserver/msedge:latest
+    container_name: msedge
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/msedge/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      EDGE_CLI: ${EDGE_CLI}

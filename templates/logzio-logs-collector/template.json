@@ -1,0 +1,15 @@
+{
+  "id": "logzio-logs-collector",
+  "name": "Logzio Logs Collector",
+  "description": "Docker container that uses Filebeat to collect logs from other Docker containers and forward those logs to your Logz.io account.",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/logzio-logs-collector/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/logzio-logs-collector/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "f87622d2f0979e5e558ea659a11b108bb68fcfd46197a034648e2b6a85d69bbd",
+  "tags": [
+    "Tools"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/logzio-icon.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "github-stars-organizer",
+  "name": "Stars Organizer",
+  "description": "Search, tag, rate and sort your GitHub stars into GitHub Lists.",
+  "version": "1.0.0",
+  "author": "https://github.com/armanckeser/selfhost-apps/",
+  "compose_url": "https://raw.githubusercontent.com/armanckeser/stard/main/docker-compose.selfhost.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/github-stars-organizer/.env.example",
+  "documentation_url": "https://github.com/armanckeser/stard",
+  "content_hash": "89d50fc23c8d5b941ef0ba6907d214f76e9fa36339d53288d3bdf7d2779b4542",
+  "tags": [
+    "Developer"
+  ],
+  "icon_url": "https://armanckeser.github.io/selfhost-apps/portainer/github-stars-organizer.png"
+}

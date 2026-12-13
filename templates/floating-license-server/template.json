@@ -1,0 +1,15 @@
+{
+  "id": "floating-license-server",
+  "name": "Floating License Server",
+  "description": "License Server for Softing edgeConnector products",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/floating-license-server/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/floating-license-server/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "c59439c87b89208467b18af085140599e63bb5ff0d9cdbdf287695e6fc65503e",
+  "tags": [
+    "edge"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/softing.png"
+}

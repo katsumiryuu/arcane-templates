@@ -1,0 +1,17 @@
+{
+  "id": "netbootxyz",
+  "name": "Netboot.xyz (container)",
+  "description": "Netbootxyz is a way to PXE boot various operating system installers or utilities from one place within the BIOS without the need of having to go retrieve the media to run the tool",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/netbootxyz/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/netbootxyz/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates/",
+  "content_hash": "01c31568dbfb5750e84465c54bc128dbe161b2e30c84564eb06a9a05c92bb896",
+  "tags": [
+    "Downloaders",
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/netbootxyz.jpg"
+}

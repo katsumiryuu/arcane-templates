@@ -1,0 +1,16 @@
+{
+  "id": "stirling-pdf",
+  "name": "Stirling PDF {shmolf}",
+  "description": "Your locally hosted one-stop-shop for all your PDF needs.",
+  "version": "1.0.0",
+  "author": "https://github.com/shmolf/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/stirling-pdf/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/stirling-pdf/.env.example",
+  "documentation_url": "https://github.com/shmolf/portainer-templates/",
+  "content_hash": "52b863dfc568bcc04de0e0234d02b425c424bfc0cbbd2f7049ddadc894570e78",
+  "tags": [
+    "Tools",
+    "PDF"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/shmolf/portainer-templates/main/assets/logos/stirling-pdf.svg"
+}

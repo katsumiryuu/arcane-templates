@@ -1,0 +1,14 @@
+{
+  "id": "snippet-box",
+  "name": "Snippet Box (stack)",
+  "description": "Snippet Box is a simple self-hosted app for organizing your code snippets. It allows you to easily create, edit, browse and manage your snippets in various languages.",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/snippetbox.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/snippet-box/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "7f95ce0a274d1b3764c6d049a890af537803620c30f7be3d13cffbc06924903d",
+  "tags": [
+    "Other"
+  ]
+}

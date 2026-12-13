@@ -1,0 +1,14 @@
+services:
+  xemu:
+    image: linuxserver/xemu:latest
+    container_name: xemu
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/xemu/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

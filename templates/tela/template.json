@@ -1,0 +1,16 @@
+{
+  "id": "tela",
+  "name": "tela",
+  "description": "Self-hostable, markdown-native team wiki: Go + PostgreSQL backend, a React editor with live Yjs collaboration, full-text + optional semantic search, WebDAV sync, public/blog spaces, Slidev decks and PDF export. A built-in MCP server makes AI agents first-class editors, and Atlas can generate a cited wiki from your existing sources (git, Jira). After the stack is up, open the app on :8780 and complete /setup to create your admin account. GitHub: [zcag/tela](https://github.com/zcag/tela)",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/lissy93/portainer-templates/main/sources/stacks/tela.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/tela/.env.example",
+  "documentation_url": "https://github.com/lissy93/portainer-templates",
+  "content_hash": "df7d1df2a8bbc83c35826bcdaaa560bcab7c03cf83266ad23eeff187e08a5a79",
+  "tags": [
+    "Productivity",
+    "Documentation"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/zcag/tela/main/docs/submission-assets/app-icon-512.png"
+}

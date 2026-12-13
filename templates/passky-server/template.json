@@ -1,0 +1,16 @@
+{
+  "id": "passky-server",
+  "name": "Passky Server",
+  "description": "Passky is a simple, modern, lightweight, open-source and secure password manager.",
+  "version": "1.0.0",
+  "author": "https://github.com/Qballjos/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/passky-server/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/passky-server/.env.example",
+  "documentation_url": "https://github.com/Qballjos/portainer_templates/",
+  "content_hash": "e53d7b0880349214ded2d2ed6398de178c6fe11b2c10400dedef4cf79067c170",
+  "tags": [
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Qballjos/portainer_templates/master/Images/passky-icon.png"
+}

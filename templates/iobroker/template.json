@@ -1,0 +1,15 @@
+{
+  "id": "iobroker",
+  "name": "iobroker",
+  "description": "IoBroker is a open source IoT platform written in JavaScript that easily connects smarthome components from different manufactures. With the help of plugins (called: adapters) ioBroker is able to communicate with a big variety of IoT hardware and services using different protocols and APIs.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/iobroker/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/iobroker/.env.example",
+  "documentation_url": "https://github.com/novaspirit/pi-hosted/",
+  "content_hash": "2ac931a5af4a52fea2f1f486e0d37083e6cabbf56aadba5dd4338100e3cd2f38",
+  "tags": [
+    "Home-Automation"
+  ],
+  "icon_url": "https://github.com/buanet/ioBroker.docker/raw/main/docs/img/iobroker_logo.png"
+}

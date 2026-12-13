@@ -1,0 +1,17 @@
+{
+  "id": "klaxon",
+  "name": "Klaxon",
+  "description": "Klaxon is a free, quick to set up and easy to use robot that checks websites regularly so you don't have to.",
+  "version": "1.0.0",
+  "author": "https://github.com/mediadepot/templates/",
+  "compose_url": "https://raw.githubusercontent.com/mediadepot/templates/main/stacks/klaxon/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/klaxon/.env.example",
+  "documentation_url": "https://github.com/mediadepot/templates",
+  "content_hash": "c23d471627c6f5a769dd0d00b160a3f9a4eb8c313a53d2150f93550031b25358",
+  "tags": [
+    "Documents",
+    "Other",
+    "Tools"
+  ],
+  "icon_url": "https://mediadepot.github.io/templates/img/klaxon-logo.png"
+}

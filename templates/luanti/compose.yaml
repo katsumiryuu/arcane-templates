@@ -1,0 +1,14 @@
+services:
+  luanti:
+    image: linuxserver/luanti:latest
+    container_name: luanti
+    restart: unless-stopped
+    ports:
+    - 30000:30000/udp
+    volumes:
+    - /srv/lsio/luanti/config/.minetest:/config/.minetest
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      CLI_ARGS: ${CLI_ARGS}

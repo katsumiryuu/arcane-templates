@@ -1,0 +1,17 @@
+{
+  "id": "klipper-mainsail-moonraker",
+  "name": "Klipper[Testing], Mainsail, Moonraker",
+  "description": "Klipper is a 3d-Printer firmware. It combines the power of a general purpose computer with one or more micro-controllers. See the features document for more information on why you should use Klipper.",
+  "version": "1.0.0",
+  "author": "https://github.com/novaspirit/pi-hosted/",
+  "compose_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/main/stack/klipper.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/klipper-mainsail-moonraker/.env.example",
+  "documentation_url": "https://github.com/pi-hosted/pi-hosted/",
+  "content_hash": "15d7f58a0e21e1778d5142387cd07dabd2413c452b235779c695654c62701a81",
+  "tags": [
+    "Other",
+    "3D-Printers",
+    "Tools"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/images/drupal.png"
+}

@@ -1,0 +1,15 @@
+services:
+  habridge:
+    image: linuxserver/habridge:latest
+    container_name: habridge
+    restart: unless-stopped
+    ports:
+    - 8080:8080/tcp
+    - 50000:50000/tcp
+    volumes:
+    - /srv/lsio/habridge/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      SEC_KEY: ${SEC_KEY}

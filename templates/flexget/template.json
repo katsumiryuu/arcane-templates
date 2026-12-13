@@ -1,0 +1,15 @@
+{
+  "id": "flexget",
+  "name": "Flexget",
+  "description": "[Flexget](http://flexget.com/) is a multipurpose automation tool for all of your media.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/flexget/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/flexget/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "fd4971ab8d578c4fb8080594463dd564b494a1095729f43c0ea88d7da23fc6f6",
+  "tags": [
+    "Downloaders"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/flexget-banner.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "2fauth",
+  "name": "2FAuth",
+  "description": "Web app for your two-factor authentication codes, a self-hosted stand-in for Google Authenticator: add accounts by scanning or uploading their QR codes, then copy codes from any browser. Source: https://github.com/Bubka/2FAuth",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/2fauth/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/2fauth/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "8e5eaf90d4240d0f34e1bee7545a281994113f1c40fb824ed38039acf49950ef",
+  "tags": [
+    "Security"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/Bubka/2FAuth/master/public/favicon_lg.png"
+}

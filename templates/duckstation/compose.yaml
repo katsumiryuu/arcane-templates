@@ -1,0 +1,14 @@
+services:
+  duckstation:
+    image: linuxserver/duckstation:latest
+    container_name: duckstation
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/duckstation/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

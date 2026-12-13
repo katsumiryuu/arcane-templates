@@ -1,0 +1,15 @@
+{
+  "id": "netboot-xyz",
+  "name": "Netboot.xyz (stack)",
+  "description": "netboot.xyz is a convenient place to boot into any type of operating system or utility disk without the need of having to go spend time retrieving the ISO just to run it",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/netbootxyz.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/netboot-xyz/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "f3ab32c2e34b540962b4106ee49bb9a8dd63cc883212f4c0e26e047fbabacde5",
+  "tags": [
+    "Development"
+  ],
+  "icon_url": "https://netboot.xyz/img/nbxyz-logo.svg"
+}

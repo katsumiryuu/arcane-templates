@@ -1,0 +1,14 @@
+services:
+  ferdium:
+    image: linuxserver/ferdium:latest
+    container_name: ferdium
+    restart: unless-stopped
+    ports:
+    - 3000:3000/tcp
+    - 3001:3001/tcp
+    volumes:
+    - /srv/lsio/ferdium/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

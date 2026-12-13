@@ -1,0 +1,10 @@
+services:
+  file-browser-container:
+    image: filebrowser/filebrowser:latest
+    container_name: file-browser-container
+    command: --port 80 --database /data/database.db --root /srv
+    ports:
+    - 80/tcp
+    volumes:
+    - /data
+    - /srv

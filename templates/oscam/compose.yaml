@@ -1,0 +1,13 @@
+services:
+  oscam:
+    image: linuxserver/oscam:latest
+    container_name: oscam
+    restart: unless-stopped
+    ports:
+    - 8888:8888/tcp
+    volumes:
+    - /srv/lsio/oscam/config:/config
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

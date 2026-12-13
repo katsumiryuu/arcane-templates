@@ -1,0 +1,15 @@
+services:
+  cops:
+    image: linuxserver/cops:latest
+    container_name: cops
+    restart: unless-stopped
+    ports:
+    - 80:80/tcp
+    - 443:443/tcp
+    volumes:
+    - /srv/lsio/cops/config:/config
+    - /srv/lsio/cops/books:/books
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}

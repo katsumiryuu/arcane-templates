@@ -1,0 +1,17 @@
+{
+  "id": "fuuz-in-house-trial",
+  "name": "Fuuz In-House Trial",
+  "description": "Deploy the Fuuz AI-driven Industrial Intelligence Platform. Unify manufacturing operations across MES, WMS, CMMS, and Quality with built-in DataOps integration, rapid application development, and an event-native architecture — or build your own custom manufacturing applications.",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://code.mfgx.io/scm/fp/fuuz-in-house.git/trial-stack.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/fuuz-in-house-trial/.env.example",
+  "documentation_url": "https://code.mfgx.io/scm/fp/fuuz-in-house.git",
+  "content_hash": "79c1919bb8d9702ce8f5bf4a7065f45a3c0440aea47ba1fdf93c4f5881cef4b1",
+  "tags": [
+    "Ops",
+    "Mes",
+    "Wms"
+  ],
+  "icon_url": "https://mfgx-public.s3.us-east-1.amazonaws.com/assets/Favicon_A_60x60.png"
+}

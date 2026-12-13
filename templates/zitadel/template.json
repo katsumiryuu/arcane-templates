@@ -1,0 +1,15 @@
+{
+  "id": "zitadel",
+  "name": "Zitadel",
+  "description": "Zitadel - modern identity infrastructure: OIDC, SAML, passkeys-first login, multi-tenant organizations, and JS actions for custom logic. One stateless Go binary on Postgres - the lightest full IdP in the catalogue (~512 MB).",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/zitadel/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/zitadel/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "f256b192307cafa37391d1bb4b35673aa2ca0c15ef58f2d01e67a5a25c59a96c",
+  "tags": [
+    "Auth-API-Gateway"
+  ],
+  "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/zitadel.png"
+}

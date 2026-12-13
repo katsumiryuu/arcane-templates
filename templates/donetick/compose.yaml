@@ -1,0 +1,13 @@
+services:
+  donetick:
+    image: donetick/donetick:latest
+    container_name: donetick
+    restart: unless-stopped
+    ports:
+    - 2021:2021/tcp
+    volumes:
+    - /donetick-data
+    - /config
+    environment:
+      DT_SQLITE_PATH: ${DT_SQLITE_PATH}
+      DT_SERVER_PUBLIC_HOST: ${DT_SERVER_PUBLIC_HOST}

@@ -1,0 +1,15 @@
+{
+  "id": "redis-cluster-swarm",
+  "name": "Redis Cluster (swarm)",
+  "description": "Open-source in-memory data structure store - Cluster mode",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/stacks/redis-cluster/docker-stack.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/redis-cluster-swarm/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "ac582cd9f660a2b665eca72dd94cc266d4fd037c6db2a48e51ab155fd816dfd8",
+  "tags": [
+    "Database"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/redis.png"
+}

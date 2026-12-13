@@ -1,0 +1,15 @@
+services:
+  apprise-api:
+    image: linuxserver/apprise-api:latest
+    container_name: apprise-api
+    restart: unless-stopped
+    ports:
+    - 8000:8000/tcp
+    volumes:
+    - /srv/lsio/apprise-api/config:/config
+    - /srv/lsio/apprise-api/attachments:/attachments
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      APPRISE_ATTACH_SIZE: ${APPRISE_ATTACH_SIZE}

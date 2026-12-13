@@ -1,0 +1,15 @@
+{
+  "id": "apprise-api-2",
+  "name": "Apprise-API (stack)",
+  "description": "Apprise API was designed to easily fit into existing (and new) eco-systems that are looking for a simple notification solution.70+ services\n\nSource: https://github.com/caronc/apprise-api",
+  "version": "1.0.0",
+  "author": "https://github.com/xneo1/portainer_templates/",
+  "compose_url": "https://raw.githubusercontent.com/xneo1/portainer_templates/main/Template/Stack/apprise.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/apprise-api-2/.env.example",
+  "documentation_url": "https://github.com/xneo1/portainer_templates",
+  "content_hash": "ff8eb4bb8d708058e6397acdde08e0f695a41dd1b6987948b04c63e2697cc461",
+  "tags": [
+    "API"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/caronc/apprise/master/apprise/assets/themes/default/apprise-logo.png"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "feishin",
+  "name": "Feishin",
+  "description": "Music player for a Navidrome, Jellyfin or OpenSubsonic server, with a modern library browser, a full-screen player, lyrics, scrobbling and a smart playlist editor for Navidrome, all in the browser. Source: https://github.com/jeffvli/feishin",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/feishin/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/feishin/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "content_hash": "da467fbd2e420ddf270c034c5d5bcb6b2df2112ff273f36b4b8950bdca83f82a",
+  "tags": [
+    "Music",
+    "Media"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/jeffvli/feishin/development/assets/icons/256x256.png"
+}

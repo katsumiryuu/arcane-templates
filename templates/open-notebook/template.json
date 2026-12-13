@@ -1,0 +1,17 @@
+{
+  "id": "open-notebook",
+  "name": "Open Notebook",
+  "description": "Research notebook along the lines of NotebookLM: gather PDFs, web pages, videos and notes into notebooks, then chat with them, search them and turn them into summaries or podcasts, with OpenAI, Anthropic or a local Ollama. Source: https://github.com/lfnovo/open-notebook",
+  "version": "1.0.0",
+  "author": "https://github.com/NotAFlightRisk/portainer-templates-extras/",
+  "compose_url": "https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/apps/open-notebook/compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/open-notebook/.env.example",
+  "documentation_url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+  "content_hash": "83ad7d25f944edc0a2a6513389b46303c3d2a5297cd658bdff69c75e98586c28",
+  "tags": [
+    "AI",
+    "Documents",
+    "Productivity"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/lfnovo/open-notebook/main/logo.png"
+}

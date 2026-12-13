@@ -1,0 +1,11 @@
+services:
+  ferret:
+    image: ferretproject/ferret:latest
+    container_name: ferret
+    restart: unless-stopped
+    ports:
+    - 8787:8787/tcp
+    volumes:
+    - /data
+    environment:
+      PUBLIC_URL: ${PUBLIC_URL}

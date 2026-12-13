@@ -1,0 +1,15 @@
+{
+  "id": "anyviz-cloud-adaptor",
+  "name": "Anyviz Cloud Adaptor",
+  "description": "The cloud adapter connects local devices via OPC-UA, Modbus, Siemens, Beckhoff ADS, EtherNet/IP, M-Bus and BACnet to the AnyViz Cloud.",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/edge/anyviz/docker-compose.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/anyviz-cloud-adaptor/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "c2058567129ff2a26ddc0601e367b6f6553c1a8383634966888e1940683459b3",
+  "tags": [
+    "edge"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.cdn.digitaloceanspaces.com/logos/anyviz.png"
+}

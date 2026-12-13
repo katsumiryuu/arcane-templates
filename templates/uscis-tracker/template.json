@@ -1,0 +1,15 @@
+{
+  "id": "uscis-tracker",
+  "name": "USCIS Tracker",
+  "description": "Know what moved on your green card case, and when your date comes up.",
+  "version": "1.0.0",
+  "author": "https://github.com/armanckeser/selfhost-apps/",
+  "compose_url": "https://raw.githubusercontent.com/armanckeser/uscis-tracker/main/docker-compose.selfhost.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/uscis-tracker/.env.example",
+  "documentation_url": "https://github.com/armanckeser/uscis-tracker",
+  "content_hash": "f6cb27c13409136ee087e1c6815dac868701839a610a504db77cea23c5e75668",
+  "tags": [
+    "Utilities"
+  ],
+  "icon_url": "https://armanckeser.github.io/selfhost-apps/portainer/uscis-tracker.png"
+}

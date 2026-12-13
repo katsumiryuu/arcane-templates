@@ -1,0 +1,16 @@
+{
+  "id": "gatus",
+  "name": "Gatus",
+  "description": "Automated developer-oriented status page with highly configurable health checks. Source: https://github.com/TwiN/gatus",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/gatus/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/gatus/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "a69ad7bc0a7e8e1426b3eef552a8f870d17991a8beeecc320023a9bb8e1a9b4c",
+  "tags": [
+    "Monitoring",
+    "Networking"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/15699766"
+}

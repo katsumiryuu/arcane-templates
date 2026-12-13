@@ -1,0 +1,15 @@
+{
+  "id": "mariadb-container",
+  "name": "MariaDB (container)",
+  "description": "Performance beyond MySQL",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mariadb-container/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mariadb-container/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "ee35fcd08e828ebc6e63fdd7f112304a638c53960d87b36e30802cffac2c60b0",
+  "tags": [
+    "Database"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/mariadb.png"
+}

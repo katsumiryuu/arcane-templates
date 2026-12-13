@@ -1,0 +1,16 @@
+{
+  "id": "dagu",
+  "name": "Dagu",
+  "description": "A powerful, self-contained DAG-based job scheduler with a web UI, YAML definitions, and no dependencies. Source: https://github.com/dagucloud/dagu",
+  "version": "1.0.0",
+  "author": "Lissy93",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/dagu/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/dagu/.env.example",
+  "documentation_url": "https://github.com/Lissy93/portainer-templates",
+  "content_hash": "880a08417b3644b4f32bc36e04c47fcecd34e87929e6a11a094af162d0b7e439",
+  "tags": [
+    "Automation",
+    "Tools"
+  ],
+  "icon_url": "https://avatars.githubusercontent.com/u/131097250"
+}

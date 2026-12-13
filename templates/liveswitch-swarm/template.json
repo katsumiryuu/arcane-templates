@@ -1,0 +1,15 @@
+{
+  "id": "liveswitch-swarm",
+  "name": "LiveSwitch (swarm)",
+  "description": "A basic LiveSwitch stack with gateway, caching, database and media server",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/portainer/templates/main/stacks/liveswitch/docker-stack.yml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/liveswitch-swarm/.env.example",
+  "documentation_url": "https://github.com/portainer/templates",
+  "content_hash": "a746ec17debfc3f80179bb02c5a1d235797ce7c38d86bd5829abb3686a094b0c",
+  "tags": [
+    "Media"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/liveswitch.png"
+}

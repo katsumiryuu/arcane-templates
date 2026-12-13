@@ -1,0 +1,16 @@
+{
+  "id": "planka",
+  "name": "Planka (container)",
+  "description": "[Planka](https://github.com/plankanban/planka/) is an elegant open source project tracking tool.",
+  "version": "1.0.0",
+  "author": "https://github.com/technorabilia/portainer-templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/planka/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/planka/.env.example",
+  "documentation_url": "https://github.com/technorabilia/portainer-templates/",
+  "content_hash": "d9ff0fc88133e8c6df47bc49adbd2518ec83c47bfbccda31b6de671051763a04",
+  "tags": [
+    "Content-Management",
+    "Business"
+  ],
+  "icon_url": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/planka-logo.png"
+}

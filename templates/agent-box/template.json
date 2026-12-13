@@ -1,0 +1,14 @@
+{
+  "id": "agent-box",
+  "name": "Agent Box",
+  "description": "Remote AI coding agents on Miget: a persistent box with Claude Code, opencode and Kilo CLI preinstalled, reachable from any browser as a web terminal (ttyd + tmux) behind basic auth.",
+  "version": "1.0.0",
+  "author": "https://github.com/deployable-sh/stacks/",
+  "compose_url": "https://raw.githubusercontent.com/deployable-sh/stacks/main/agent-box/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/agent-box/.env.example",
+  "documentation_url": "https://github.com/deployable-sh/stacks",
+  "content_hash": "e28af3a85bb7458e213a32e16a00185c32d82379f447cc946898317100770335",
+  "tags": [
+    "AI-Agents"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mautic-container",
+  "name": "Mautic (container)",
+  "description": "Open-source marketing automation platform",
+  "version": "1.0.0",
+  "author": "https://github.com/portainer/templates/",
+  "compose_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mautic-container/compose.yaml",
+  "env_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/templates/mautic-container/.env.example",
+  "documentation_url": "https://github.com/portainer/templates/",
+  "content_hash": "db5451aed442356d10d70b66eec5f929e4f6ddb54501a5f0b0723f925c0ce853",
+  "tags": [
+    "Marketing"
+  ],
+  "icon_url": "https://portainer-io-assets.sfo2.digitaloceanspaces.com/logos/mautic.png"
+}
