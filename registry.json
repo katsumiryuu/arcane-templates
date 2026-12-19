@@ -229,7 +229,7 @@
       "description": "Collaborative LaTeX editor you host yourself, an alternative to Overleaf. Real-time editing, a git repository per project, and a sandboxed TeX Live compiler. Source: https://github.com/trahloff/Aldine",
       "version": "1.0.0",
       "author": "Lissy93",
-      "compose_url": "https://raw.githubusercontent.com/trahloff/Aldine/main/docker-compose.yml",
+      "compose_url": "https://raw.githubusercontent.com/trahloff/Aldine/main/deploy/docker-compose.yml",
       "env_url": "https://raw.githubusercontent.com/katsumiryuu/arcane-templates/main/templates/aldine/.env.example",
       "documentation_url": "https://github.com/trahloff/Aldine",
       "content_hash": "d8deebc889ef73a82bd1bfb15e54e54d6b3a3af5d88cbb2c128ce4bb6a71e3bd",
@@ -237,7 +237,7 @@
         "Productivity",
         "Documents"
       ],
-      "icon_url": "https://raw.githubusercontent.com/trahloff/Aldine/main/brand/icon.svg"
+      "icon_url": "https://aldine.dev/brand/icon.svg"
     },
     {
       "id": "alpine-xfce4-novnc",
